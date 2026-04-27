@@ -119,14 +119,14 @@ if = {
 	}
 	if = {
 		limit = { has_dlc = "La Resistance" }
-
+		
 		set_technology = {
 			photo_reconnaisance = 1
 		}
-
+		
 	}
 	set_air_oob = "DEN_1007_air_bba"
-
+	
 	else = {
 		set_technology = {
 			early_fighter = 1
@@ -143,7 +143,7 @@ if = {
 		}
 		if = {
 			limit = { has_dlc = "La Resistance" }
-
+			
 			set_technology = {
 				scout_plane1 = 1
 			}
@@ -181,4 +181,21 @@ set_popularities = {
 	neutrality = 30
 	democratic = 16
 	communism = 4
+}
+
+# IDEAS
+add_ideas = {
+	limited_exports
+	limited_conscription
+	low_economic_mobilisation
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	add_ideas = {
+		mobile_warfare_academy_spirit
+		mobile_warfare_army_spirit
+		surface_raiders_spirit
+	}
 }

@@ -48,18 +48,12 @@ bookmarks = {
 				STL_demand_griffon_land
 			}
 		}
-		"CHN"={
-			history = "CHN_GATHERING_STORM_DESC"
+		"DEN"={
+			history = "DEN_GATHERING_STORM_DESC"
 			ideology = fascism
 			ideas = {
-				canterlot_defeat
-				political_divisions
-				CHN_GRI_Attache_For_CHN
 			}
 			focuses = {
-				unite_the_people
-				Chrysalis
-				demand_equestria
 			}
 		}
 		"OLE"={
