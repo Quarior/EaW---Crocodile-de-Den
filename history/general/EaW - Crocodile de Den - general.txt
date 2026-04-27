@@ -151,6 +151,8 @@ HIE = {
 		}
 		fix_weapon_techs = yes
 	}
+
+	set_country_flag = HIE_CTH_won_the_civil_war
 }
 
 CGI = {
