@@ -39,8 +39,8 @@ bookmarks = {
 			ideology = fascism
 			ideas = {
 				CVA_CTH_collapsed_economy
-				HIE_CTH_struggle_against_the_end
-				HIE_CTH_the_lockstep_legions
+				#HIE_CTH_struggle_against_the_end
+				#HIE_CTH_the_lockstep_legions
 			}
 			focuses = {
 				HIE_CTH_a1
