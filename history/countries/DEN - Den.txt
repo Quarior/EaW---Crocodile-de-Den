@@ -1,0 +1,17 @@
+capital = 323
+
+recruit_character = DEN_Crocodile_de_Guy
+
+set_politics = {
+	ruling_party = fascism
+	last_election = "1007.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	fascism = 50
+	neutrality = 30
+	democratic = 16
+	communism = 4
+}

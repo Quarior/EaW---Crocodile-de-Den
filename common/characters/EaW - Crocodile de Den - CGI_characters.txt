@@ -1,0 +1,21 @@
+characters = {
+	CGI_Quarior_Amastacia = {
+		gender = male
+		portraits = {
+			civilian={
+				large="GFX_portrait_CGI_Quarior_Amastacia_large"
+				small="GFX_portrait_CGI_Quarior_Amastacia_small"
+			}
+			army={
+				large="GFX_portrait_CGI_Quarior_Amastacia_large"
+				small="GFX_portrait_CGI_Quarior_Amastacia_small"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = {
+				ambitious_union_boss
+			}
+		}
+	}
+}

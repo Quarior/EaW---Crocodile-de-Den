@@ -1,0 +1,75 @@
+ZAR = {
+	remove_ideas = {
+		ZAR_trans_zebharan_caravans
+		ZAR_flourishing_trans_zebharan_caravans
+		ZAR_awesome_trans_zebharan_caravans
+	}
+	ZAR_mekiouzza_ataghan = {
+		retire = yes
+	}
+	remove_advisor_role = {
+		character = ZAR_umalez
+		slot = political_advisor
+	}
+	
+	set_cosmetic_tag = ZAR_worm
+	set_country_flag = ZAR_wormy
+	load_focus_tree = { tree = ZAR_just_insanity keep_completed = yes }
+	
+	set_party_name = { ideology = fascism long_name = ZAR_worm_party name = ZAR_worm_party }
+	set_party_name = { ideology = democratic long_name = ZAR_heretics_party name = ZAR_heretics_party }
+	set_party_name = { ideology = neutrality long_name = ZAR_heretics_party name = ZAR_heretics_party }
+	set_party_name = { ideology = communism long_name = ZAR_heretics_party name = ZAR_heretics_party }
+	
+	ZAR_umalez = {
+		set_character_name = ZAR_wormalez
+	}
+	add_country_leader_role = {
+		character = ZAR_umalez
+		promote_leader = yes
+		
+		country_leader = {
+			desc = ""
+			expire = "1965.1.1"
+			ideology = falangism
+			traits = { ZAR_THE_WORM_GOD }
+		}
+	}
+	add_popularity = {
+		ideology = fascism
+		popularity = 0.5
+	}
+	set_politics = {
+		ruling_party = fascism
+		elections_allowed = no
+	}
+	load_focus_tree = { tree = ZAR_just_insanity keep_completed = yes }
+}
+
+OLV = {
+	set_capital = {
+		state = 1176
+		remember_old_capital = no
+	}
+}
+
+every_state = {
+	limit = {
+		OR = {
+			is_core_of = EQS
+			is_core_of = NLR
+		}
+	}
+	add_core_of = EQS
+	add_core_of = NLR
+}
+
+HIE = {
+	set_cosmetic_tag = HIE_civil_war_tag
+	add_ideas = CVA_CTH_collapsed_economy
+	complete_national_focus = HIE_CTH_a1
+}
+
+CGI = {
+	recruit_character = CGI_Quarior_Amastacia
+}

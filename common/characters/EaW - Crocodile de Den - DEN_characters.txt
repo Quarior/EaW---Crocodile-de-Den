@@ -1,0 +1,19 @@
+characters = {
+	DEN_Crocodile_de_Guy = {
+		gender = male
+		portraits = {
+			civilian={
+				large="GFX_portrait_DEN_Crocodile_de_Guy_large"
+				small="GFX_portrait_DEN_Crocodile_de_Guy_small"
+			}
+			army={
+				large="GFX_portrait_DEN_Crocodile_de_Guy_large"
+				small="GFX_portrait_DEN_Crocodile_de_Guy_small"
+			}
+		}
+		country_leader = {
+			ideology = nazism
+			traits = {  }
+		}
+	}
+}

@@ -1,0 +1,102 @@
+on_actions = {
+	on_startup = {
+		# Set up generic focus tree for country with "other" generic focus tree and blocked
+		effect = {
+			every_possible_country = {
+				limit = {
+					OR = {
+						original_tag = ZAI
+					}
+					OR = {
+						has_focus_tree = generic_griffon_focus
+						has_focus_tree = generic_zebra_focus
+					}
+				}
+				load_focus_tree = {
+					tree = generic_focus
+					keep_completed = yes
+				}
+			}
+		}
+		# Transfer units of no existant countries to the new one
+		effect = {
+			every_possible_country = {
+				limit = {
+					exists = no
+				}
+				capital_scope = {
+					set_temp_variable = {
+						this_capital = THIS
+					}
+				}
+				random_other_country = {
+					limit = {
+						owns_state = var:this_capital
+					}
+					PREV = {
+						transfer_units_fraction = {
+							target = PREV
+							size = 1
+						}
+					}
+				}
+			}
+		}
+		# Delete divisions on state not owned, or controlled
+		effect = {
+			every_possible_country = {
+				every_state = {
+					limit = {
+						NOT = {
+							is_controlled_by = PREV
+						}
+						NOT = {
+							is_owned_by = PREV
+						}
+					}
+					PREV = {
+						delete_unit = {
+							state = PREV
+							disband = yes
+						}
+					}
+				}
+			}
+		}
+		# Remove inexistant subject
+		effect = {
+			every_possible_country = {
+				limit = {
+					exists = no
+					is_subject = yes
+				}
+				random_other_country = {
+					limit = {
+						has_subject = PREV
+					}
+					set_autonomy = {
+						target = PREV
+						autonomy_state = autonomy_free
+					}
+				}
+			}
+		}
+		# NLR/EQS civil war
+		effect = {
+			NLR = {
+				declare_war_on = {
+					target = EQS
+					type = civil_war
+				}
+				add_civil_war_target = EQS
+			}
+			EQS = {
+				add_civil_war_target = NLR
+				transfer_units_fraction = {
+					target = NLR
+					size = 0.50
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,19 @@
+SpriteTypes = {
+    spriteType = {
+        name = "GFX_portrait_DEN_Crocodile_de_Guy_large"
+        textureFile = "gfx/characters/DEN/portrait_Crocodile_de_Guy_large.dds"
+    }
+    spriteType = {
+        name = "GFX_portrait_DEN_Crocodile_de_Guy_small"
+        textureFile = "gfx/characters/DEN/portrait_Crocodile_de_Guy_small.dds"
+    }
+
+    spriteType = {
+        name = "GFX_portrait_CGI_Quarior_Amastacia_large"
+        textureFile = "gfx/characters/CGI/portrait_Quarior_Amastacia_large.dds"
+    }
+    spriteType = {
+        name = "GFX_portrait_CGI_Quarior_Amastacia_small"
+        textureFile = "gfx/characters/CGI/portrait_Quarior_Amastacia_small.dds"
+    }
+}
