@@ -230,19 +230,6 @@ bookmarks = {
 				BAR_avaiting_bright_future
 			}
 		}
-		"OLV"={
-			minor = yes
-			history = "OLV_GATHERING_STORM_DESC"
-			ideology = neutrality
-			ideas = {
-				primitive_economy
-			}
-			focuses = {
-				OLV_rule_of_the_law
-				OLV_rule_of_the_crown
-				OLV_rule_of_the_strongest
-			}
-		}
 		"BAK"={
 			minor = yes
 			history = "BAK_GATHERING_STORM_DESC"
