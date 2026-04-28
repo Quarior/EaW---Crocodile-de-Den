@@ -223,6 +223,30 @@ bookmarks = {
 			focuses = {
 			}
 		}
+		"ROA"={
+			minor = yes
+			history = "ROA_GATHERING_STORM_DESC"
+			ideology = fascism
+			ideas = {
+				chisimbi_unification_wars
+				ROA_legionaries_idea
+				ROA_aspiring_empire_idea
+			}
+			focuses = {
+			}
+		}
+		"GFS"={
+			minor = yes
+			history = "GFS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			ideas = {
+				chisimbi_unification_wars
+				GFS_griffon_minorities_idea
+				GFS_the_six_great_houses_idea
+			}
+			focuses = {
+			}
+		}
 
 		effect = {
 			randomize_weather = 22345 # <- Obligatory in every bookmark !
