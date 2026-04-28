@@ -206,6 +206,15 @@ bookmarks = {
 			focuses = {
 			}
 		}
+		"ANS"={
+			minor = yes
+			history = "ANS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			ideas = {
+			}
+			focuses = {
+			}
+		}
 
 		effect = {
 			randomize_weather = 22345 # <- Obligatory in every bookmark !
