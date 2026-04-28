@@ -64,8 +64,12 @@ bookmarks = {
 			history = "ZAR_GATHERING_STORM_DESC"
 			ideology = fascism
 			ideas = {
+				zebrica_legacy_of_storm3
+				ZAR_the_desert_tribes
+				ZAR_great_confederacy
 			}
 			focuses = {
+				ZAR_WORM_RISES
 			}
 		}
 
