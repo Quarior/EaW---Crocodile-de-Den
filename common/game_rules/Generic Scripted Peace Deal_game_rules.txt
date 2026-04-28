@@ -27,16 +27,18 @@ GSPD_SCRIPTED_PEACE_DEAL = {
 	name = "RULE_GSPD_SCRIPTED_PEACE_DEAL"
 	group = "RULE_GROUP_GSPD"
 
-	default = {
+	option = {
 		name = ENABLED
 		text = "RULE_OPTION_ENABLED"
 		desc = "RULE_OPTION_GSPD_SCRIPTED_PEACE_DEAL_ENABLED_DESC"
+		allow_achievements = yes
 	}
 
-	option = {
+	default = {
 		name = DISABLED
 		text = "RULE_OPTION_DISABLED"
 		desc = "RULE_OPTION_GSPD_SCRIPTED_PEACE_DEAL_DISABLED_DESC"
+		allow_achievements = yes
 	}
 }
 

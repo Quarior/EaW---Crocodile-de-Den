@@ -178,3 +178,14 @@ IDT = {
 }
 
 1201 = { set_demilitarized_zone = no }
+
+every_state = {
+	limit = {
+		OR = {
+			is_core_of = FAT
+			is_core_of = GRI
+		}
+	}
+	add_claim_by = FAT
+	add_claim_by = GRI
+}
