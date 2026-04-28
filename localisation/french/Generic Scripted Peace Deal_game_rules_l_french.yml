@@ -1,0 +1,14 @@
+﻿l_french:
+  RULE_OPTION_ENABLED:0 "Activé"
+  RULE_OPTION_DISABLED:0 "Désactivé"
+  RULE_OPTION_MAJOR:0 "Majeur"
+
+  RULE_GROUP_GSPD:0 "Conférence de Paix Scripté Générique"
+  RULE_GSPD_SCRIPTED_PEACE_DEAL:0 "Traité de paix scripté"
+  RULE_OPTION_GSPD_SCRIPTED_PEACE_DEAL_ENABLED_DESC:0 "Les accord de paix scripté seront conclu."
+  RULE_OPTION_GSPD_SCRIPTED_PEACE_DEAL_DISABLED_DESC:0 "Les accord de paix scripté ne seront pas conclu."
+
+  RULE_GSPD_SCRIPTED_PEACE_DEAL_BROKE_COUNTRY:0 "Diviser le pays lors du traité de paix scripté"
+  RULE_OPTION_GSPD_SCRIPTED_PEACE_DEAL_BROKE_COUNTRY_ENABLED_DESC:0 "Lors du traité de paix scripté, des pays peuvent être crées si ils ont des états nationaux, en plus des zones d'occupations de ce pays."
+  RULE_OPTION_GSPD_SCRIPTED_PEACE_DEAL_BROKE_COUNTRY_MAJOR_DESC:0 "Lors du traité de paix scripté, des pays peuvent être crées si ils ont des états nationaux, en plus des zones d'occupations de ce pays majeur."
+  RULE_OPTION_GSPD_SCRIPTED_PEACE_DEAL_BROKE_COUNTRY_DISABLED_DESC:0 "Lors du traité de paix scripté, le pays va être seulement divisé en plusieurs zones d'occupations."

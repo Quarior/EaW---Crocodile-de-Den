@@ -1,0 +1,31 @@
+# From TNO
+scripted_gui = {
+    GSPD_peace_notification = {
+        
+        window_name = "GSPD_peace_notification_window" 
+        context_type = player_context
+        dirty = global.GSPD_num_peace_deal
+
+        properties = {
+			flag_1 = {
+				image = "[?GSPD_winner_country.GetFlag]"
+			}
+			flag_2 = {
+				image = "[?GSPD_loser_country.GetFlag]"
+			}
+		}
+        
+        visible = {
+            has_country_flag = show_GSPD_peace_gui
+        }
+        
+        effects = {
+            close_button_click = {
+                clr_country_flag = show_GSPD_peace_gui
+                clear_variable = GSPD_winner_country
+				clear_variable = GSPD_loser_country
+                clear_variable = GSPD_loser_capital
+            }
+        }
+    }
+}

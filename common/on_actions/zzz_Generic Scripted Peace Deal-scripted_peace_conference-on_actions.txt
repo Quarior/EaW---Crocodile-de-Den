@@ -1,0 +1,340 @@
+on_actions = {
+	# Scripted peace conference
+	# ROOT is winner, FROM is loser
+	on_before_peace_conference_start = {
+		# Create arrays to get all states
+		effect = {
+			if = {
+				limit = {
+					all_state = {
+						NOT = {
+							is_in_array = {
+								array = ROOT.owned_states_peace_conference
+								value = THIS
+							}
+						}
+					}
+				}
+				every_state = {
+					limit = {
+						is_owned_by = ROOT
+					}
+					add_to_array = {
+						array = ROOT.owned_states_peace_conference
+						value = THIS
+					}
+					#log = "GSPD - Add [THIS.GetName] to [ROOT.GetTag].owned_states_peace_conference"
+				}
+			}
+			if = {
+				limit = {
+					all_state = {
+						NOT = {
+							is_in_array = {
+								array = FROM.owned_states_peace_conference
+								value = THIS
+							}
+						}
+					}
+				}
+				every_state = {
+					limit = {
+						is_owned_by = FROM
+					}
+					add_to_array = {
+						array = FROM.owned_states_peace_conference
+						value = THIS
+					}
+					#log = "GSPD - Add [THIS.GetName] to [FROM.GetTag].owned_states_peace_conference"
+				}
+			}
+		}
+		# Scripted peace conference
+		effect = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = GSPD_SCRIPTED_PEACE_DEAL
+						option = ENABLED
+					}
+					ROOT = {
+						is_subject = no
+						OR = {
+							is_faction_leader = yes
+							is_in_faction = no
+						}
+					}
+				}
+				
+				GSPD_peace_gui_effect = yes
+				
+				GSPD_transfer_state = yes
+				
+				GSPD_puppet_transfer_controls_state_to_overlord = yes
+				
+				GSPD_FROM_broke_country = yes
+				
+				GSPD_scripted_peace_deal_effect = yes
+			}
+		}
+	}
+	
+	on_peaceconference_ended = {
+		# Delete all arrays
+		effect = {
+			if = {
+				limit = {
+					any_state = {
+						is_in_array = {
+							array = ROOT.owned_states_peace_conference
+							value = THIS
+						}
+					}
+				}
+				clear_array = ROOT.owned_states_peace_conference
+				#log = "GSPD - Clear [ROOT.GetTag].owned_states_peace_conference"
+			}
+			if = {
+				limit = {
+					any_state = {
+						is_in_array = {
+							array = FROM.owned_states_peace_conference
+							value = THIS
+						}
+					}
+				}
+				clear_array = FROM.owned_states_peace_conference
+				#log = "GSPD - Clear [FROM.GetTag].owned_states_peace_conference"
+			}
+		}
+	}
+	
+	on_weekly = {
+		# Update the origin capital of the country
+		effect = {
+			every_possible_country = {
+				limit = {
+					exists = no
+					NOT = {
+						has_variable = capital_origin
+					}
+				}
+				set_temp_variable = {
+					this_country = THIS
+				}
+				capital_scope = {
+					#log = "GSPD - Capital origin of [?this_country.GetNameDef] is [THIS.GetName]."
+					var:this_country = {
+						set_variable = {
+							capital_origin = PREV
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						NOT = {
+							has_variable = capital_origin
+						}
+						AND = {
+							has_variable = capital_origin
+							var:capital_origin = {
+								NOT = {
+									is_core_of = ROOT
+								}
+							}
+						}
+					}
+				}
+				if = {
+					limit = {
+						is_dynamic_country = yes
+					}
+					every_possible_country = {
+						limit = {
+							original_tag = ROOT
+							is_dynamic_country = no
+						}
+						var:capital_origin = {
+							#log = "GSPD - Capital origin of [ROOT.GetNameDef] is [THIS.GetName]."
+							ROOT = {
+								set_variable = {
+									capital_origin = PREV
+								}
+							}
+						}
+					}
+				}
+				else = {
+					capital_scope = {
+						#log = "GSPD - Capital origin of [ROOT.GetNameDef] is [THIS.GetName]."
+						ROOT = {
+							set_variable = {
+								capital_origin = PREV
+							}
+						}
+					}
+				}
+			}
+		}
+		# Update the current capital of the country
+		effect = {
+			every_possible_country = {
+				limit = {
+					exists = no
+					NOT = {
+						has_variable = capital_current
+					}
+				}
+				set_temp_variable = {
+					this_country = THIS
+				}
+				capital_scope = {
+					#log = "GSPD - Capital current of [?this_country.GetNameDef] is [THIS.GetName]."
+					var:this_country = {
+						set_variable = {
+							capital_current = PREV
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						NOT = {
+							has_variable = capital_current
+						}
+						AND = {
+							has_variable = capital_current
+							OR = {
+								var:capital_origin = {
+									is_owned_by = ROOT
+									NOT = {
+										state = ROOT.capital_current
+									}
+								}
+								var:capital_current = {
+									NOT = {
+										is_owned_by = ROOT
+									}
+								}
+							}
+						}
+					}
+				}
+				if = {
+					limit = {
+						has_variable = capital_origin
+						var:capital_origin = {
+							is_owned_by = ROOT
+						}
+					}
+					var:capital_origin = {
+						#log = "GSPD - Capital current of [ROOT.GetNameDef] is [THIS.GetName]."
+						ROOT = {
+							set_variable = {
+								capital_current = PREV
+							}
+						}
+					}
+				}
+				else = {
+					capital_scope = {
+						#log = "GSPD - Capital current of [ROOT.GetNameDef] is [THIS.GetName]."
+						ROOT = {
+							set_variable = {
+								capital_current = PREV
+							}
+						}
+					}
+				}
+			}
+		}
+		# Set controller to the new owner
+		effect = {
+			if = {
+				limit = {
+					any_owned_state = {
+						NOT = {
+							is_fully_controlled_by = ROOT
+						}
+						OR = {
+							is_fully_controlled_by = CONTROLLER
+							CONTROLLER = {
+								has_war = no
+							}
+						}
+						CONTROLLER = {
+							NOT = {
+								has_war_with = ROOT
+							}
+							OR = {
+								tag = ROOT
+								is_in_faction_with = ROOT
+								is_subject_of = ROOT
+								has_subject = ROOT
+							}
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						NOT = {
+							is_fully_controlled_by = ROOT
+						}
+						OR = {
+							is_fully_controlled_by = CONTROLLER
+							CONTROLLER = {
+								has_war = no
+							}
+						}
+						CONTROLLER = {
+							NOT = {
+								has_war_with = ROOT
+							}
+							OR = {
+								tag = ROOT
+								is_in_faction_with = ROOT
+								is_subject_of = ROOT
+								has_subject = ROOT
+							}
+						}
+					}
+					set_state_controller_to = ROOT
+				}
+			}
+		}
+		# Delete all arrays
+		effect = {
+			if = {
+				limit = {
+					any_state = {
+						is_in_array = {
+							array = ROOT.owned_states_peace_conference
+							value = THIS
+						}
+					}
+				}
+				clear_array = ROOT.owned_states_peace_conference
+				#log = "GSPD - Clear [ROOT.GetTag].owned_states_peace_conference"
+			}
+		}
+		# If a state is controlled by a nation with no owned states, give the control to the state to the OWNER of the state
+		effect = {
+			every_state = {
+				limit = {
+					CONTROLLER = {
+						check_variable = { THIS.num_owned_states < 1 }
+					}
+				}
+				CONTROLLER = {
+					delete_unit = {
+						disband = yes
+					}
+				}
+				set_state_controller_to = OWNER
+			}
+		}
+	}
+}

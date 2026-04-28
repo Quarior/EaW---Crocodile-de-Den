@@ -1,0 +1,14 @@
+﻿l_english:
+  RULE_OPTION_ENABLED:0 "Enabled"
+  RULE_OPTION_DISABLED:0 "Disabled"
+  RULE_OPTION_MAJOR:0 "Major"
+
+  RULE_GROUP_GSPD:0 "Generic Scripted Peace Deal"
+  RULE_GSPD_SCRIPTED_PEACE_DEAL:0 "Scripted peace deal"
+  RULE_OPTION_GSPD_SCRIPTED_PEACE_DEAL_ENABLED_DESC:0 "Scripted peace deal will happen."
+  RULE_OPTION_GSPD_SCRIPTED_PEACE_DEAL_DISABLED_DESC:0 "Scripted peace deal will not happen."
+
+  RULE_GSPD_SCRIPTED_PEACE_DEAL_BROKE_COUNTRY:0 "Dividing the country in the scripted peace deal"
+  RULE_OPTION_GSPD_SCRIPTED_PEACE_DEAL_BROKE_COUNTRY_ENABLED_DESC:0 "In the scripted peace deal, countries can be created if they have cores states, in addition to the zones occupied by that country."
+  RULE_OPTION_GSPD_SCRIPTED_PEACE_DEAL_BROKE_COUNTRY_MAJOR_DESC:0 "In the scripted peace deal, countries can be created if they have cores states, in addition to the zones occupied by that major country."
+  RULE_OPTION_GSPD_SCRIPTED_PEACE_DEAL_BROKE_COUNTRY_DISABLED_DESC:0 "In the scripted peace deal, the country was only divided into several zones of occupation."

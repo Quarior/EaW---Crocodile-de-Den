@@ -1,0 +1,1293 @@
+# set_temp_variable = {
+# 	master_country = THIS
+# }
+GSPD_set_up_occupation_zone = {
+	# From Automatic Occupation After Surrender
+	set_temp_variable = {
+		country_create_occupation_zone = THIS
+	}
+	set_country_flag = {
+		flag = GSPD_was_created
+		value = 1
+		days = 2
+	}
+	set_temp_variable = {
+		master_annex_country = 0
+	}
+	log = "GSPD - Scripted Peace Deal - Start to set up occupation of [?country_create_occupation_zone.GetNameDef] by [?master_country.GetNameDef]."
+	clear_temp_array = old_owned_state
+	every_owned_state = {
+		add_to_temp_array = {
+			array = old_owned_state
+			value = THIS
+		}
+	}
+	if = {
+		limit = {
+			all_of_scopes = {
+				array = old_owned_state
+				is_core_of = var:country_create_occupation_zone
+				is_controlled_by = var:master_country
+			}
+		}
+		set_temp_variable = {
+			master_annex_country = 1
+		}
+		log = "GSPD - Scripted Peace Deal - All cores states owned by [?country_create_occupation_zone.GetNameDef] are controlled by [?master_country.GetNameDef], so [?master_country.GetNameDef] will annex [?country_create_occupation_zone.GetNameDef]."
+		var:country_create_occupation_zone = {
+			var:master_country = {
+				annex_country = {
+					target = PREV
+					transfer_troops = no
+				}
+			}
+		}
+	}
+	var:master_country = {
+		every_controlled_state = {
+			limit = {
+				is_in_array = {
+					array = old_owned_state
+					value = THIS
+				}
+				# is_fully_controlled_by = CONTROLLER # To see if comment or not
+				is_core_of = var:country_create_occupation_zone
+				OR = {
+					is_core_of = var:master_country
+					is_claimed_by = var:master_country
+				}
+			}
+			if = {
+				limit = {
+					is_fully_controlled_by = CONTROLLER
+				}
+				transfer_state_to = var:master_country
+				log = "GSPD - Scripted Peace Deal - Transfer [THIS.GetName] to [?master_country.GetNameDef]."
+			}
+			else = {
+				set_state_owner_to = var:master_country
+				log = "GSPD - Scripted Peace Deal - Set owner of [THIS.GetName] to [?master_country.GetNameDef]."
+			}
+			remove_from_temp_array = {
+				array = old_owned_state
+				value = THIS
+			}
+		}
+		if = {
+			limit = {
+				OR = {
+					has_game_rule = {
+						rule = GSPD_SCRIPTED_PEACE_DEAL_BROKE_COUNTRY
+						option = ENABLED
+					}
+					AND = {
+						has_game_rule = {
+							rule = GSPD_SCRIPTED_PEACE_DEAL_BROKE_COUNTRY
+							option = MAJOR
+						}
+						var:country_create_occupation_zone = {
+							is_major = yes
+						}
+					}
+				}
+				var:country_create_occupation_zone = {
+					NOT = {
+						original_tag = var:master_country
+					}
+				}
+				any_controlled_state = {
+					is_in_array = {
+						array = old_owned_state
+						value = THIS
+					}
+					# is_fully_controlled_by = CONTROLLER # To see if comment or not
+					is_core_of = var:country_create_occupation_zone
+					NOT = {
+						is_core_of = var:master_country
+						is_claimed_by = var:master_country
+					}
+					any_country_with_core = {
+						OR = {
+							exists = no
+							AND = {
+								exists = yes
+								has_country_flag = GSPD_was_created
+							}
+						}
+						NOT = {
+							original_tag = var:master_country
+						}
+						NOT = {
+							original_tag = var:country_create_occupation_zone
+						}
+						any_core_state = {
+							state = PREV.PREV
+						}
+					}
+				}
+			}
+			var:country_create_occupation_zone = {
+				every_possible_country = {
+					limit = {
+						is_major = no
+						OR = {
+							exists = no
+							AND = {
+								exists = yes
+								has_country_flag = GSPD_was_created
+							}
+						}
+						NOT = {
+							original_tag = var:master_country
+						}
+						NOT = {
+							original_tag = var:country_create_occupation_zone
+						}
+						any_core_state = {
+							is_in_array = {
+								array = old_owned_state
+								value = THIS
+							}
+							is_controlled_by = var:master_country
+							# is_fully_controlled_by = CONTROLLER # To see if comment or not
+							NOT = {
+								is_core_of = var:master_country
+								is_claimed_by = var:master_country
+							}
+						}
+					}
+					set_temp_variable = {
+						this_country = THIS
+					}
+					set_country_flag = {
+						flag = GSPD_was_created
+						value = 1
+						days = 2
+					}
+					GSPD_set_up_occupation_zone_single = yes
+				}
+				
+				every_possible_country = {
+					limit = {
+						is_major = yes
+						OR = {
+							exists = no
+							AND = {
+								exists = yes
+								has_country_flag = GSPD_was_created
+							}
+						}
+						NOT = {
+							original_tag = var:master_country
+						}
+						NOT = {
+							original_tag = var:country_create_occupation_zone
+						}
+						any_core_state = {
+							is_in_array = {
+								array = old_owned_state
+								value = THIS
+							}
+							is_controlled_by = var:master_country
+							# is_fully_controlled_by = CONTROLLER # To see if comment or not
+							NOT = {
+								is_core_of = var:master_country
+								is_claimed_by = var:master_country
+							}
+						}
+					}
+					set_temp_variable = {
+						this_country = THIS
+					}
+					set_country_flag = {
+						flag = GSPD_was_created
+						value = 1
+						days = 2
+					}
+					GSPD_set_up_occupation_zone_single = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				var:country_create_occupation_zone = {
+					NOT = {
+						original_tag = var:master_country
+					}
+				}
+				any_controlled_state = {
+					is_in_array = {
+						array = old_owned_state
+						value = THIS
+					}
+					# is_fully_controlled_by = CONTROLLER # To see if comment or not
+					is_core_of = var:country_create_occupation_zone
+					NOT = {
+						is_core_of = var:master_country
+						is_claimed_by = var:master_country
+					}
+				}
+			}
+			var:country_create_occupation_zone = {
+				set_temp_variable = {
+					this_country = THIS
+				}
+				GSPD_set_up_occupation_zone_single = yes
+			}
+		}
+	}
+}
+
+GSPD_set_up_occupation_zone_single = {
+	# From Automatic Occupation After Surrender
+	log = "GSPD - Scripted Peace Deal - Set up occupation of [?this_country.GetNameDef] by [?master_country.GetNameDef]."
+	var:this_country = {
+		if = {
+			limit = {
+				any_other_country = {
+					original_tag = var:this_country
+					is_subject_of = var:master_country
+					has_autonomy_state = autonomy_occupation_zone
+				}
+			}
+			random_other_country = {
+				limit = {
+					original_tag = var:this_country
+					is_subject_of = var:master_country
+					has_autonomy_state = autonomy_occupation_zone
+				}
+				set_temp_variable = {
+					new_country = THIS
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				is_dynamic_country = yes
+				any_owned_state = {
+					any_country_with_core = {
+						original_tag = var:this_country
+						is_dynamic_country = no
+						exists = no
+					}
+				}
+			}
+			every_possible_country = {
+				limit = {
+					original_tag = var:this_country
+					is_dynamic_country = no
+					exists = no
+				}
+				random_core_state = {
+					limit = {
+						is_in_array = {
+							array = old_owned_state
+							value = THIS
+						}
+						is_controlled_by = var:master_country
+						# is_fully_controlled_by = CONTROLLER # To see if comment or not
+						NOT = {
+							is_core_of = var:master_country
+							is_claimed_by = var:master_country
+						}
+					}
+					if = {
+						limit = {
+							is_fully_controlled_by = CONTROLLER
+						}
+						transfer_state_to = PREV
+						log = "GSPD - Scripted Peace Deal - Transfer [THIS.GetName] to [PREV.GetNameDef] (occupation zone of [?master_country.GetNameDef])."
+					}
+					else = {
+						set_state_owner_to = PREV
+						log = "GSPD - Scripted Peace Deal - Set owner of [THIS.GetName] to [PREV.GetNameDef] (occupation zone of [?master_country.GetNameDef])."
+					}
+					remove_from_temp_array = {
+						array = old_owned_state
+						value = THIS
+					}
+				}
+				set_temp_variable = {
+					new_country = THIS
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				is_dynamic_country = no
+				exists = no
+				check_variable = {
+					master_annex_country = 1
+				}
+			}
+			set_temp_variable = {
+				new_country = THIS
+			}
+			random_core_state = {
+				limit = {
+					is_in_array = {
+						array = old_owned_state
+						value = THIS
+					}
+					is_controlled_by = var:master_country
+					# is_fully_controlled_by = CONTROLLER # To see if comment or not
+					NOT = {
+						is_core_of = var:master_country
+						is_claimed_by = var:master_country
+					}
+				}
+				if = {
+					limit = {
+						is_fully_controlled_by = CONTROLLER
+					}
+					transfer_state_to = var:new_country
+					log = "GSPD - Scripted Peace Deal - Transfer [THIS.GetName] to [?new_country.GetNameDef] (occupation zone of [?master_country.GetNameDef])."
+				}
+				else = {
+					set_state_owner_to = var:new_country
+					log = "GSPD - Scripted Peace Deal - Set owner of [THIS.GetName] to [?new_country.GetNameDef] (occupation zone of [?master_country.GetNameDef])."
+				}
+				remove_from_temp_array = {
+					array = old_owned_state
+					value = THIS
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				exists = no
+			}
+			set_temp_variable = {
+				new_country = THIS
+			}
+		}
+		else = {
+			create_dynamic_country = {
+				original_tag = var:this_country
+				set_temp_variable = {
+					new_country = THIS
+				}
+			}
+		}
+	}
+	var:new_country = {
+		if = {
+			limit = {
+				NOT = {
+					AND = {
+						is_subject_of = var:master_country
+						has_autonomy_state = autonomy_occupation_zone
+					}
+				}
+			}
+			set_occupation_zone = yes
+		}
+	}
+	var:master_country = {
+		every_controlled_state = {
+			limit = {
+				is_in_array = {
+					array = old_owned_state
+					value = THIS
+				}
+				# is_fully_controlled_by = CONTROLLER # To see if comment or not
+				is_core_of = var:new_country
+				NOT = {
+					is_core_of = var:master_country
+					is_claimed_by = var:master_country
+				}
+			}
+			if = {
+				limit = {
+					is_fully_controlled_by = CONTROLLER
+				}
+				transfer_state_to = var:new_country
+				log = "GSPD - Scripted Peace Deal - Transfer [THIS.GetName] to [?new_country.GetNameDef] (occupation zone of [?master_country.GetNameDef])."
+			}
+			else = {
+				set_state_owner_to = var:new_country
+				log = "GSPD - Scripted Peace Deal - Set owner of [THIS.GetName] to [?new_country.GetNameDef] (occupation zone of [?master_country.GetNameDef])."
+			}
+			remove_from_temp_array = {
+				array = old_owned_state
+				value = THIS
+			}
+		}
+	}
+}
+
+GSPD_transfer_state = {
+	# Contested owner
+	every_country = {
+		limit = {
+			has_war_with = FROM
+			OR = {
+				tag = ROOT
+				is_subject_of = ROOT
+				is_in_faction_with = ROOT
+			}
+			set_temp_variable = {
+				country_to_check = THIS
+			}
+			FROM = {
+				any_owned_state = {
+					OR = {
+						AND = {
+							var:country_to_check = {
+								tag = ROOT
+							}
+						}
+						AND = {
+							var:country_to_check = {
+								NOT = {
+									tag = ROOT
+								}
+							}
+							NOT = {
+								has_contested_owner = ROOT
+							}
+						}
+					}
+					has_contested_owner = var:country_to_check
+					CONTROLLER = {
+						has_war_with = FROM
+						OR = {
+							tag = var:country_to_check
+							tag = ROOT
+							is_subject_of = ROOT
+							AND = {
+								ROOT = {
+									is_faction_leader = yes
+								}
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+			}
+		}
+		set_temp_variable = {
+			this_country = THIS
+		}
+		FROM = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						AND = {
+							var:this_country = {
+								tag = ROOT
+							}
+						}
+						AND = {
+							var:this_country = {
+								NOT = {
+									tag = ROOT
+								}
+							}
+							NOT = {
+								has_contested_owner = ROOT
+							}
+						}
+					}
+					has_contested_owner = var:this_country
+					CONTROLLER = {
+						has_war_with = FROM
+						OR = {
+							tag = var:this_country
+							tag = ROOT
+							is_subject_of = ROOT
+							AND = {
+								ROOT = {
+									is_faction_leader = yes
+								}
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				if = {
+					limit = {
+						is_fully_controlled_by = CONTROLLER
+					}
+					transfer_state_to = var:this_country
+					log = "GSPD - Scripted Peace Deal - Transfer the state of [THIS.GetName] to [?this_country.GetNameDef]"
+				}
+				else = {
+					set_state_owner_to = var:this_country
+					log = "GSPD - Scripted Peace Deal - Set the owner of the state of [THIS.GetName] to [?this_country.GetNameDef]"
+				}
+				remove_from_array = {
+					array = FROM.owned_states_peace_conference
+					value = THIS
+				}
+			}
+		}
+	}
+	# Claim
+	every_country = {
+		limit = {
+			has_war_with = FROM
+			OR = {
+				tag = ROOT
+				is_subject_of = ROOT
+				is_in_faction_with = ROOT
+			}
+			set_temp_variable = {
+				country_to_check = THIS
+			}
+			FROM = {
+				any_owned_state = {
+					OR = {
+						AND = {
+							var:country_to_check = {
+								tag = ROOT
+							}
+						}
+						AND = {
+							var:country_to_check = {
+								NOT = {
+									tag = ROOT
+								}
+							}
+							NOT = {
+								is_claimed_by = ROOT
+							}
+						}
+					}
+					is_claimed_by = var:country_to_check
+					CONTROLLER = {
+						has_war_with = FROM
+						OR = {
+							tag = var:country_to_check
+							tag = ROOT
+							is_subject_of = ROOT
+							AND = {
+								ROOT = {
+									is_faction_leader = yes
+								}
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+			}
+		}
+		set_temp_variable = {
+			this_country = THIS
+		}
+		FROM = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						AND = {
+							var:this_country = {
+								tag = ROOT
+							}
+						}
+						AND = {
+							var:this_country = {
+								NOT = {
+									tag = ROOT
+								}
+							}
+							NOT = {
+								is_claimed_by = ROOT
+							}
+						}
+					}
+					is_claimed_by = var:this_country
+					CONTROLLER = {
+						has_war_with = FROM
+						OR = {
+							tag = var:this_country
+							tag = ROOT
+							is_subject_of = ROOT
+							AND = {
+								ROOT = {
+									is_faction_leader = yes
+								}
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				if = {
+					limit = {
+						is_fully_controlled_by = CONTROLLER
+					}
+					transfer_state_to = var:this_country
+					log = "GSPD - Scripted Peace Deal - Transfer the state of [THIS.GetName] to [?this_country.GetNameDef]"
+				}
+				else = {
+					set_state_owner_to = var:this_country
+					log = "GSPD - Scripted Peace Deal - Set the owner of the state of [THIS.GetName] to [?this_country.GetNameDef]"
+				}
+				remove_from_array = {
+					array = FROM.owned_states_peace_conference
+					value = THIS
+				}
+			}
+		}
+	}
+	# Core
+	every_country = {
+		limit = {
+			has_war_with = FROM
+			OR = {
+				tag = ROOT
+				is_subject_of = ROOT
+				is_in_faction_with = ROOT
+			}
+			set_temp_variable = {
+				country_to_check = THIS
+			}
+			FROM = {
+				any_owned_state = {
+					OR = {
+						AND = {
+							var:country_to_check = {
+								tag = ROOT
+							}
+						}
+						AND = {
+							var:country_to_check = {
+								NOT = {
+									tag = ROOT
+								}
+							}
+							NOT = {
+								is_core_of = ROOT
+							}
+						}
+					}
+					is_core_of = var:country_to_check
+					CONTROLLER = {
+						has_war_with = FROM
+						OR = {
+							tag = var:country_to_check
+							tag = ROOT
+							is_subject_of = ROOT
+							AND = {
+								ROOT = {
+									is_faction_leader = yes
+								}
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+			}
+		}
+		set_temp_variable = {
+			this_country = THIS
+		}
+		FROM = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						AND = {
+							var:this_country = {
+								tag = ROOT
+							}
+						}
+						AND = {
+							var:this_country = {
+								NOT = {
+									tag = ROOT
+								}
+							}
+							NOT = {
+								is_core_of = ROOT
+							}
+						}
+					}
+					is_core_of = var:this_country
+					CONTROLLER = {
+						has_war_with = FROM
+						OR = {
+							tag = var:this_country
+							tag = ROOT
+							is_subject_of = ROOT
+							AND = {
+								ROOT = {
+									is_faction_leader = yes
+								}
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				if = {
+					limit = {
+						is_fully_controlled_by = CONTROLLER
+					}
+					transfer_state_to = var:this_country
+					log = "GSPD - Scripted Peace Deal - Transfer the state of [THIS.GetName] to [?this_country.GetNameDef]"
+				}
+				else = {
+					set_state_owner_to = var:this_country
+					log = "GSPD - Scripted Peace Deal - Set the owner of the state of [THIS.GetName] to [?this_country.GetNameDef]"
+				}
+				remove_from_array = {
+					array = FROM.owned_states_peace_conference
+					value = THIS
+				}
+			}
+		}
+	}
+	
+	
+	# For state where nobody has core
+	FROM = {
+		every_owned_state = {
+			limit = {
+				CONTROLLER = {
+					OR = {
+						tag = ROOT
+						is_in_faction_with = ROOT
+						is_subject_of = ROOT
+					}
+				}
+				all_of_scopes = {
+					array = global.countries
+					all_core_state = {
+						NOT = {
+							state = PREV.PREV
+						}
+					}
+				}
+			}
+			set_temp_variable = {
+				this_country = CONTROLLER
+			}
+			if = {
+				limit = {
+					is_fully_controlled_by = CONTROLLER
+				}
+				transfer_state_to = var:this_country
+				log = "GSPD - Scripted Peace Deal - Transfer the state of [THIS.GetName] to [?this_country.GetNameDef]"
+			}
+			else = {
+				set_state_owner_to = var:this_country
+				log = "GSPD - Scripted Peace Deal - Set the owner of the state of [THIS.GetName] to [?this_country.GetNameDef]"
+			}
+			remove_from_array = {
+				array = FROM.owned_states_peace_conference
+				value = THIS
+			}
+		}
+	}
+}
+
+GSPD_puppet_transfer_controls_state_to_overlord = {
+	every_country = {
+		limit = {
+			num_subjects > 0
+			OR = {
+				tag = ROOT
+				is_in_faction_with = ROOT
+			}
+		}
+		set_temp_variable = {
+			master_country = THIS
+		}
+		every_subject_country = {
+			limit = {
+				OR = {
+					is_puppet = yes
+					has_autonomy_state = autonomy_supervised_state
+				}
+				any_state = {
+					is_in_array = {
+						array = FROM.owned_states_peace_conference
+						value = THIS
+					}
+					is_controlled_by = PREV
+				}
+			}
+			set_temp_variable = {
+				this_country = THIS
+			}
+			every_state = {
+				limit = {
+					is_in_array = {
+						array = FROM.owned_states_peace_conference
+						value = THIS
+					}
+					CONTROLLER = {
+						tag = var:this_country
+					}
+				}
+				set_state_controller_to = var:master_country
+			}
+		}
+	}
+}
+
+GSPD_FROM_broke_country = {
+	every_possible_country = {
+		limit = {
+			NOT = {
+				tag = ROOT
+			}
+			NOT = {
+				is_in_faction_with = ROOT
+			}
+			NOT = {
+				is_subject_of = ROOT
+			}
+			NOT = {
+				tag = FROM
+			}
+			NOT = {
+				is_in_faction_with = FROM
+			}
+			NOT = {
+				is_subject_of = FROM
+			}
+			NOT = {
+				original_tag = ROOT
+			}
+			NOT = {
+				original_tag = FROM
+			}
+			is_dynamic_country = no
+			any_state = {
+				is_in_array = {
+					array = FROM.owned_states_peace_conference
+					value = THIS
+				}
+			}
+			any_core_state = {
+				is_in_array = {
+					array = FROM.owned_states_peace_conference
+					value = THIS
+				}
+				OR = {
+					NOT = {
+						is_core_of = FROM
+					}
+					AND = {
+						PREV.PREV = {
+							OR = {
+								exists = no
+								AND = {
+									exists = yes
+									has_country_flag = GSPD_was_created
+								}
+							}
+						}
+						OR = {
+							has_game_rule = {
+								rule = GSPD_SCRIPTED_PEACE_DEAL_BROKE_COUNTRY
+								option = ENABLED
+							}
+							AND = {
+								has_game_rule = {
+									rule = GSPD_SCRIPTED_PEACE_DEAL_BROKE_COUNTRY
+									option = MAJOR
+								}
+								FROM = {
+									is_major = yes
+								}
+							}
+						}
+					}
+				}
+				CONTROLLER = {
+					OR = {
+						tag = ROOT
+						is_in_faction_with = ROOT
+						is_subject_of = ROOT
+					}
+					OR = {
+						has_war_with = FROM
+						tag = ROOT
+					}
+				}
+			}
+		}
+		set_temp_variable = {
+			country_loser = THIS
+		}
+		set_country_flag = {
+			flag = GSPD_was_created
+			value = 1
+			days = 2
+		}
+		if = {
+			limit = {
+				exists = yes
+			}
+			set_temp_variable = {
+				country_exist_before = 1
+			}
+		}
+		else = {
+			set_temp_variable = {
+				country_exist_before = 0
+			}
+		}
+		clear_temp_array = FROM_no_core_states
+		every_core_state = {
+			limit = {
+				is_in_array = {
+					array = FROM.owned_states_peace_conference
+					value = THIS
+				}
+				CONTROLLER = {
+					OR = {
+						tag = ROOT
+						is_in_faction_with = ROOT
+						is_subject_of = ROOT
+					}
+				}
+			}
+			set_state_owner_to = PREV
+			remove_from_array = {
+				array = FROM.owned_states_peace_conference
+				value = THIS
+			}
+			add_to_temp_array = {
+				array = FROM_no_core_states
+				value = THIS
+			}
+		}
+		GSPD_country_loser_get_controller_capital = yes
+		if = {
+			limit = {
+				check_variable = {
+					country_exist_before = 0
+				}
+				any_state = {
+					is_in_array = {
+						array = FROM_no_core_states
+						value = THIS
+					}
+				}
+				all_of_scopes = {
+					array = FROM_no_core_states
+					is_controlled_by = var:controller_capital
+					var:controller_capital = {
+						OR = {
+							tag = ROOT
+							is_in_faction_with = ROOT
+							is_subject_of = ROOT
+						}
+						OR = {
+							has_war_with = FROM
+							tag = ROOT
+						}
+					}
+				}
+			}
+			var:controller_capital = {
+				set_temp_variable = {
+					master_country = THIS
+				}
+			}
+			every_core_state = {
+				limit = {
+					is_owned_by = PREV
+					CONTROLLER = {
+						OR = {
+							tag = ROOT
+							is_in_faction_with = ROOT
+							is_subject_of = ROOT
+						}
+						OR = {
+							has_war_with = FROM
+							tag = ROOT
+						}
+					}
+				}
+				set_state_controller_to = PREV
+			}
+			if = {
+				limit = {
+					exists = yes
+				}
+				var:master_country = {
+					set_autonomy = {
+						target = PREV
+						autonomy_state = autonomy_supervised_state
+						freedom_level = 0.001
+					}
+				}
+			}
+		}
+		else = {
+			every_other_country = {
+				limit = {
+					has_war_with = FROM
+					OR = {
+						is_subject_of = ROOT
+						is_in_faction_with = ROOT
+					}
+					any_controlled_state = {
+						is_owned_by = PREV
+						NOT = {
+							is_core_of = FROM
+						}
+						#is_fully_controlled_by = CONTROLLER
+						is_core_of = PREV
+					}
+				}
+				set_temp_variable = {
+					master_country = THIS
+				}
+				var:master_country = {
+					var:country_loser = {
+						GSPD_set_up_occupation_zone = yes
+						set_truce = {
+							target = PREV
+							days = 183
+						}
+					}
+				}
+				
+			}
+			if = {
+				limit = {
+					ROOT = {
+						any_controlled_state = {
+							is_owned_by = PREV
+							NOT = {
+								is_core_of = FROM
+							}
+							#is_fully_controlled_by = CONTROLLER
+							is_core_of = PREV
+						}
+					}
+				}
+				ROOT = {
+					set_temp_variable = {
+						master_country = THIS
+					}
+				}
+				var:master_country = {
+					var:country_loser = {
+						GSPD_set_up_occupation_zone = yes
+						set_truce = {
+							target = PREV
+							days = 183
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+# set_temp_variable = {
+# 	country_loser = THIS
+# }
+GSPD_country_loser_get_controller_capital = {
+	var:country_loser = {
+		#log = "GSPD - Country loser = [?country_loser.GetName] - Capital current = [?capital_current.GetName]"
+		var:capital_current = {
+			CONTROLLER = {
+				set_temp_variable = {
+					controller_capital = THIS
+				}
+				#log = "controller_capital = [THIS.GetName]"
+			}
+		}
+	}
+}
+
+GSPD_scripted_peace_deal_effect = {
+	set_temp_variable = {
+		country_loser = FROM
+	}
+	
+	GSPD_country_loser_get_controller_capital = yes
+	
+	# If FROM is full controlled by one of this country, this country will annex/puppet FROM
+	if = {
+		limit = {
+			FROM = {
+				exists = yes
+			}
+			any_state = {
+				is_in_array = {
+					array = FROM.owned_states_peace_conference
+					value = THIS
+				}
+			}
+			all_of_scopes = {
+				array = FROM.owned_states_peace_conference
+				is_core_of = FROM
+				is_controlled_by = var:controller_capital
+				var:controller_capital = {
+					OR = {
+						tag = ROOT
+						is_in_faction_with = ROOT
+						is_subject_of = ROOT
+					}
+					OR = {
+						has_war_with = FROM
+						tag = ROOT
+					}
+				}
+			}
+		}
+		log = "GSPD - Scripted Peace Deal - [FROM.GetNameDefCap] is full controlled by [ROOT.GetNameDef] or one of him ally."
+		var:controller_capital = {
+			set_temp_variable = {
+				master_country = THIS
+			}
+			white_peace = FROM
+			if = {
+				limit = {
+					FROM = {
+						all_owned_state = {
+							OR = {
+								is_core_of = var:master_country
+								is_claimed_by = var:master_country
+							}
+						}
+					}
+				}
+				annex_country = {
+					target = FROM
+					transfer_troops = no
+				}
+			}
+			else = {
+				set_autonomy = {
+					target = FROM
+					autonomy_state = autonomy_supervised_state
+					freedom_level = 0.001
+				}
+			}
+		}
+	}
+	# Otherwise, split it
+	else = {
+		every_other_country = {
+			limit = {
+				has_war_with = FROM
+				OR = {
+					is_subject_of = ROOT
+					is_in_faction_with = ROOT
+				}
+				any_controlled_state = {
+					is_owned_by = FROM
+					#is_fully_controlled_by = CONTROLLER
+					is_core_of = FROM
+				}
+			}
+			set_temp_variable = {
+				master_country = THIS
+			}
+			var:master_country = {
+				FROM = {
+					GSPD_set_up_occupation_zone = yes
+					set_truce = {
+						target = PREV
+						days = 183
+					}
+				}
+			}
+			
+		}
+		if = {
+			limit = {
+				ROOT = {
+					any_controlled_state = {
+						is_owned_by = FROM
+						#is_fully_controlled_by = CONTROLLER
+						is_core_of = FROM
+					}
+				}
+			}
+			ROOT = {
+				set_temp_variable = {
+					master_country = THIS
+				}
+			}
+			var:master_country = {
+				FROM = {
+					GSPD_set_up_occupation_zone = yes
+					set_truce = {
+						target = PREV
+						days = 183
+					}
+				}
+			}
+		}
+	}
+}
+
+GSPD_peace_gui_effect = {
+	if = {
+		limit = {
+			FROM = {
+				is_subject = no
+				OR = {
+					is_faction_leader = yes
+					is_in_faction = no
+				}
+				capital_scope = {
+					CONTROLLER = {
+						has_war_with = FROM
+						OR = {
+							tag = ROOT
+							is_in_faction_with = ROOT
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+		}
+		set_temp_variable = {
+			loser_country_temp = FROM
+		}
+		set_temp_variable = {
+			loser_capital_temp = FROM.capital_current
+		}
+		FROM = {
+			capital_scope = {
+				CONTROLLER = {
+					if = {
+						limit = {
+							is_subject = yes
+						}
+						set_temp_variable = {
+							winner_country_temp = OVERLORD
+						}
+					}
+					else = {
+						set_temp_variable = {
+							winner_country_temp = THIS
+						}
+					}
+				}
+			}
+		}
+		GSPD_popup_effect = yes
+	}
+}
+
+GSPD_popup_effect = {
+	add_to_variable = {
+		global.GSPD_num_peace_deal = 1
+	}
+	every_country = {
+		set_variable = {
+			GSPD_loser_country = loser_country_temp
+		}
+		set_variable = {
+			GSPD_loser_capital = loser_capital_temp
+		}
+		set_variable = {
+			GSPD_winner_country = winner_country_temp
+		}
+		set_country_flag = {
+			flag = show_GSPD_peace_gui
+			value = 1
+			days = 15
+		}
+	}
+}

@@ -1,0 +1,4 @@
+﻿l_french:
+  GSPD_PEACE_POPUP_TITLE:0 "Traité de [?GSPD_loser_capital.GetCapitalVictoryPointName]"
+  GSPD_PEACE_POPUP_MESSAGE:1 "Un §Ytraité de paix§! a été signée entre §Y[?GSPD_loser_country.GetFlag] [?GSPD_loser_country.GetNameDef]§! et §Y[?GSPD_winner_country.GetFlag] [?GSPD_winner_country.GetNameDef]§!."
+  GSPD_PEACE_POPUP_CLOSE:0 "Fermer"
