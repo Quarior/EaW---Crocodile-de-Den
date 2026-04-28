@@ -157,4 +157,8 @@ HIE = {
 
 CGI = {
 	recruit_character = CGI_Quarior_Amastacia
+	add_timed_idea = {
+		idea = communist_influence
+		days = 720
+	}
 }

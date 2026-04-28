@@ -83,7 +83,6 @@ bookmarks = {
 			minor = yes
 			history = "SLC_GATHERING_STORM_DESC"
 			ideology = fascism
-			new_content = yes
 			ideas = {
 				SLC_junta_armed_forces
 				SLC_zwahile_collaboration
@@ -94,19 +93,16 @@ bookmarks = {
 				SLC_creation_nation_state
 			}
 		}
-		"SON"={
+		"MAZ"={
 			minor = yes
-			history = "SON_GATHERING_STORM_DESC"
-			ideology = fascism
-			new_content = yes
+			history = "MAZ_GATHERING_STORM_DESC"
+			ideology = neutrality
 			ideas = {
-				SON_kingdom_with_no_king
-				SON_caste_system
+				zebrica_legacy_of_storm1
+				MAZ_destroyed_army
+				MAZ_gold_mines
 			}
 			focuses = {
-				SON_search_for_royal_family
-				SON_the_four_oaths
-				SON_revolutionary_manifesto
 			}
 		}
 		"KXN"={
@@ -167,6 +163,18 @@ bookmarks = {
 				WAR_reeling_from_shock
 				WAR_proper_coronation
 				WAR_a_fresh_start
+			}
+		}
+		"CGI"={
+			minor = yes
+			history = "CGI_GATHERING_STORM_DESC"
+			ideology = neutrality
+			ideas = {
+				zebrica_legacy_of_storm3
+				CGI_diamond_road
+				communist_influence
+			}
+			focuses = {
 			}
 		}
 
