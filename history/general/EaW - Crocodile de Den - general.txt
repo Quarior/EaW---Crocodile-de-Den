@@ -162,3 +162,10 @@ CGI = {
 		days = 720
 	}
 }
+
+HIP = {
+	set_capital = {
+		state = 697
+		remember_old_capital = yes
+	}
+}

@@ -150,19 +150,15 @@ bookmarks = {
 				TBK_new_tobuck
 			}
 		}
-		"WAR"={
+		"WIN"={
 			minor = yes
-			history = "WAR_GATHERING_STORM_DESC"
-			ideology = democratic
+			history = "WIN_GATHERING_STORM_DESC"
+			ideology = neutrality
 			ideas = {
-				WAR_fervent_civil_unrest
-				WAR_hippogriffian_aid
-				WAR_devastated_economy
+				WIN_the_great_game
 			}
 			focuses = {
-				WAR_reeling_from_shock
-				WAR_proper_coronation
-				WAR_a_fresh_start
+				WIN_the_establishment
 			}
 		}
 		"CGI"={
