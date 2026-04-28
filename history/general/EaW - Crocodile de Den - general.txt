@@ -176,3 +176,5 @@ IDT = {
 		remember_old_capital = no
 	}
 }
+
+1201 = { set_demilitarized_zone = no }

@@ -72,6 +72,18 @@ bookmarks = {
 				ZAR_WORM_RISES
 			}
 		}
+		"OLV"={
+			history = "OLV_GATHERING_STORM_DESC"
+			ideology = neutrality
+			ideas = {
+				primitive_economy
+			}
+			focuses = {
+				OLV_rule_of_the_law
+				OLV_rule_of_the_crown
+				OLV_rule_of_the_strongest
+			}
+		}
 
 		#"---"={
 		#	history = "OTHER_GATHERING_STORM_DESC"
@@ -159,19 +171,6 @@ bookmarks = {
 			}
 			focuses = {
 				WIN_the_establishment
-			}
-		}
-		"OLV"={
-			minor = yes
-			history = "OLV_GATHERING_STORM_DESC"
-			ideology = neutrality
-			ideas = {
-				primitive_economy
-			}
-			focuses = {
-				OLV_rule_of_the_law
-				OLV_rule_of_the_crown
-				OLV_rule_of_the_strongest
 			}
 		}
 		"CGI"={

@@ -5,8 +5,8 @@ state={
 	state_category = large_island
 
 	history={
-		owner = WIN
-		add_core_of = WIN
+		owner = OLV
+		add_core_of = OLV
 		add_core_of = HIP
 		buildings = {
 			infrastructure = 2
