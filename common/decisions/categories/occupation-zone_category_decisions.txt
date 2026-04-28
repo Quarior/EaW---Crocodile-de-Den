@@ -1,0 +1,23 @@
+occupation_zone_category = {
+	icon = GFX_decision_category_autonomy_occupation_zone
+	
+	visible = {
+		ROOT = {
+			NOT = {
+				has_country_flag = nation_can_be_colonize
+			}
+			NOT = {
+				has_autonomy_state = autonomy_occupation_zone
+			}
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_AI_CAN_USE
+						option = DISABLED
+					}
+				}
+				is_ai = no
+			}
+		}
+	}
+}

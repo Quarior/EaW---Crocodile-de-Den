@@ -1,0 +1,9 @@
+﻿l_english:
+  occupation_zone_category:0 "Occupation Zone"
+  install_occupation_zone:0 "Install occupation zone in [FROM.GetNameDef]"
+  annex_occupation_zone:0 "Annex [FROM.GetNameDef]"
+  is_colonial_state_started_tt:0 "Is a colonial state at the start of the game of [?country_to_check.GetNonIdeologyName]"
+  is_colonial_state_started_tt_NOT:0 "Isn't a colonial state at the start of the game of [?country_to_check.GetNonIdeologyName]"
+  merge_occupation_zone:0 "Merge the occupation zone of [FROM.GetName] with that of [FROM.capital.GetCapitalVictoryPointName]"
+  take_over_occupation_zone:0 "Take control of [FROM.GetNameDef]"
+  take_over_occupation_zone_desc:0 "One of our subjects has this area of occupation; we should take control of it."

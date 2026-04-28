@@ -1,0 +1,4 @@
+﻿l_french:
+  COUNTRY_autonomy_occupation_zone:0 "Zone d'occupation $OVERLORDADJ$ en $NONIDEOLOGY$"
+  COUNTRY_autonomy_occupation_zone_DEF:0 "la Zone d'occupation $OVERLORDADJ$ en $NONIDEOLOGY$"
+  

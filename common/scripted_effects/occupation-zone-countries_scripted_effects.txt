@@ -1,0 +1,35 @@
+# set_temp_variable = { master_country = ROOT }
+set_occupation_zone = {
+	hidden_effect = {
+		set_temp_variable = {
+			subject_country = THIS
+		}
+	}
+	hidden_effect = {
+		var:subject_country = {
+			set_country_flag = set_up_occupation_country
+		}
+	}
+	var:master_country = {
+		set_autonomy = {
+			target = var:subject_country
+			autonomy_state = autonomy_occupation_zone
+		}
+	}
+	hidden_effect = {
+		var:subject_country = {
+			clr_country_flag = set_up_occupation_country
+			clr_country_flag = nation_can_be_colonize
+		}
+	}
+	if = {
+		limit = {
+			var:subject_country = {
+				exists = no
+			}
+		}
+		var:subject_country = {
+			inherit_technology = var:master_country
+		}
+	}
+}

@@ -1,0 +1,353 @@
+on_actions = {
+	on_startup = {
+		# set_variable global.OCCUPATION_ZONE_COMPLIANCE_MINIMUM & global.OCCUPATION_ZONE_COMPLIANCE_MAXIMUM
+		effect = {
+			# set_variable global.OCCUPATION_ZONE_COMPLIANCE_MINIMUM
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MINIMUM
+						option = RULE_OPTION_0
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MINIMUM value = 0 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MINIMUM
+						option = RULE_OPTION_5
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MINIMUM value = 5 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MINIMUM
+						option = RULE_OPTION_10
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MINIMUM value = 10 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MINIMUM
+						option = RULE_OPTION_15
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MINIMUM value = 15 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MINIMUM
+						option = RULE_OPTION_20
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MINIMUM value = 20 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MINIMUM
+						option = RULE_OPTION_25
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MINIMUM value = 25 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MINIMUM
+						option = RULE_OPTION_30
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MINIMUM value = 30 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MINIMUM
+						option = RULE_OPTION_35
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MINIMUM value = 35 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MINIMUM
+						option = RULE_OPTION_40
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MINIMUM value = 40 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MINIMUM
+						option = RULE_OPTION_45
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MINIMUM value = 45 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MINIMUM
+						option = RULE_OPTION_50
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MINIMUM value = 50 }
+			}
+			
+			# set_variable global.OCCUPATION_ZONE_COMPLIANCE_MAXIMUM
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MAXIMUM
+						option = RULE_OPTION_50
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MAXIMUM value = 50 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MAXIMUM
+						option = RULE_OPTION_55
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MAXIMUM value = 55 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MAXIMUM
+						option = RULE_OPTION_60
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MAXIMUM value = 60 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MAXIMUM
+						option = RULE_OPTION_65
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MAXIMUM value = 65 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MAXIMUM
+						option = RULE_OPTION_70
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MAXIMUM value = 70 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MAXIMUM
+						option = RULE_OPTION_75
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MAXIMUM value = 75 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MAXIMUM
+						option = RULE_OPTION_80
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MAXIMUM value = 80 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MAXIMUM
+						option = RULE_OPTION_85
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MAXIMUM value = 85 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MAXIMUM
+						option = RULE_OPTION_90
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MAXIMUM value = 90 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MAXIMUM
+						option = RULE_OPTION_95
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MAXIMUM value = 95 }
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = OCCUPATION_ZONE_COMPLIANCE_MAXIMUM
+						option = RULE_OPTION_100
+					}
+				}
+				set_variable = { var = global.OCCUPATION_ZONE_COMPLIANCE_MAXIMUM value = 100 }
+			}
+		}
+		# Get colonial states for avoid to create occupation zone
+		effect = {
+			every_country = {
+				every_owned_state = {
+					limit = {
+						NOT = {
+							is_core_of = PREV
+						}
+						OR = {
+							has_resistance = no
+							compliance > 2.5
+						}
+					}
+					add_to_array = {
+						array = PREV.colonial_states_started
+						value = THIS
+					}
+				}
+			}
+		}
+	}
+	# Affect on ROOT
+	on_weekly = {
+		# Put a country flag if is a occupation zone, otherwise, remove it
+		effect = {
+			if = {
+				limit = {
+					has_autonomy_state = autonomy_occupation_zone
+					NOT = {
+						has_country_flag = autonomy_occupation_zone
+					}
+				}
+				set_country_flag = autonomy_occupation_zone
+				clr_country_flag = set_up_occupation_country
+			}
+			else_if = {
+				limit = {
+					NOT = {
+						has_autonomy_state = autonomy_occupation_zone
+					}
+					has_country_flag = autonomy_occupation_zone
+				}
+				clr_country_flag = autonomy_occupation_zone
+			}
+		}
+	}
+	
+	#ROOT is subject FROM is overlord
+	on_subject_annexed = {
+		# FROM get a compliance bonus when annexed a occupation zone
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = autonomy_occupation_zone
+				}
+				every_core_state = {
+					limit = {
+						is_owned_by = ROOT
+					}
+					add_claim_by = FROM
+					if = {
+						limit = {
+							is_fully_controlled_by = ROOT
+						}
+						transfer_state_to = FROM
+						add_compliance = 35
+					}
+				}
+				clr_country_flag = autonomy_occupation_zone
+				clr_country_flag = set_up_occupation_country
+			}
+		}
+	}
+	
+	#used when puppeting in a peace conference
+	#ROOT = nation being puppeted, FROM = overlord
+	on_puppet = {
+		effect = {
+			if = {
+				limit = {
+					any_country_with_original_tag = {
+						original_tag_to_check = ROOT
+						has_country_flag = set_up_occupation_country
+					}
+				}
+				every_possible_country = {
+					limit = {
+						original_tag = ROOT
+					}
+					set_country_flag = set_up_occupation_country
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = {
+					ROOT = {
+						is_subject_of = FROM
+						has_country_flag = set_up_occupation_country
+					}
+				}
+				FROM = {
+					set_autonomy = {
+						target = ROOT
+						autonomy_state = autonomy_occupation_zone
+					}
+				}
+				log = "Occupation Zone - [ROOT.GetNameDef] became a occupation zone of [FROM.GetNameDef]"
+			}
+		}
+	}
+	
+	#ROOT = nation being puppeted, FROM = overlord
+	on_release_as_puppet = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = set_up_occupation_country
+				}
+				clr_country_flag = set_up_occupation_country
+			}
+		}
+	}
+
+	# Apply on ROOT
+	on_daily = {
+		effect = {
+			set_temp_variable = { country_to_check = THIS }
+			every_state = {
+				limit = {
+					is_colonial_state_started = yes
+					OWNER = {
+						NOT = {
+							original_tag = ROOT
+						}
+					}
+				}
+				ROOT = {
+					remove_from_array = {
+						array = colonial_states_started
+						value = PREV
+					}
+				}
+			}
+		}
+	}
+}

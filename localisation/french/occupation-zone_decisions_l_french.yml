@@ -1,0 +1,9 @@
+﻿l_french:
+  occupation_zone_category:0 "Zone d'Occupation"
+  install_occupation_zone:0 "Installer une zone d'occupation [FROM.GetAuEnANP] [FROM.GetName]"
+  annex_occupation_zone:0 "Annexer [FROM.GetNameDef]"
+  is_colonial_state_started_tt:0 "Est un état colonial en début de partie de [?country_to_check.GetNonIdeologyNameDef]"
+  is_colonial_state_started_tt_NOT:0 "N'est pas un état colonial en début de partie de [?country_to_check.GetNonIdeologyNameDef]"
+  merge_occupation_zone:0 "Fusionner les zone d'occupations de [FROM.GetName] avec celui de [FROM.capital.GetCapitalVictoryPointName]"
+  take_over_occupation_zone:0 "Prendre le contrôle de [FROM.GetNameDef]"
+  take_over_occupation_zone_desc:0 "Un de nos sujet possède cette zone d'occupation, nous devrions prendre le contrôle de celle-ci."

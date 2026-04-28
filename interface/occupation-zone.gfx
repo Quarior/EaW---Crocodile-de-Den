@@ -1,0 +1,13 @@
+spriteTypes = {
+	### autonomy
+	spriteType = {
+		name = "GFX_autonomy_occupation_zone_icon"
+		texturefile = "gfx/interface/autonomy/autonomy_occupation_zone_icon.dds"
+	}
+
+	### decision category
+	spriteType = {
+		name = "GFX_decision_category_autonomy_occupation_zone"
+		texturefile = "gfx/interface/decisions/decision_category_occupation_zone.dds"
+	}
+}

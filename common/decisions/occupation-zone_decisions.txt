@@ -1,0 +1,671 @@
+occupation_zone_category = {
+	install_occupation_zone = {
+		icon = generic_prepare_civil_war
+		
+		cost = 0
+		
+		fire_only_once = no
+		
+		available = {
+			FROM = {
+				any_core_state = {
+					set_temp_variable = { country_to_check = ROOT }
+					is_colonial_state_started = no
+					NOT = {
+						is_claimed_by = ROOT
+						is_core_of = ROOT
+					}
+					AND = {
+						compliance < global.OCCUPATION_ZONE_COMPLIANCE_MAXIMUM
+						compliance > global.OCCUPATION_ZONE_COMPLIANCE_MINIMUM
+					}
+					is_fully_controlled_by = ROOT
+				}
+			}
+		}
+		
+		visible = {
+			ROOT = {
+				capital_scope = {
+					NOT = {
+						is_core_of = FROM
+					}
+				}
+			}
+			FROM = {
+				NOT = {
+					original_tag = ROOT
+				}
+				OR = {
+					is_dynamic_country = no
+					AND = {
+						is_dynamic_country = yes
+						all_other_country = {
+							NOT = {
+								has_subject = PREV
+							}
+						}
+					}
+					AND = {
+						is_subject_of = ROOT
+						has_autonomy_state = autonomy_occupation_zone
+					}
+				}
+			}
+		}
+		
+		target_trigger = {
+			set_temp_variable = { country_to_check = ROOT }
+			set_temp_variable = {
+				OCCUPATION_ZONE_COMPLIANCE_MAXIMUM_temp = var:global.OCCUPATION_ZONE_COMPLIANCE_MAXIMUM
+			}
+			add_to_temp_variable = {
+				OCCUPATION_ZONE_COMPLIANCE_MAXIMUM_temp = 20
+			}
+			clamp_temp_variable = {
+				var = OCCUPATION_ZONE_COMPLIANCE_MAXIMUM_temp
+				min = 0
+				max = 100
+			}
+			set_temp_variable = {
+				OCCUPATION_ZONE_COMPLIANCE_MINIMUM_temp = global.OCCUPATION_ZONE_COMPLIANCE_MINIMUM
+			}
+			add_to_temp_variable = {
+				OCCUPATION_ZONE_COMPLIANCE_MINIMUM_temp = -20
+			}
+			clamp_temp_variable = {
+				var = OCCUPATION_ZONE_COMPLIANCE_MINIMUM_temp
+				min = 0
+				max = 100
+			}
+			FROM = {
+				OR = {
+					exists = no
+					ROOT = {
+						all_subject_countries = {
+							OR = {
+								NOT = {
+									original_tag = FROM
+								}
+								AND = {
+									original_tag = FROM
+									NOT = {
+										has_autonomy_state = autonomy_occupation_zone
+									}
+								}
+							}
+						}
+					}
+					AND = {
+						is_subject_of = ROOT
+						has_autonomy_state = autonomy_occupation_zone
+					}
+				}
+				any_core_state = {
+					is_colonial_state_started = no
+					NOT = {
+						is_claimed_by = ROOT
+						is_core_of = ROOT
+					}
+					OR = {
+						has_resistance = no
+						AND = {
+							compliance < var:OCCUPATION_ZONE_COMPLIANCE_MAXIMUM_temp
+							compliance > var:OCCUPATION_ZONE_COMPLIANCE_MINIMUM_temp
+						}
+					}
+					is_controlled_by = ROOT
+				}
+			}
+		}
+		
+		target_non_existing = yes
+		
+		highlight_states = {
+			highlight_states_trigger = {
+				is_core_of = FROM
+				set_temp_variable = { country_to_check = ROOT }
+				is_colonial_state_started = no
+				NOT = {
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+				}
+				OR = {
+					has_resistance = no
+					AND = {
+						compliance < var:global.OCCUPATION_ZONE_COMPLIANCE_MAXIMUM
+						compliance > var:global.OCCUPATION_ZONE_COMPLIANCE_MINIMUM
+					}
+				}
+				is_fully_controlled_by = ROOT
+			}
+		}
+		
+		complete_effect = {
+			effect_tooltip = {
+				set_temp_variable = {
+					new_country = FROM
+				}
+				every_state =  {
+					limit = {
+						is_core_of = FROM
+						set_temp_variable = { country_to_check = ROOT }
+						is_colonial_state_started = no
+						NOT = {
+							is_claimed_by = ROOT
+							is_core_of = ROOT
+						}
+						OR = {
+							has_resistance = no
+							AND = {
+								compliance < var:global.OCCUPATION_ZONE_COMPLIANCE_MAXIMUM
+								compliance > var:global.OCCUPATION_ZONE_COMPLIANCE_MINIMUM
+							}
+						}
+						is_fully_controlled_by = ROOT
+					}
+					transfer_state_to = var:new_country
+				}
+				if = {
+					limit = {
+						var:new_country = {
+							OR = {
+								exists = no
+								NOT = {
+									is_subject_of = ROOT
+								}
+							}
+						}
+					}
+					hidden_effect = {
+						set_temp_variable = {
+							master_country = ROOT
+						}
+					}
+					var:new_country = {
+						set_occupation_zone = yes
+					}
+				}
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						FROM = {
+							is_subject_of = ROOT
+							has_autonomy_state = autonomy_occupation_zone
+						}
+					}
+					add_political_power = 10
+					set_temp_variable = {
+						new_country = FROM
+					}
+				}
+				else_if = {
+					limit = { 
+						FROM = {
+							exists = no
+						}
+					}
+					add_political_power = 5
+					FROM = {
+						every_state =  {
+							limit = {
+								is_core_of = FROM
+								NOT = {
+									is_claimed_by = ROOT
+									is_core_of = ROOT
+								}
+								OR = {
+									has_resistance = no
+									AND = {
+										compliance < var:global.OCCUPATION_ZONE_COMPLIANCE_MAXIMUM
+										compliance > var:global.OCCUPATION_ZONE_COMPLIANCE_MINIMUM
+									}
+								}
+								is_fully_controlled_by = ROOT
+							}
+							transfer_state_to = PREV
+						}
+						set_temp_variable = {
+							new_country = THIS
+						}
+					}
+				}
+				else = {
+					add_political_power = -10
+					create_dynamic_country = {
+						original_tag = FROM
+						set_temp_variable = {
+							new_country = THIS
+						}
+					}
+				}
+				every_state =  {
+					limit = {
+						is_core_of = FROM
+						NOT = {
+							is_claimed_by = ROOT
+							is_core_of = ROOT
+						}
+						OR = {
+							has_resistance = no
+							AND = {
+								compliance < var:global.OCCUPATION_ZONE_COMPLIANCE_MAXIMUM
+								compliance > var:global.OCCUPATION_ZONE_COMPLIANCE_MINIMUM
+							}
+						}
+						is_fully_controlled_by = ROOT
+					}
+					transfer_state_to = var:new_country
+				}
+				if = {
+					limit = {
+						var:new_country = {
+							OR = {
+								exists = no
+								NOT = {
+									is_subject_of = ROOT
+								}
+								AND = {
+									is_subject_of = ROOT
+									NOT = {
+										has_autonomy_state = autonomy_occupation_zone
+									}
+								}
+							}
+						}
+					}
+					hidden_effect = {
+						set_temp_variable = {
+							master_country = ROOT
+						}
+					}
+					var:new_country = {
+						set_occupation_zone = yes
+					}
+				}
+			}
+		}
+		
+		
+		ai_will_do = {
+			base = 0.001
+			
+			modifier = {
+				# calculating claims we control
+				set_temp_variable = { num_core_we_control = 0 }
+				all_of_scopes = {
+					array = FROM.core_states
+					if = {
+						limit = {
+							NOT = {
+								is_core_of = ROOT
+								is_claimed_by = ROOT
+							}
+						}
+						if = {
+							limit = {
+								CONTROLLER = {
+									OR = {
+										tag = ROOT
+										AND = {
+											original_tag = FROM
+											is_subject_of = ROOT
+											has_autonomy_state = autonomy_occupation_zone
+										}
+									}
+								}
+								is_fully_controlled_by = CONTROLLER
+							}
+							add_to_temp_variable = { num_core_we_control = 1 }
+						}
+					}
+				}
+				# more score if more claims are controlled by us
+				add = num_core_we_control
+			}
+			
+			modifier = {
+				# calculating claims we control
+				set_temp_variable = { num_core_we_control = 0 }
+				all_of_scopes = {
+					array = FROM.core_states
+					if = {
+						limit = {
+							OR = {
+								is_core_of = ROOT
+								is_claimed_by = ROOT
+							}
+						}
+						if = {
+							limit = {
+								is_fully_controlled_by = ROOT
+							}
+							add_to_temp_variable = { num_core_we_control = -1 }
+						}
+					}
+				}
+				# more score if more claims are controlled by us
+				add = num_core_we_control
+			}
+			
+			modifier = {
+				any_controlled_state = {
+					is_core_of = FROM
+					is_in_home_area = yes
+				}
+				factor = 0.0001
+			}
+			
+			modifier = {
+				set_temp_variable = { country_to_check = ROOT }
+				FROM = {
+					any_core_state = {
+						is_colonial_state_started = yes
+					}
+				}
+				factor = 0
+			}
+			
+			modifier = {
+				FROM = {
+					is_subject_of = ROOT
+					has_autonomy_state = autonomy_occupation_zone
+				}
+				add = 1000
+			}
+		}
+	}
+	
+	annex_occupation_zone = {
+		icon = GFX_decision_infiltrate_state
+		
+		cost = 0
+		
+		fire_only_once = no
+		
+		available = {
+			FROM = {
+				any_core_state = {
+					OR = {
+						is_claimed_by = ROOT
+						is_core_of = ROOT
+					}
+					is_fully_controlled_by = FROM
+				}
+			}
+		}
+		
+		visible = {
+		}
+		
+		target_trigger = {
+			FROM = {
+				is_subject_of = ROOT
+				has_autonomy_state = autonomy_occupation_zone
+				any_core_state = {
+					is_owned_by = FROM
+					OR = {
+						is_claimed_by = ROOT
+						is_core_of = ROOT
+					}
+					is_controlled_by = FROM
+				}
+			}
+		}
+		
+		target_non_existing = no
+		
+		highlight_states = {
+			highlight_states_trigger = {
+				is_core_of = FROM
+				is_owned_by = FROM
+				OR = {
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+				}
+				is_fully_controlled_by = FROM
+			}
+		}
+		
+		complete_effect = {
+			every_state =  {
+				limit = {
+					is_core_of = FROM
+					is_owned_by = FROM
+					OR = {
+						is_claimed_by = ROOT
+						is_core_of = ROOT
+					}
+					is_fully_controlled_by = FROM
+				}
+				transfer_state_to = ROOT
+			}
+		}
+		
+		
+		ai_will_do = {
+			base = 1
+			
+			modifier = {
+				# calculating claims we control
+				set_temp_variable = { num_core_they_control = 0 }
+				all_of_scopes = {
+					array = FROM.core_states
+					if = {
+						limit = {
+							OR = {
+								is_core_of = ROOT
+								is_claimed_by = ROOT
+							}
+						}
+						if = {
+							limit = { is_fully_controlled_by = FROM }
+							add_to_temp_variable = { num_core_they_control = 1 }
+						}
+					}
+				}
+				# more score if more claims are controlled by them
+				add = num_core_they_control
+			}
+		}
+	}
+	
+	merge_occupation_zone = {
+		icon = GFX_decision_SWI_dismiss_council
+		
+		cost = 25
+		
+		fire_only_once = no
+		
+		available = {
+			FROM = {
+				all_owned_state = {
+					is_fully_controlled_by = FROM
+				}
+			}
+		}
+		
+		visible = {
+			FROM = {
+				OR = {
+					is_dynamic_country = no
+					AND = {
+						all_other_country = {
+							OR = {
+								NOT = {
+									original_tag = FROM
+								}
+								AND = {
+									original_tag = FROM
+									OR = {
+										NOT = {
+											is_subject_of = ROOT
+										}
+										AND = {
+											is_subject_of = ROOT
+											OR = {
+												NOT = {
+													has_autonomy_state = autonomy_occupation_zone
+												}
+												AND = {
+													has_autonomy_state = autonomy_occupation_zone
+													is_dynamic_country = yes
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		
+		target_trigger = {
+			FROM = {
+				is_subject_of = ROOT
+				has_autonomy_state = autonomy_occupation_zone
+				any_other_country = {
+					original_tag = PREV
+					is_subject_of = ROOT
+					has_autonomy_state = autonomy_occupation_zone
+				}
+			}
+		}
+		
+		target_non_existing = no
+		
+		highlight_states = {
+			highlight_states_trigger = {
+				is_owned_by = FROM
+			}
+		}
+		
+		complete_effect = {
+			FROM = {
+				every_other_country = {
+					limit = {
+						original_tag = PREV
+						is_subject_of = ROOT
+						has_autonomy_state = autonomy_occupation_zone
+					}
+					every_core_state = {
+						add_core_of = FROM
+					}
+					transfer_units_fraction = {
+						target = FROM
+						size = 1
+					}
+					FROM = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+				}
+			}
+		}
+		
+		
+		ai_will_do = {
+			base = 1
+			
+			modifier = {
+				# calculating claims we control
+				set_temp_variable = { num_core_they_control = 0 }
+				all_of_scopes = {
+					array = FROM.core_states
+					if = {
+						limit = { is_fully_controlled_by = FROM }
+						add_to_temp_variable = { num_core_they_control = 1 }
+					}
+				}
+				# more score if more claims are controlled by them
+				add = num_core_they_control
+			}
+		}
+	}
+	
+	take_over_occupation_zone = {
+		icon = GFX_decision_generic_political_discourse
+		
+		cost = 50
+		
+		fire_only_once = no
+		
+		available = {
+			FROM = {
+				any_other_country = {
+					has_subject = PREV
+					is_puppet_of = ROOT
+				}
+				all_owned_state = {
+					is_fully_controlled_by = FROM
+				}
+			}
+		}
+		
+		visible = {
+			
+		}
+		
+		target_trigger = {
+			FROM = {
+				any_other_country = {
+					has_subject = PREV
+					is_subject_of = ROOT
+				}
+				has_autonomy_state = autonomy_occupation_zone
+			}
+		}
+		
+		target_non_existing = no
+		
+		highlight_states = {
+			highlight_states_trigger = {
+				is_owned_by = FROM
+			}
+		}
+		
+		complete_effect = {
+			hidden_effect = {
+				set_temp_variable = {
+					master_country = ROOT
+				}
+			}
+			FROM = {
+				set_occupation_zone = yes
+			}
+		}
+		
+		
+		ai_will_do = {
+			base = 0.001
+			
+			modifier = {
+				FROM = {
+					any_owned_state = {
+						OR = {
+							is_claimed_by = ROOT
+							is_core_of = ROOT
+						}
+					}
+				}
+				add = 1000
+			}
+			
+			modifier = {
+				FROM = {
+					any_other_country = {
+						original_tag = PREV
+						is_subject_of = ROOT
+						has_autonomy_state = autonomy_occupation_zone
+					}
+				}
+				add = 1000
+			}
+		}
+	}
+}

@@ -1,0 +1,161 @@
+#
+# List of options showing in the Game Rules screen
+#
+# format is:
+# rule_token = {
+#	name = "TEXT_KEY_FOR_NAME"
+#	required_dlc = "Name of the Required DLC"
+#	desc = "TEXT_KEY_FOR_LONG_DESC"
+#	group = "TEXT_KEY_FOR_GROUP"					# Used for filtering. A single rule can be in multiple groups 
+#	icon = gfx_option_token							# Optional icon
+#	option = {										# Unless other specified, the first option is the default option
+#		name = option_token
+#		text = "TEXT_KEY_FOR_OPTION_NAME"
+#		allow_achievements = no						# Achievements cannot be earned if one or more game rules are set to an option that has this property set to no.
+#													# If not specified, this is set to yes for default options and no for all other options.
+#	}
+#	default = {										# Specify an option with the "default" token to override the behavior of treating the first option as the default.
+#		name = option_token
+#		text = "TEXT_KEY_FOR_OPTION_NAME"
+#		...
+#	}
+# }
+
+# OCCUPATION_ZONE STATUS
+
+OCCUPATION_ZONE_COMPLIANCE_MINIMUM = {
+	name = "RULE_OCCUPATION_ZONE_COMPLIANCE_MINIMUM"
+	group = "RULE_GROUP_OCCUPATION_ZONE"
+	option = {
+		name = RULE_OPTION_0
+		text = "RULE_OPTION_0"
+		desc = "RULE_OPTION_0_ZONE_COMPLIANCE_MINIMUM_DESC"
+	}
+	option = {
+		name = RULE_OPTION_5
+		text = "RULE_OPTION_5"
+		desc = "RULE_OPTION_5_ZONE_COMPLIANCE_MINIMUM_DESC"
+	}
+	option = {
+		name = RULE_OPTION_10
+		text = "RULE_OPTION_10"
+		desc = "RULE_OPTION_10_ZONE_COMPLIANCE_MINIMUM_DESC"
+	}
+	option = {
+		name = RULE_OPTION_15
+		text = "RULE_OPTION_15"
+		desc = "RULE_OPTION_15_ZONE_COMPLIANCE_MINIMUM_DESC"
+	}
+	option = {
+		name = RULE_OPTION_20
+		text = "RULE_OPTION_20"
+		desc = "RULE_OPTION_20_ZONE_COMPLIANCE_MINIMUM_DESC"
+	}
+	option = {
+		name = RULE_OPTION_25
+		text = "RULE_OPTION_25"
+		desc = "RULE_OPTION_25_ZONE_COMPLIANCE_MINIMUM_DESC"
+	}
+	option = {
+		name = RULE_OPTION_30
+		text = "RULE_OPTION_30"
+		desc = "RULE_OPTION_30_ZONE_COMPLIANCE_MINIMUM_DESC"
+	}
+	default = {
+		name = RULE_OPTION_35
+		text = "RULE_OPTION_35"
+		desc = "RULE_OPTION_35_ZONE_COMPLIANCE_MINIMUM_DESC"
+	}
+	option = {
+		name = RULE_OPTION_40
+		text = "RULE_OPTION_40"
+		desc = "RULE_OPTION_40_ZONE_COMPLIANCE_MINIMUM_DESC"
+	}
+	option = {
+		name = RULE_OPTION_45
+		text = "RULE_OPTION_45"
+		desc = "RULE_OPTION_45_ZONE_COMPLIANCE_MINIMUM_DESC"
+	}
+	option = {
+		name = RULE_OPTION_50
+		text = "RULE_OPTION_50"
+		desc = "RULE_OPTION_50_ZONE_COMPLIANCE_MINIMUM_DESC"
+	}
+}
+
+OCCUPATION_ZONE_COMPLIANCE_MAXIMUM = {
+	name = "RULE_OCCUPATION_ZONE_COMPLIANCE_MAXIMUM"
+	group = "RULE_GROUP_OCCUPATION_ZONE"
+	option = {
+		name = RULE_OPTION_50
+		text = "RULE_OPTION_50"
+		desc = "RULE_OPTION_50_ZONE_COMPLIANCE_MAXIMUM_DESC"
+	}
+	option = {
+		name = RULE_OPTION_55
+		text = "RULE_OPTION_55"
+		desc = "RULE_OPTION_55_ZONE_COMPLIANCE_MAXIMUM_DESC"
+	}
+	option = {
+		name = RULE_OPTION_60
+		text = "RULE_OPTION_60"
+		desc = "RULE_OPTION_60_ZONE_COMPLIANCE_MAXIMUM_DESC"
+	}
+	option = {
+		name = RULE_OPTION_65
+		text = "RULE_OPTION_65"
+		desc = "RULE_OPTION_65_ZONE_COMPLIANCE_MAXIMUM_DESC"
+	}
+	default = {
+		name = RULE_OPTION_70
+		text = "RULE_OPTION_70"
+		desc = "RULE_OPTION_70_ZONE_COMPLIANCE_MAXIMUM_DESC"
+	}
+	option = {
+		name = RULE_OPTION_75
+		text = "RULE_OPTION_75"
+		desc = "RULE_OPTION_75_ZONE_COMPLIANCE_MAXIMUM_DESC"
+	}
+	option = {
+		name = RULE_OPTION_80
+		text = "RULE_OPTION_80"
+		desc = "RULE_OPTION_80_ZONE_COMPLIANCE_MAXIMUM_DESC"
+	}
+	option = {
+		name = RULE_OPTION_85
+		text = "RULE_OPTION_85"
+		desc = "RULE_OPTION_85_ZONE_COMPLIANCE_MAXIMUM_DESC"
+	}
+	option = {
+		name = RULE_OPTION_90
+		text = "RULE_OPTION_90"
+		desc = "RULE_OPTION_90_ZONE_COMPLIANCE_MAXIMUM_DESC"
+	}
+	option = {
+		name = RULE_OPTION_95
+		text = "RULE_OPTION_95"
+		desc = "RULE_OPTION_95_ZONE_COMPLIANCE_MAXIMUM_DESC"
+	}
+	option = {
+		name = RULE_OPTION_100
+		text = "RULE_OPTION_100"
+		desc = "RULE_OPTION_100_ZONE_COMPLIANCE_MAXIMUM_DESC"
+	}
+}
+
+OCCUPATION_ZONE_AI_CAN_USE = {
+	name = "RULE_OCCUPATION_ZONE_AI_CAN_USE"
+	group = "RULE_GROUP_OCCUPATION_ZONE"
+
+	default = {
+		name = ENABLED
+		text = "RULE_OPTION_ENABLED"
+		desc = "RULE_OPTION_OCCUPATION_ZONE_AI_CAN_USE_ENABLED_DESC"
+	}
+
+	option = {
+		name = DISABLED
+		text = "RULE_OPTION_DISABLED"
+		desc = "RULE_OPTION_OCCUPATION_ZONE_AI_CAN_USE_DISABLED_DESC"
+	}
+}

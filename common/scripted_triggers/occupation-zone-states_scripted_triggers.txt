@@ -1,0 +1,13 @@
+# set_temp_variable = { country_to_check = ROOT }
+is_colonial_state_started = {
+	custom_trigger_tooltip = {
+		tooltip = is_colonial_state_started_tt
+		any_country_with_original_tag = {
+			original_tag_to_check = var:country_to_check
+			is_in_array = {
+				array = colonial_states_started
+				value = PREV
+			}
+		}
+	}
+}
