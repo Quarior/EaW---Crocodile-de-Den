@@ -99,6 +99,8 @@ on_actions = {
 					type = civil_war
 				}
 				add_civil_war_target = EQS
+				add_ideas = eqs_civil_war
+				create_faction_from_template = faction_template_NLR_lunar_hegemony
 			}
 			EQS = {
 				add_civil_war_target = NLR
@@ -106,8 +108,13 @@ on_actions = {
 					target = NLR
 					size = 0.50
 				}
+				add_ideas = eqs_civil_war
 			}
 			set_global_flag = equestrian_civil_war
+			
+			BAT = {
+				country_event = bat.15
+			}
 		}
 	}
 }

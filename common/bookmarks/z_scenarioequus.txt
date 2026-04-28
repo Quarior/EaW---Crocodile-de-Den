@@ -87,8 +87,12 @@ bookmarks = {
 			history = "NLR_GATHERING_STORM_DESC"
 			ideology = fascism
 			ideas = {
+				eqs_civil_war
 			}
 			focuses = {
+				NLR_a_new_army
+				NLR_civil_war_economy
+				NLR_civil_war_end
 			}
 		}
 		#"---"={
