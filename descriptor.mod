@@ -1,4 +1,4 @@
-version="0.1.0"
+version="0.1.1"
 tags={
 	"Alternative History"
 	"National Focuses"
@@ -9,3 +9,4 @@ dependencies={
 name="EaW - Crocodile de Den"
 picture="thumbnail.png"
 supported_version="1.18.*"
+remote_file_id="3716016538"
