@@ -169,3 +169,10 @@ HIP = {
 		remember_old_capital = yes
 	}
 }
+
+IDT = {
+	set_capital = {
+		state = 1049
+		remember_old_capital = no
+	}
+}
