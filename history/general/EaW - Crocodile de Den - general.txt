@@ -184,6 +184,14 @@ every_state = {
 		OR = {
 			is_core_of = FAT
 			is_core_of = GRI
+			OWNER = {
+				OR = {
+					tag = FAT
+					tag = GRI
+					is_subject_of = FAT
+					is_subject_of = GRI
+				}
+			}
 		}
 	}
 	add_claim_by = FAT
