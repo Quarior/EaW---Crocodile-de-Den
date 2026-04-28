@@ -81,6 +81,16 @@ on_actions = {
 				}
 			}
 		}
+		# Remove inexistant country in faction
+		effect = {
+			every_possible_country = {
+				limit = {
+					exists = no
+					is_in_faction = yes
+				}
+				leave_faction = yes
+			}
+		}
 		# NLR/EQS civil war
 		effect = {
 			NLR = {
