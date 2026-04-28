@@ -116,5 +116,23 @@ on_actions = {
 				country_event = bat.15
 			}
 		}
+		# ZAR/TBK war
+		effect = {
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = TBK
+						is_owned_by = TBK
+					}
+				}
+				add_claim_by = ZAR
+			}
+			ZAR = {
+				declare_war_on = {
+					target = TBK
+					type = annex_everything
+				}
+			}
+		}
 	}
 }

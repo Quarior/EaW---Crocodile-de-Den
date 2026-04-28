@@ -131,13 +131,28 @@ bookmarks = {
 				JAK_glory_to_yakyakistan
 			}
 		}
+		"VAN"={
+			minor = yes
+			history = "VAN_GATHERING_STORM_DESC"
+			ideology = communism
+			ideas = {
+			}
+			focuses = {
+				VAN_The_Calm_Revolution
+				VAN_Defense_Of_The_Commune
+			}
+		}
 		"LSP"={
 			minor = yes
 			history = "LSP_GATHERING_STORM_DESC"
 			ideology = democratic
 			ideas = {
+				LSP_chaotic_politics
+				LSP_chaotic_army
+				LSP_chaotic_economy
 			}
 			focuses = {
+				LSP_the_illegitimate_republic
 			}
 		}
 		"SCS"={
@@ -145,8 +160,12 @@ bookmarks = {
 			history = "SCS_GATHERING_STORM_DESC"
 			ideology = neutrality
 			ideas = {
+				SCS_buffalo_issue_idea
+				SCS_royalism_tracker
 			}
 			focuses = {
+				SCS_constitutional_convention
+				SCS_grand_army_of_the_confederacy
 			}
 		}
 		"CES"={
@@ -156,6 +175,7 @@ bookmarks = {
 			ideas = {
 			}
 			focuses = {
+				CES_cw_1_1
 			}
 		}
 		"JUN"={
@@ -165,6 +185,7 @@ bookmarks = {
 			ideas = {
 			}
 			focuses = {
+				JUN_declaration
 			}
 		}
 		"DRG"={
