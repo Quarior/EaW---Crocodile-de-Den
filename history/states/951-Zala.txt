@@ -4,8 +4,8 @@ state={
 	name="STATE_951"
 
 	history={
-		owner = MAZ
-		add_core_of = MAZ
+		owner = YMN
+		add_core_of = YMN
 		add_core_of = REE
 		buildings = {
 			infrastructure = 3

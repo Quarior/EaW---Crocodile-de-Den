@@ -10,8 +10,8 @@ state={
 		coal = 6
 	}
 	history={
-		owner = MAZ
-		add_core_of = MAZ
+		owner = YMN
+		add_core_of = YMN
 		add_core_of = REE
 		add_claim_by = SON
 		buildings = {
