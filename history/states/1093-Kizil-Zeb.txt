@@ -7,6 +7,7 @@ state={
 	}
 	history={
 		owner = HIE
+		add_claim_by = CGI
 		add_core_of = HIE
 		add_claim_by = CTH
 		add_core_of = CVA
