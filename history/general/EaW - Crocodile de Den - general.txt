@@ -151,7 +151,7 @@ HIE = {
 		}
 		fix_weapon_techs = yes
 	}
-
+	
 	set_country_flag = HIE_CTH_won_the_civil_war
 }
 
@@ -179,22 +179,52 @@ IDT = {
 
 1201 = { set_demilitarized_zone = no }
 
+# FAT/GRI claims
 every_state = {
 	limit = {
 		OR = {
 			is_core_of = FAT
 			is_core_of = GRI
-			is_core_of = STW
-			is_core_of = FEA
-			is_core_of = HEL
-			is_core_of = PTY
-			is_core_of = ROU
 			is_core_of = YAL
 			is_core_of = ANG
 			is_core_of = KAT
+			is_core_of = ROU
 			is_core_of = BRZ
+			is_core_of = STW
+			is_core_of = FEA
+			is_core_of = PTY
+			is_core_of = MNC
 		}
 	}
 	add_claim_by = FAT
 	add_claim_by = GRI
+}
+
+# RCT claims
+every_state = {
+	limit = {
+		OR = {
+			is_core_of = RCT
+			is_core_of = LCT
+			is_core_of = NIM
+			is_core_of = WIT
+			is_core_of = BAK
+			is_core_of = DEP
+			is_core_of = FRE
+			is_core_of = DMT
+		}
+	}
+	add_claim_by = RCT
+}
+every_country = {
+	limit = {
+		is_subject_of = RCT
+	}
+	RCT = {
+		set_autonomy = {
+			target = PREV
+			autonomous_state = autonomy_free
+		}
+	}
+	drop_cosmetic_tag = yes
 }
