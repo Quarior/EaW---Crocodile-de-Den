@@ -216,15 +216,37 @@ every_state = {
 	}
 	add_claim_by = RCT
 }
+
+# Dismantle RCT faction
 every_country = {
 	limit = {
-		is_subject_of = RCT
+		OR = {
+			tag = RCT
+			is_subject_of = RCT
+			is_in_faction_with = RCT
+			
+			tag = LCT
+			tag = NIM
+			tag = WIT
+			tag = BAK
+			tag = DEP
+			tag = FRE
+			tag = DMT
+		}
 	}
-	RCT = {
-		set_autonomy = {
-			target = PREV
-			autonomous_state = autonomy_free
+	if = {
+		limit = {
+			is_subject_of = RCT
+		}
+		RCT = {
+			set_autonomy = {
+				target = PREV
+				autonomous_state = autonomy_free
+			}
 		}
 	}
 	drop_cosmetic_tag = yes
+}
+RCT = {
+	dismantle_faction = yes
 }
