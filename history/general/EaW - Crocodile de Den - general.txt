@@ -250,3 +250,9 @@ every_country = {
 RCT = {
 	dismantle_faction = yes
 }
+
+
+# Dummy country
+ZZZ = {
+	add_ideas = EaW-Crocodile_de_Den-country_disable_idea
+}

@@ -1,0 +1,5 @@
+EaW-Crocodile_de_Den-country_category = {
+	priority = 900
+
+	icon = GFX_decision_category_generic_economy
+}

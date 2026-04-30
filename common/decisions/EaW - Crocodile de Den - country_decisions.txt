@@ -1,0 +1,59 @@
+EaW-Crocodile_de_Den-country_category = {
+	EaW-Crocodile_de_Den-country_disable = {
+		icon = GFX_decision_POL_looming_peasants_strike
+		
+		cost = 0
+		
+		fire_only_once = no
+		
+		fixed_random_seed = no
+		
+		available = {
+			is_ai = no
+			has_war = no
+		}
+		
+		ai_will_do = {
+			base = 0
+		}
+		
+		visible = {
+			NOT = {
+				has_idea = EaW-Crocodile_de_Den-country_disable_idea
+			}
+		}
+
+		complete_effect = {
+			add_ideas = EaW-Crocodile_de_Den-country_disable_idea
+		}
+	}
+	
+	EaW-Crocodile_de_Den-country_enable = {
+		icon = GFX_RAJ_decision_investment_infra_icon
+		
+		cost = 0
+		
+		fire_only_once = no
+		
+		fixed_random_seed = no
+		
+		available = {
+			OR = {
+				is_ai = no
+				has_war = yes
+			}
+		}
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		visible = {
+			has_idea = EaW-Crocodile_de_Den-country_disable_idea
+		}
+
+		complete_effect = {
+			remove_ideas = EaW-Crocodile_de_Den-country_disable_idea
+		}
+	}
+}

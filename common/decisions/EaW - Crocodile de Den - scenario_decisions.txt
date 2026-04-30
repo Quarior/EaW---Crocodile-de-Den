@@ -1,0 +1,45 @@
+EaW-Crocodile_de_Den-scenario_category = {
+	EaW-Crocodile_de_Den-ZZZ_annex_all = {
+		icon = GFX_decision_hol_draw_up_staff_plans
+		
+		cost = 0
+		
+		fire_only_once = no
+		
+		fixed_random_seed = no
+		
+		ai_will_do = {
+			base = 0
+		}
+		
+		complete_effect = {
+			ZZZ = {
+				every_other_country = {
+					PREV = {
+						annex_country = {
+							target = PREV
+							transfer_troops = no
+						}
+					}
+				}
+				change_tag_from = ROOT
+			}
+			every_state = {
+				add_claim_by = ZZZ
+				hidden_effect = {
+					if = {
+						limit = {
+							NOT = {
+								is_owned_by = ZZZ
+							}
+							any_country = {
+								owns_state = PREV
+							}
+						}
+						transfer_state_to = ZZZ
+					}
+				}
+			}
+		}
+	}
+}

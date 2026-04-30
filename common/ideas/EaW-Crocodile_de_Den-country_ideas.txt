@@ -1,0 +1,41 @@
+ideas = {
+	country = {
+		EaW-Crocodile_de_Den-country_disable_idea = {
+			picture = generic_economic_crisis
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			rule = {
+				can_join_factions = no
+				can_boost_own_ideology = no
+				can_guarantee_other_ideologies = no
+				can_create_factions = no
+				can_not_declare_war = yes
+				can_access_market = no
+				units_deployed_to_overlord = yes
+				can_create_collaboration_government = no
+				can_puppet = no
+				can_be_spymaster = no
+				can_force_government = no
+				can_send_volunteers = no
+			}
+
+			modifier = {
+				guarantee_cost = 1.0
+				guarantee_tension = 2.0
+				conscription_factor = -1.0
+				industrial_capacity_factory = -1.0
+				production_speed_buildings_factor = -1.0
+				training_time_army_factor = -1.0
+				required_garrison_factor = -1.0
+				resistance_target = -1.0
+				resistance_decay = 1.0
+				diplomatic_pressure_mission_factor = -1.0
+			}
+		}
+	}
+}
