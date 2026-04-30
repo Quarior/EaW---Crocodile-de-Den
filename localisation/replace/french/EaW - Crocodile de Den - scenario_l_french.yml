@@ -1,0 +1,16 @@
+﻿l_french:
+  EaW-Crocodile_de_Den-scenario_category:0 "Décisions pour le scénario"
+  EaW-Crocodile_de_Den-scenario_category_desc:0 "Ces décisions sont pour concevoir un scénario personnalisé. Nous recommandons d'utiliser le mod §YToolpack§! en parallèle."
+  
+  EaW-Crocodile_de_Den-ZZZ_annex_all:0 "§YFictif§! annexe tout"
+  EaW-Crocodile_de_Den-ZZZ_annex_all_desc:0 "Fait que tout les états sont revendiqués et appartiennent à §YFictif§!."
+
+  EaW-Crocodile_de_Den-remove_not_owned_core:0 "Supprimer les noyaux non possédés"
+  EaW-Crocodile_de_Den-remove_not_owned_core_desc:0 "Supprime tout les noyaux pour tout les pays si ils ne sont pas possédés par ce pays."
+  
+  EaW-Crocodile_de_Den-remove_not_owned_claim:0 "Supprimer les revendications non possédés"
+  EaW-Crocodile_de_Den-remove_not_owned_claim_desc:0 "Supprime toutes les revendications pour tout les pays si ils ne sont pas possédés par ce pays."
+  
+  EaW-Crocodile_de_Den-countries_disable:0 "Désactiver tout les pays"
+  
+  EaW-Crocodile_de_Den-countries_enable:0 "Activer tout les pays"

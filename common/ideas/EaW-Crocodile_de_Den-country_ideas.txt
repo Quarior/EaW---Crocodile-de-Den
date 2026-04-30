@@ -35,6 +35,7 @@ ideas = {
 				resistance_target = -1.0
 				resistance_decay = 1.0
 				diplomatic_pressure_mission_factor = -1.0
+				political_power_factor = -1.0
 			}
 		}
 	}

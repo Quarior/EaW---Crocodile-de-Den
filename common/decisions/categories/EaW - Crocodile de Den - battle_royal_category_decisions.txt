@@ -1,0 +1,5 @@
+EaW-Crocodile_de_Den-battle_royal_category = {
+	priority = 999
+
+	icon = GFX_decision_category_generic_economy
+}

@@ -42,3 +42,106 @@ country_event = {
 		}
 	}
 }
+
+# For battle royal
+country_event = {
+	id = EaW-Crocodile_de_Den-hidden_events.2
+	
+	is_triggered_only = yes
+	hidden = yes
+	fire_only_once = no
+	
+	immediate = {
+		if = {
+			limit = {
+				NOT = {
+					has_global_flag = EaW-Crocodile_de_Den-battle_royal_start
+				}
+			}
+			clear_rule = {
+				can_join_factions = no
+				can_create_factions = no
+			}
+			set_global_flag = {
+				flag = EaW-Crocodile_de_Den-battle_royal_start
+				value = 1
+				days = 1
+			}
+			set_country_flag = EaW-Crocodile_de_Den-battle_royal_start
+			every_other_country = {
+				limit = {
+					NOT = {
+						has_war_with = ROOT
+					}
+					NOT = {
+						has_country_flag = EaW-Crocodile_de_Den-battle_royal_start
+					}
+					NOT = {
+						is_subject_of = ROOT
+					}
+					NOT = {
+						has_idea = EaW-Crocodile_de_Den-country_disable_idea
+					}
+					NOT = {
+						is_in_faction_with = ROOT
+					}
+				}
+				ROOT = {
+					declare_war_on = {
+						target = PREV
+						type = annex_everything
+					}
+				}
+			}
+		}
+		else = {
+			set_rule = {
+				can_join_factions = no
+				can_create_factions = no
+			}
+			# Add a delay for avoid lag
+			country_event = {
+				id = EaW-Crocodile_de_Den-hidden_events.2
+				days = 1
+				random_days = 3
+			}
+		}
+	}
+}
+
+# Fix CES core (for some reason, they diseappear)
+country_event = {
+	id = EaW-Crocodile_de_Den-hidden_events.3
+	hidden = yes
+	fire_only_once = yes
+	
+	trigger = {
+		tag = CES
+		any_owned_state = {
+			is_in_home_area = yes
+			NOT = {
+				is_core_of = ROOT
+			}
+		}
+	}
+	
+	immediate = {
+		every_owned_state = {
+			limit = {
+				OR = {
+					AND = {
+						is_in_home_area = yes
+						NOT = {
+							is_core_of = ROOT
+						}
+					}
+					any_neighbor_state = {
+						is_owned_by = ROOT
+						is_in_home_area = yes
+					}
+				}
+			}
+			add_core_of = ROOT
+		}
+	}
+}

@@ -8,12 +8,26 @@ EaW-Crocodile_de_Den-scenario_category = {
 		
 		fixed_random_seed = no
 		
+		visible = {
+			any_state = {
+				any_country = {
+					owns_state = PREV
+					NOT = {
+						tag = ZZZ
+					}
+				}
+			}
+		}
+		
 		ai_will_do = {
 			base = 0
 		}
 		
 		complete_effect = {
 			ZZZ = {
+				every_state = {
+					add_claim_by = PREV
+				}
 				every_other_country = {
 					PREV = {
 						annex_country = {
@@ -22,23 +36,189 @@ EaW-Crocodile_de_Den-scenario_category = {
 						}
 					}
 				}
-				change_tag_from = ROOT
-			}
-			every_state = {
-				add_claim_by = ZZZ
 				hidden_effect = {
-					if = {
+					every_state = {
 						limit = {
 							NOT = {
-								is_owned_by = ZZZ
+								is_owned_by = PREV
 							}
 							any_country = {
 								owns_state = PREV
 							}
 						}
-						transfer_state_to = ZZZ
+						transfer_state_to = PREV
 					}
 				}
+				change_tag_from = ROOT
+			}
+		}
+	}
+	
+	EaW-Crocodile_de_Den-remove_not_owned_claim = {
+		icon = GFX_decision_hol_war_on_pacifism
+		
+		cost = 0
+		
+		fire_only_once = no
+		
+		fixed_random_seed = no
+		
+		visible = {
+			OR = {
+				any_of_scopes = {
+					array = global.countries
+					any_state = {
+						is_claimed_by = PREV
+						NOT = {
+							is_owned_by = PREV
+						}
+					}
+				}
+				any_state = {
+					any_country_with_core = {
+						any_state = {
+							is_claimed_by = PREV
+							NOT = {
+								is_owned_by = PREV
+							}
+						}
+					}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 0
+		}
+		
+		complete_effect = {
+			every_possible_country = {
+				every_state = {
+					limit = {
+						is_claimed_by = PREV
+						NOT = {
+							is_owned_by = PREV
+						}
+					}
+					remove_claim_by = PREV
+				}
+			}
+		}
+	}
+	
+	EaW-Crocodile_de_Den-remove_not_owned_core = {
+		icon = GFX_decision_SWI_consolidate_council_power
+		
+		cost = 0
+		
+		fire_only_once = no
+		
+		fixed_random_seed = no
+		
+		visible = {
+			any_state = {
+				any_country_with_core = {
+					any_core_state = {
+						NOT = {
+							is_owned_by = PREV
+						}
+					}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 0
+		}
+		
+		complete_effect = {
+			every_possible_country = {
+				every_core_state = {
+					limit = {
+						NOT = {
+							is_owned_by = PREV
+						}
+					}
+					remove_core_of = PREV
+				}
+			}
+		}
+	}
+	
+	EaW-Crocodile_de_Den-countries_disable = {
+		icon = GFX_decision_POL_looming_peasants_strike
+		
+		cost = 0
+		
+		fire_only_once = no
+		
+		fixed_random_seed = no
+		
+		available = {
+		}
+		
+		ai_will_do = {
+			base = 0
+		}
+		
+		visible = {
+			OR = {
+				any_of_scopes = {
+					array = global.countries
+					NOT = {
+						has_idea = EaW-Crocodile_de_Den-country_disable_idea
+					}
+				}
+				any_state = {
+					any_country_with_core = {
+						NOT = {
+							has_idea = EaW-Crocodile_de_Den-country_disable_idea
+						}
+					}
+				}
+			}
+		}
+		
+		complete_effect = {
+			every_possible_country = {
+				add_ideas = EaW-Crocodile_de_Den-country_disable_idea
+			}
+		}
+	}
+	
+	EaW-Crocodile_de_Den-countries_enable = {
+		icon = GFX_RAJ_decision_investment_infra_icon
+		
+		cost = 0
+		
+		fire_only_once = no
+		
+		fixed_random_seed = no
+		
+		available = {
+		}
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		visible = {
+			OR = {
+				any_of_scopes = {
+					array = global.countries
+					has_idea = EaW-Crocodile_de_Den-country_disable_idea
+				}
+				any_state = {
+					any_country_with_core = {
+						has_idea = EaW-Crocodile_de_Den-country_disable_idea
+					}
+				}
+			}
+		}
+		
+		complete_effect = {
+			every_possible_country = {
+				remove_ideas = EaW-Crocodile_de_Den-country_disable_idea
 			}
 		}
 	}

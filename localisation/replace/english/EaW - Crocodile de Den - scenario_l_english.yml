@@ -1,0 +1,16 @@
+﻿l_english:
+  EaW-Crocodile_de_Den-scenario_category:0 "Decisions for scenario"
+  EaW-Crocodile_de_Den-scenario_category_desc:0 "These options are for creating a custom scenario. We recommend using the §YToolpack§! mod alongside them."
+  
+  EaW-Crocodile_de_Den-ZZZ_annex_all:0 "§YDummy§! annex all"
+  EaW-Crocodile_de_Den-ZZZ_annex_all_desc:0 "This means that all states are claimed and belong to §YDummy§!."
+
+  EaW-Crocodile_de_Den-remove_not_owned_core:0 "Remove not owned cores"
+  EaW-Crocodile_de_Den-remove_not_owned_core_desc:0 "Remove cores of all countries if aren't owned by this country."
+  
+  EaW-Crocodile_de_Den-remove_not_owned_claim:0 "Remove not owned claims"
+  EaW-Crocodile_de_Den-remove_not_owned_claim_desc:0 "Remove claims of all countries if aren't owned by this country."
+  
+  EaW-Crocodile_de_Den-countries_disable:0 "Disable all countries"
+  
+  EaW-Crocodile_de_Den-countries_enable:0 "Enable all countries"
