@@ -11,7 +11,8 @@ state={
 	buildings_max_level_factor=1.00
 
 	history={
-		owner = RCT
+		owner = WIT
+		add_core_of = WIT
 		add_core_of = RCT
 		add_claim_by = WIT
 
