@@ -222,4 +222,114 @@ EaW-Crocodile_de_Den-scenario_category = {
 			}
 		}
 	}
+	
+	EaW-Crocodile_de_Den-one_country_by_continent = {
+		icon = GFX_decision_generic_form_nation
+		
+		cost = 0
+		
+		fire_only_once = no
+		
+		fixed_random_seed = no
+		
+		visible = {
+		}
+		
+		ai_will_do = {
+			base = 0
+		}
+		
+		complete_effect = {
+			EQS = {
+				every_other_country = {
+					limit = {
+						capital_scope = {
+							is_on_continent = europe
+						}
+					}
+					PREV = {
+						annex_country = {
+							target = PREV
+							transfer_troops = no
+						}
+					}
+					if = {
+						limit = {
+							is_ai = no
+						}
+						PREV = {
+							change_tag_from = PREV
+						}
+					}
+				}
+				every_state = {
+					limit = {
+						is_on_continent = europe
+					}
+					transfer_state_to = PREV
+					add_core_of = PREV
+				}
+			}
+			GRI = {
+				every_other_country = {
+					limit = {
+						capital_scope = {
+							is_on_continent = asia
+						}
+					}
+					PREV = {
+						annex_country = {
+							target = PREV
+							transfer_troops = no
+						}
+					}
+					if = {
+						limit = {
+							is_ai = no
+						}
+						PREV = {
+							change_tag_from = PREV
+						}
+					}
+				}
+				every_state = {
+					limit = {
+						is_on_continent = asia
+					}
+					transfer_state_to = PREV
+					add_core_of = PREV
+				}
+			}
+			DEL = {
+				every_other_country = {
+					limit = {
+						capital_scope = {
+							is_on_continent = africa
+						}
+					}
+					PREV = {
+						annex_country = {
+							target = PREV
+							transfer_troops = no
+						}
+					}
+					if = {
+						limit = {
+							is_ai = no
+						}
+						PREV = {
+							change_tag_from = PREV
+						}
+					}
+				}
+				every_state = {
+					limit = {
+						is_on_continent = africa
+					}
+					transfer_state_to = PREV
+					add_core_of = PREV
+				}
+			}
+		}
+	}
 }
