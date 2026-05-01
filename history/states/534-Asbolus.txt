@@ -11,7 +11,8 @@ state={
 	buildings_max_level_factor=1.00
 
 	history={
-		owner = WNG
+		owner = FRN
+		add_core_of = FRN
 		add_core_of = WNG
 
 		victory_points = { 3955 3 }
