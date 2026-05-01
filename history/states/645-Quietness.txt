@@ -11,7 +11,8 @@ state={
 	buildings_max_level_factor=1.00
 
 	history={
-		owner = NIM
+		owner = BAK
+		add_core_of = BAK
 		add_core_of = NIM
 
 		victory_points = { 11911 30 }
