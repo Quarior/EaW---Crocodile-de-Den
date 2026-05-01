@@ -7,7 +7,8 @@ state={
 	}
 
 	history={
-		owner = FEZ
+		owner = TRD
+        add_core_of = TRD
 		add_core_of = FEZ
 		victory_points = {
 			4868 20 
