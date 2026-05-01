@@ -11,7 +11,8 @@ state={
 	manpower=937709
 
 	history={
-		owner = RCT
+		owner = BAK
+		add_core_of = BAK
 		add_core_of = RCT
 
 		victory_points = { 10075 10 }
