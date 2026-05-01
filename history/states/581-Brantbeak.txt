@@ -11,7 +11,8 @@ state={
 	buildings_max_level_factor=1.00
 
 	history = {
-		owner = MNC
+		owner = VED
+		add_core_of = VED
 		add_core_of = MNC
 
 		victory_points = { 7823 10 }
