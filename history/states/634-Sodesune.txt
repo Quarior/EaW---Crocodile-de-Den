@@ -11,7 +11,7 @@ state={
 	buildings_max_level_factor=1.00
 
 	history={
-		owner = HLQ
+		owner = LNS
 		add_core_of = HLQ
 
 		victory_points = { 2179 3 }
