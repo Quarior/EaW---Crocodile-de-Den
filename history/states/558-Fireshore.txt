@@ -10,7 +10,8 @@ state={
 	buildings_max_level_factor=1.00
 
 	history = {
-		owner = ZES
+		owner = BAR
+		add_core_of = BAR
 		add_core_of = ZES
 
 		victory_points = { 10910 2 }
