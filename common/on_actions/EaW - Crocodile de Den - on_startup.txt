@@ -161,5 +161,40 @@ on_actions = {
 				}
 			}
 		}
+		# Evi valley war
+		effect = {
+			GRU = {
+				declare_war_on = {
+					target = BRF
+					target = LUS
+					target = GRY
+				}
+			}
+			LUS = {
+				declare_war_on = {
+					target = BRF
+					target = GRY
+				}
+			}
+			GRY = {
+				declare_war_on = {
+					target = BRF
+				}
+			}
+		}
+		# Riverlands war
+		effect = {
+			LCT = {
+				declare_war_on = {
+					target = BAK
+				}
+			}
+			WIT = {
+				declare_war_on = {
+					target = LCT
+					target = BAK
+				}
+			}
+		}
 	}
 }
