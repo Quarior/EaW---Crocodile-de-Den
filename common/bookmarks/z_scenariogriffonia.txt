@@ -4,34 +4,21 @@ bookmarks = {
 		desc = "BLITZKRIEG_DESC"
 		date = 1007.1.1.12
 		picture = "GFX_bookmark_griffonia"
-		default_country = "GRI"
+		default_country = "ROU"
 		default = yes
 		
-		"GRI"={
-			history = "GRI_GATHERING_STORM_DESC"
+		"ROU"={
+			history = "ROU_GATHERING_STORM_DESC"
 			ideology = neutrality
 			ideas = {
-				GRI_bureaucracy
-				GRI_land_thougth
-				CHN_GRI_Attache_For_GRI
+				ROU_eyr_archonate
+				ROU_free_city
+				ROU_church_dominated_education
 			}
 			focuses = {
-				GRI_emperor_passed
-				GRI_eros
-				GRI_eagleclaw
-			}
-		}
-		"JER"={
-			history = "JER_GATHERING_STORM_DESC"
-			ideology = neutrality
-			ideas = {
-				JER_memories
-				JER_legacy_of_coltbert
-			}
-			focuses = {
-				JER_to_kill_an_idea
-				JER_the_triumph
-				JER_first_strike
+				ROU_fight_for_romau
+				ROU_the_holy_state
+				ROU_the_republicans
 			}
 		}
 		"WNG"={
@@ -302,21 +289,6 @@ bookmarks = {
 				PYT_the_national_republic
 				PYT_the_peoples_republic
 				PYT_harmony_prevails
-			}
-		}
-        "ROU"={
-			minor = yes
-			history = "ROU_GATHERING_STORM_DESC"
-			ideology = neutrality
-			ideas = {
-				ROU_eyr_archonate
-				ROU_free_city
-				ROU_church_dominated_education
-			}
-			focuses = {
-				ROU_fight_for_romau
-				ROU_the_holy_state
-				ROU_the_republicans
 			}
 		}
         "HAU"={
