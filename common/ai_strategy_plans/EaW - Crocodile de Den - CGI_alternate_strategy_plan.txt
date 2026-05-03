@@ -1,0 +1,82 @@
+EaW-Crocodile_de_Den-CGI_alternate_plan_communist_quarior = {
+	name = "Quaggatai alternate plan: Quaggatai is going communist with Quarior"
+	desc = ""
+	
+	allowed = {
+		original_tag = CGI
+	}
+	enable = {
+		has_country_flag = CGI_AI_COMMUNISM_QUARIOR
+		# OR = {
+		# 	has_country_flag = CGI_AI_COMMUNIST
+		# 	# has_game_rule = {
+		# 	# 	rule = CGI_ai_behavior
+		# 	# 	option = COMMUNIST
+		# 	# }
+		# }
+	}
+	abort = {
+		NOT = {
+			has_character = CGI_Quarior_Amastacia
+		}
+	}
+
+	ai_national_focuses = {
+		zebra_political_effort
+		zebra_strengthen_government
+		zebra_fundations_of_a_modern_state
+		zebra_popular_revolution
+		zebra_industrial_effort
+		zebra_land_reform
+		zebra_cottage_industry
+		zebra_five_year_plan
+		zebra_spread_the_revolution
+		zebra_expand_army
+		zebra_arms_effort
+		zebra_aviation_effort
+		zebra_roads
+		zebra_phase_out_slavery
+		zebra_fight_to_the_last
+		zebra_recover_from_raiding
+		zebra_boost_economy
+		zebra_industrial_revolution
+		zebra_improved_weapons
+		zebra_artillery_effort
+		zebra_ideological_though
+		zebra_support
+		zebra_modern_warfair
+		zebra_expansionist_focus
+		zebra_local_tank_production
+		zebra_doctrine_advancement
+		zebra_railway
+		zebra_education_reform
+		zebra_economic_boom
+		zebra_arms_effort_ii
+		zebra_science_effort
+		zebra_science_effort_ii
+		zebra_industrial_effort_ii
+		zebra_new_factories
+		zebra_arms_effort_iii
+		zebra_universities
+		zebra_modernise_society
+		zebra_scientific_breakthrough
+	}
+
+	research = {
+		
+	}
+	
+	ideas = {
+		
+	}
+	
+	# Keep small, as it is used as a factor for some things (such as research needs)
+	# Recommended around 1.0. Useful for relation between plans
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+}
+

@@ -1,0 +1,22 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			CGI = {
+				random_list = {
+					1 = {
+						modifier = {
+							factor = 0
+							NOT = {
+								has_character = CGI_Quarior_Amastacia
+							}
+						}
+						set_country_flag = CGI_AI_COMMUNISM_QUARIOR
+					}
+					1 = {
+						
+					}
+				}
+			}
+		}
+	}
+}

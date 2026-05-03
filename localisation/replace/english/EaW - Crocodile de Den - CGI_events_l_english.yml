@@ -1,0 +1,5 @@
+﻿l_english:
+  EaW-Crocodile_de_Den-CGI_events.1.title:0 "Creation of the faction $CGI_communism_faction$"
+  EaW-Crocodile_de_Den-CGI_events.1.desc:0 "Our comrades recommend forming a faction, under the name $CGI_communism_faction$, to spread the revolution under our banner."
+  EaW-Crocodile_de_Den-CGI_events.1.a:0 "That's a good idea."
+  EaW-Crocodile_de_Den-CGI_events.1.b:0 "We'll think about it."

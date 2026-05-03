@@ -1,0 +1,49 @@
+add_namespace = EaW-Crocodile_de_Den-CGI_events
+
+# Chisimbi unification claims
+country_event = {
+	id = EaW-Crocodile_de_Den-CGI_events.1
+	title = EaW-Crocodile_de_Den-CGI_events.1.title
+	desc = EaW-Crocodile_de_Den-CGI_events.1.desc
+	fire_only_once = yes
+	
+	trigger = {
+		tag = CGI
+		has_government = communism
+		has_rule = can_create_factions
+		is_in_faction = no
+		is_subject = no
+		has_capitulated = no
+		surrender_progress < 0.5
+		has_completed_focus = zebra_ideological_though
+	}
+	
+	option = {
+		name = EaW-Crocodile_de_Den-CGI_events.1.a
+		ai_chance = {
+			base = 5
+			modifier = {
+				factor = 2
+				has_character = CGI_Quarior_Amastacia
+			}
+		}
+		create_faction_from_template = {
+			template = faction_template_world_revolution
+			name = CGI_communism_faction
+		}
+	}
+	
+	option = {
+		name = EaW-Crocodile_de_Den-CGI_events.1.b
+		ai_chance = {
+			base = 1
+			modifier = {
+				factor = 0
+				has_country_leader = {
+					character = CGI_Quarior_Amastacia
+					ruling_only = yes
+				}
+			}
+		}
+	}
+}
