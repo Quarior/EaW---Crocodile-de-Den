@@ -23,7 +23,7 @@ bookmarks = {
 		}
 		"FRN"={
 			history = "FRN_GATHERING_STORM_DESC"
-			ideology = neutrality
+			ideology = democratic
 			ideas = {
 				FRN_fascists_1
 				FRN_baguettes_1
@@ -35,32 +35,28 @@ bookmarks = {
 				FRN_rise_of_the_downtrodden
 			}
 		}
-		"FAT"={
-			history = "FAT_GATHERING_STORM_DESC"
+		"VED"={
+			history = "VED_GATHERING_STORM_DESC"
 			ideology = neutrality
 			ideas = {
-				FAT_republican_struggle
-				FAT_The_Cloudburian_Minority_idea
-				FAT_unruly_army_idea
+				VED_Chivalry_Knights_idea
 			}
 			focuses = {
-				FAT_tricolor_over_griffenheim
-				FAT_my_work_here_is_done
-				FST_new_dawn_for_the_republic
+				VED_Succession
 			}
 		}
-		"RCT"={
-			history = "RCT_GATHERING_STORM_DESC"
+		"BAK"={
+			history = "BAK_GATHERING_STORM_DESC"
 			ideology = democratic
 			ideas = {
-				RCT_city_of_three_rivers
-				RCT_unstable_government
-				RIV_member_state
+				BAK_shipbuilding
+				BAK_bastion_of_democracy
+				BAK_elections
 			}
 			focuses = {
-				RCT_equestria_of_the_east
-				RCT_phoenix_programme
-				RCT_fabian_strategy
+				BAK_communists_win
+				BAK_admirality_takeover
+				BAK_harmony_win
 			}
 		}
 		"TRD"={
@@ -146,21 +142,6 @@ bookmarks = {
 			}
 		}
 		#In the Shadow of the Mountains 1.8
-		"HLQ"={
-			minor = yes
-			history = "HLQ_GATHERING_STORM_DESC"
-			ideology = neutrality
-			ideas = {
-				HLQ_knights_1
-				HLQ_reformists
-				HLQ_pony_minorities
-			}
-			focuses = {
-				HLQ_siegfrieds_retirement
-				HLQ_groverist_takeover
-				HLQ_the_coup_of_national_salvation
-			}
-		}
 		"LNS"={
 			minor = yes
 			history = "LNS_GATHERING_STORM_DESC"
@@ -200,36 +181,6 @@ bookmarks = {
 				BAR_hunting_party
 				BAR_herold
 				BAR_avaiting_bright_future
-			}
-		}
-		"BAK"={
-			minor = yes
-			history = "BAK_GATHERING_STORM_DESC"
-			ideology = democratic
-			ideas = {
-				BAK_shipbuilding
-				BAK_bastion_of_democracy
-				BAK_elections
-			}
-			focuses = {
-				BAK_communists_win
-				BAK_admirality_takeover
-				BAK_harmony_win
-			}
-		}
-		"ZES"={
-			minor = yes
-			history = "ZES_GATHERING_STORM_DESC"
-			ideology = democratic
-			ideas = {
-				ZES_ideals_of_freedom_idea
-				ZES_xatisa
-				ZES_military_blocked
-			}
-			focuses = {
-				ZES_council_convenes
-				ZES_council_disbands
-				ZES_election
 			}
 		}
 		#Herzland 1.7
@@ -293,65 +244,65 @@ bookmarks = {
 		
 		
 		# #Burning Sea 1.5
-		# "GRU"={
-		# minor = yes
-		# history = "GRU_GATHERING_STORM_DESC"
-		# ideology = neutrality
-		# ideas = {
-		# GRU_knightly_orders
-		# GRU_southcont_company
-		# }
-		# focuses = {
-		# GRU_the_company_takes_over
-		# GRU_the_council_holds
-		# GRU_the_knights_resurgent
-		# }
-		# }
-		# "SIC"={
-		# minor = yes
-		# history = "SIC_GATHERING_STORM_DESC"
-		# ideology = democratic
-		# ideas = {
-		# SIC_peasant_republic
-		# SIC_militia_dependence
-		# SIC_constitutionalized_decentralization
-		# }
-		# focuses = {
-		# SIC_tradition_triumphs
-		# SIC_red_cascade
-		# SIC_winning_rigged_lottery
-		# }
-		# }
-		# "MIT"={
-		# minor = yes
-		# history = "MIT_GATHERING_STORM_DESC"
-		# ideology = democratic
-		# ideas = {
-		# MIT_militaryindustrialcomplex
-		# MIT_neveragain
-		# MIT_divided_society
-		# }
-		# focuses = {
-		# MIT_democratic_victory
-		# MIT_coalition_victory
-		# MIT_historic_claims
-		# }
-		# }
-		# "CYA"={
-		# minor = yes
-		# history = "CYA_GATHERING_STORM_DESC"
-		# ideology = neutrality
-		# ideas = {
-		# CYA_direct_rule_from_evosmoshafen
-		# CYA_minotaurian_outback
-		# CYA_minotaurian_indigenes
-		# }
-		# focuses = {
-		# CYA_the_generalissimo
-		# CYA_admiral
-		# CYA_the_group_of_twenty
-		# }
-		# }
+		"GRU"={
+			minor = yes
+			history = "GRU_GATHERING_STORM_DESC"
+			ideology = neutrality
+			ideas = {
+				GRU_knightly_orders
+				GRU_southcont_company
+			}
+			focuses = {
+				GRU_the_company_takes_over
+				GRU_the_council_holds
+				GRU_the_knights_resurgent
+			}
+		}
+		"SIC"={
+			minor = yes
+			history = "SIC_GATHERING_STORM_DESC"
+			ideology = democratic
+			ideas = {
+				SIC_peasant_republic
+				SIC_militia_dependence
+				SIC_constitutionalized_decentralization
+			}
+			focuses = {
+				SIC_tradition_triumphs
+				SIC_red_cascade
+				SIC_winning_rigged_lottery
+			}
+		}
+		"MIT"={
+			minor = yes
+			history = "MIT_GATHERING_STORM_DESC"
+			ideology = democratic
+			ideas = {
+				MIT_militaryindustrialcomplex
+				MIT_neveragain
+				MIT_divided_society
+			}
+			focuses = {
+				MIT_democratic_victory
+				MIT_coalition_victory
+				MIT_historic_claims
+			}
+		}
+		"CYA"={
+			minor = yes
+			history = "CYA_GATHERING_STORM_DESC"
+			ideology = neutrality
+			ideas = {
+				CYA_direct_rule_from_evosmoshafen
+				CYA_minotaurian_outback
+				CYA_minotaurian_indigenes
+			}
+			focuses = {
+				CYA_the_generalissimo
+				CYA_admiral
+				CYA_the_group_of_twenty
+			}
+		}
 		effect = {
 			randomize_weather = 22345 # <- Obligatory in every bookmark !
 			#123 = { rain_light = yes }
