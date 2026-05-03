@@ -4,8 +4,8 @@ state={
 	name="STATE_1146"
 
 	history={
-		owner = DEL
-		add_core_of = DEL
+		owner = ZOO
+		add_core_of = ZOO
 		add_core_of = IDO
 		victory_points = {
 			16137 3

@@ -84,13 +84,13 @@ bookmarks = {
 				OLV_rule_of_the_strongest
 			}
 		}
-
+		
 		#"---"={
 		#	history = "OTHER_GATHERING_STORM_DESC"
 		#}
-
+		
 		# minors ####
-
+		
 		"SLC"={
 			minor = yes
 			history = "SLC_GATHERING_STORM_DESC"
@@ -195,14 +195,19 @@ bookmarks = {
 			focuses = {
 			}
 		}
-		"DEL"={
+		"ZOO"={
 			minor = yes
-			history = "DEL_GATHERING_STORM_DESC"
-			ideology = communism
+			history = "ZOO_GATHERING_STORM_DESC"
+			ideology = neutrality
 			ideas = {
-				golden_city
+				ZOO_regency_1
+				ZOO_army_reforms_1
+				ZOO_untapped_potential_1
 			}
 			focuses = {
+				zoo_enact_the_railroad_plan
+				zoo_army_6_2
+				zoo_industrial_6_1
 			}
 		}
 		"ANS"={
@@ -247,7 +252,7 @@ bookmarks = {
 			focuses = {
 			}
 		}
-
+		
 		effect = {
 			randomize_weather = 22345 # <- Obligatory in every bookmark !
 			#123 = { rain_light = yes }
