@@ -1,5 +1,13 @@
 on_actions = {
 	on_startup = {
+		# Add 5 experiences of each, for avoid countries to be stuck
+		effect = {
+			every_possible_country = {
+				army_experience = 5
+				air_experience = 5
+				navy_experience = 5
+			}
+		}
 		# Set up generic focus tree for country with "other" generic focus tree and blocked
 		effect = {
 			every_possible_country = {
