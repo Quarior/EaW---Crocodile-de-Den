@@ -200,6 +200,42 @@ every_state = {
 	add_claim_by = GRI
 }
 
+# Dismantle GRI faction
+every_country = {
+	limit = {
+		OR = {
+			tag = GRI
+			is_subject_of = GRI
+			is_in_faction_with = GRI
+			
+			tag = YAL
+			tag = ANG
+			tag = KAT
+			tag = ROU
+			tag = BRZ
+			tag = STW
+			tag = FEA
+			tag = PTY
+			tag = MNC
+		}
+	}
+	if = {
+		limit = {
+			is_subject_of = GRI
+		}
+		GRI = {
+			set_autonomy = {
+				target = PREV
+				autonomous_state = autonomy_free
+			}
+		}
+	}
+	drop_cosmetic_tag = yes
+}
+GRI = {
+	dismantle_faction = yes
+}
+
 # RCT claims
 every_state = {
 	limit = {

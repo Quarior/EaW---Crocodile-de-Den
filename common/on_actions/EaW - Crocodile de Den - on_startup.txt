@@ -163,61 +163,81 @@ on_actions = {
 		}
 		# Evi valley war
 		effect = {
-			GRU = {
-				declare_war_on = {
-					target = BRF
-					type = annex_everything
+			every_country = {
+				limit = {
+					OR = {
+						tag = GRU
+						tag = BRF
+						tag = LUS
+						tag = GRY
+					}
 				}
-			}
-			GRU = {
-				declare_war_on = {
-					target = LUS
-					type = annex_everything
-				}
-			}
-			GRU = {
-				declare_war_on = {
-					target = GRY
-					type = annex_everything
-				}
-			}
-			LUS = {
-				declare_war_on = {
-					target = BRF
-					type = annex_everything
-				}
-			}
-			LUS = {
-				declare_war_on = {
-					target = GRY
-					type = annex_everything
-				}
-			}
-			GRY = {
-				declare_war_on = {
-					target = BRF
-					type = annex_everything
+				every_other_country = {
+					limit = {
+						OR = {
+							tag = GRU
+							tag = BRF
+							tag = LUS
+							tag = GRY
+						}
+					}
+					PREV = {
+						PREV = {
+							every_core_state = {
+								add_claim_by = PREV.PREV
+							}
+						}
+						if = {
+							limit = {
+								NOT = {
+									has_war_with = PREV
+								}
+							}
+							declare_war_on = {
+								target = PREV
+								type = annex_everything
+							}
+						}
+					}
 				}
 			}
 		}
 		# Riverlands war
 		effect = {
-			LCT = {
-				declare_war_on = {
-					target = BAK
-					type = annex_everything
+			every_country = {
+				limit = {
+					OR = {
+						tag = LCT
+						tag = BAK
+						tag = WIT
+					}
 				}
-			}
-			WIT = {
-				declare_war_on = {
-					target = LCT
-					type = annex_everything
-				}
-			}
-			WIT = {
-				declare_war_on = {
-					target = BAK
-					type = annex_everything
+				every_other_country = {
+					limit = {
+						OR = {
+							tag = LCT
+							tag = BAK
+							tag = WIT
+						}
+					}
+					PREV = {
+						PREV = {
+							every_core_state = {
+								add_claim_by = PREV.PREV
+							}
+						}
+						if = {
+							limit = {
+								NOT = {
+									has_war_with = PREV
+								}
+							}
+							declare_war_on = {
+								target = PREV
+								type = annex_everything
+							}
+						}
+					}
 				}
 			}
 		}
