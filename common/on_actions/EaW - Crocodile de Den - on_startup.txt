@@ -243,8 +243,11 @@ on_actions = {
 		}
 		# GRI death
 		effect = {
-			set_global_flag = GRI_emperor_dead
-			set_global_flag = GRI_grover_vi_dead
+			GRI = {
+				complete_national_focus = GRI_emperor_passed
+				set_global_flag = GRI_emperor_dead
+				set_global_flag = GRI_grover_vi_dead
+			}
 		}
 	}
 }
