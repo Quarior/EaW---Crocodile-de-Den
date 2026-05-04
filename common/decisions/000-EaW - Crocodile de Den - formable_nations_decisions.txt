@@ -135,4 +135,123 @@ formable_nations = {
 			}
 		}
 	}
+
+	unite_equestria = {
+		icon = generic_form_nation
+		ai_will_do = {
+			base = 1
+		}
+		allowed = {
+			is_eqs_civil_war_tag = yes
+		}
+		available = {
+			is_subject = no
+			3 = {
+				# EQS
+				is_owned_and_controlled_by = ROOT
+			}
+			75 = {
+				# NLR
+				is_owned_and_controlled_by = ROOT
+			}
+			13 = {
+				# NMS
+				is_owned_and_controlled_by = ROOT
+			}
+			15 = {
+				# CES
+				is_owned_and_controlled_by = ROOT
+			}
+			16 = {
+				# JUN
+				is_owned_and_controlled_by = ROOT
+			}
+			13 = {
+				# BAL
+				is_owned_and_controlled_by = ROOT
+			}
+			14 = {
+				# VAN
+				is_owned_and_controlled_by = ROOT
+			}
+			21 = {
+				# SCS
+				is_owned_and_controlled_by = ROOT
+			}
+			66 = {
+				# LSP
+				is_owned_and_controlled_by = ROOT
+			}
+			16 = {
+				# TEM
+				is_owned_and_controlled_by = ROOT
+			}
+		}
+		
+		highlight_states = {
+			highlight_states_trigger = {
+				OR = {
+					state = 3 # Canterlot
+					state = 75 # Manehattan
+					state = 13 # Baltimare
+					state = 15 # Stableside
+					state = 16 # Tenochtitlan
+					state = 13 # Baltimare
+					state = 14 # Vanhoover
+					state = 21 # Appleloosa
+					state = 66 # Las Pegasus
+					state = 16 # Tenochtitlan
+				}
+			}
+		}
+		
+		on_map_mode = decision_view_only
+		
+		visible = {
+			any_state = {
+				any_country_with_core = {
+					is_eqs_civil_war_tag = yes
+					any_core_state = {
+						NOT = {
+							is_core_of = ROOT
+						}
+					}
+				}
+			}
+			NOT = { has_global_flag = equestria_reformed_flag }
+			NOT = { has_country_flag = equestria_reformed_flag }
+		}
+		
+		complete_effect = {
+			set_global_flag = equestria_reformed_flag
+			set_country_flag = equestria_reformed_flag
+			if = {
+				limit = {
+					NOT = {
+						original_tag = EQS
+					}
+					NOT = {
+						original_tag = NLR
+					}
+				}
+				hidden_effect = {
+					drop_cosmetic_tag = yes
+				}
+				set_cosmetic_tag = EQS
+			}
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			every_possible_country = {
+				limit = {
+					OR = {
+						is_eqs_civil_war_tag = yes
+					}
+				}
+				ROOT = {
+					PREV = { add_to_ROOT_potential_original_cores = yes }
+				}
+			}
+		}
+	}
 }
