@@ -46,4 +46,11 @@ country_event = {
 			}
 		}
 	}
+
+	after = {
+		unlock_decision_category_tooltip = EaW-Crocodile_de_Den-invite_to_faction_category
+		hidden_effect = {
+			set_country_flag = EaW-Crocodile_de_Den-invite_to_faction_category-available
+		}
+	}
 }

@@ -1,0 +1,23 @@
+has_communal_society = {
+	OR = {
+		has_idea = communal_society
+		has_idea = communal_society_better
+		#has_idea = communal_society1
+	}
+}
+
+has_less_agrarian_society = {
+	OR = {
+		has_idea = detached_country
+		has_communal_society = yes
+		has_tribal_society = yes
+	}
+}
+
+does_not_have_less_agrarian_society = {
+	NOT = {
+		has_idea = detached_country
+	}
+	does_not_have_communal_society = yes
+	does_not_have_tribal_society = yes
+}

@@ -1,0 +1,6 @@
+﻿l_french:
+  all_highlight_states_tt:0 "§YTous les états en surbrillances§!"
+  every_highlight_states_tt:0 "§YTous les états en surbrillances§!"
+
+  ask_faction_flag:0 "[THIS.GetNameDefCap] a une requête de rejoindre une alliance en cours"
+  ask_faction_flag_NOT:0 "[THIS.GetNameDefCap] n'a pas une requête de rejoindre une alliance en cours"

@@ -1,0 +1,6 @@
+﻿l_english:
+  all_highlight_states_tt:0 "§YAll highlight states§!"
+  every_highlight_states_tt:0 "§YEvery highlight states§!"
+
+  ask_faction_flag:0 "[THIS.GetNameDefCap] has a pending request to join an alliance"
+  ask_faction_flag_NOT:0 "[THIS.GetNameDefCap] does not currently have a pending request to join an alliance"

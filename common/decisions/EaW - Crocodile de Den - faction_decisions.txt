@@ -1,0 +1,226 @@
+EaW-Crocodile_de_Den-invite_to_faction_category = {
+	EaW-Crocodile_de_Den-invite_country_decision = {
+		icon = GFX_decision_generic_political_rally
+		
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = ask_faction_flag_NOT
+				NOT = {
+					has_country_flag = ask_faction_flag
+				}
+			}
+			NOT = {
+				has_idea = EaW-Crocodile_de_Den-country_disable_idea
+			}
+			does_not_have_less_agrarian_society = yes
+			is_subject = no
+			is_faction_leader = yes
+			has_capitulated = no
+			NOT = {
+				has_war_with = FROM
+			}
+			FROM = {
+				has_opinion = {
+					target = ROOT
+					value > 50
+				}
+			}
+		}
+		
+		fire_only_once = yes
+		
+		fixed_random_seed = no
+		
+		target_trigger = {
+			FROM = {
+				does_not_have_less_agrarian_society = yes
+				NOT = {
+					has_idea = EaW-Crocodile_de_Den-country_disable_idea
+				}
+				is_subject = no
+				is_in_faction = no
+			}
+		}
+		
+		visible = {
+			FROM = {
+				has_opinion = {
+					target = ROOT
+					value > 0
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+			}
+		}
+		
+		cost = 15
+		
+		ai_will_do = {
+			base = 3
+			modifier = {
+				factor = 0.5
+				FROM = {
+					NOT = {
+						has_government = ROOT
+					}
+				}
+			}
+			modifier = {
+				factor = 2
+				FROM = {
+					has_government = ROOT
+				}
+			}
+			modifier = {
+				factor = 2
+				FROM = {
+					is_major = yes
+				}
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war_with_major = yes
+			}
+			modifier = {
+				factor = 0.5
+				NOT = {
+					is_on_same_continent_as = FROM
+				}
+			}
+		}
+		
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = {
+					flag = ask_faction_flag
+					value = 1
+					days = 40
+				}
+			}
+			FROM = {
+				country_event = {
+					id = generic.5
+					days = 0
+				}
+			}
+		}
+	}
+}
+EaW-Crocodile_de_Den-join_faction_category = {
+	EaW-Crocodile_de_Den-join_country_decision = {
+		icon = GFX_decision_generic_political_rally
+		
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = ask_faction_flag_NOT
+				NOT = {
+					has_country_flag = ask_faction_flag
+				}
+			}
+			NOT = {
+				has_idea = EaW-Crocodile_de_Den-country_disable_idea
+			}
+			does_not_have_less_agrarian_society = yes
+			is_subject = no
+			is_in_faction = no
+			has_capitulated = no
+			NOT = {
+				has_war_with = FROM
+			}
+			FROM = {
+				has_opinion = {
+					target = ROOT
+					value > 50
+				}
+			}
+		}
+		
+		fire_only_once = yes
+		
+		fixed_random_seed = no
+		
+		target_trigger = {
+			FROM = {
+				NOT = {
+					has_idea = EaW-Crocodile_de_Den-country_disable_idea
+				}
+				does_not_have_less_agrarian_society = yes
+				is_subject = no
+				is_faction_leader = yes
+			}
+		}
+		
+		visible = {
+			FROM = {
+				has_opinion = {
+					target = ROOT
+					value > 0
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+			}
+		}
+		
+		cost = 15
+		
+		ai_will_do = {
+			base = 3
+			modifier = {
+				factor = 0.5
+				FROM = {
+					NOT = {
+						has_government = ROOT
+					}
+				}
+			}
+			modifier = {
+				factor = 2
+				FROM = {
+					has_government = ROOT
+				}
+			}
+			modifier = {
+				factor = 2
+				FROM = {
+					is_major = yes
+				}
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war_with_major = yes
+			}
+			modifier = {
+				factor = 0.5
+				NOT = {
+					is_on_same_continent_as = FROM
+				}
+			}
+		}
+		
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = {
+					flag = ask_faction_flag
+					value = 1
+					days = 40
+				}
+			}
+			FROM = {
+				country_event = {
+					id = generic.2
+					days = 0
+				}
+			}
+		}
+	}
+}

@@ -127,7 +127,7 @@ CGI_expansion = {
 	}
 }
 
-CGI_allies_reversed = {
+CGI_allies_zebrica_reversed = {
 	reversed = yes
 	allowed = {
 		NOT = {
@@ -169,5 +169,90 @@ CGI_allies_reversed = {
 		type = alliance
 		id = CGI
 		value = 10
+	}
+}
+
+
+CGI_search_allies_zebrica_reversed = {
+	reversed = yes
+	allowed = {
+		NOT = {
+			original_tag = CGI
+		}
+	}
+	enable = {
+		NOT = {
+			has_war_with = CGI
+		}
+		all_owned_state = {
+			NOT = {
+				is_core_of = CGI
+			}
+			NOT = {
+				is_claimed_by = CGI
+			}
+		}
+		is_subject = no
+		has_government = CGI
+		capital_scope = {
+			is_on_continent = africa # zebrica
+		}
+		has_opinion = {
+			target = CGI
+			value < 60
+		}
+		OR = {
+			AND = {
+				is_in_faction = no
+				CGI = {
+					is_faction_leader = yes
+				}
+			}
+			AND = {
+				is_faction_leader = yes
+				CGI = {
+					is_in_faction = no
+				}
+			}
+		}
+	}
+	enable_reverse = {
+		CGI = {
+			is_subject = no
+			has_completed_focus = zebra_ideological_though
+			political_power_daily > 0.2
+		}
+	}
+	abort = {
+		OR = {
+			is_subject = yes
+			any_owned_state = {
+				OR = {
+					is_core_of = CGI
+					is_claimed_by = CGI
+				}
+			}
+			NOT = {
+				has_government = CGI
+			}
+			has_war_with = CGI
+			has_opinion = {
+				target = CGI
+				value > 90
+			}
+			CGI = {
+				OR = {
+					political_power_daily < 0.1
+					is_subject = yes
+				}
+			}
+		}
+	}
+	
+	ai_strategy = {
+		type = diplo_action_desire
+		id = CGI
+		value = 200
+		target = improve_relation
 	}
 }

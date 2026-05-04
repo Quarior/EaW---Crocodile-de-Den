@@ -1,0 +1,10 @@
+﻿l_french:
+   EaW-Crocodile_de_Den-join_faction_category:0 "Alignement Diplomatique"
+   EaW-Crocodile_de_Den-join_faction_category_desc:0 "[ROOT.GetNameDefCap] peut choisir de s'aligner avec une grande puissance ou une alliance existante."
+
+   EaW-Crocodile_de_Den-join_country_decision:0 "Rejoindre l'alliance [FROM.GetAdjective]"
+
+   EaW-Crocodile_de_Den-invite_to_faction_category:0 "Étendre l'Alliance [ROOT.GetAdjective]"
+   EaW-Crocodile_de_Den-invite_to_faction_category_desc:0 "[ROOT.GetNameDefCap] peut inviter d'autres nations à rejoindre son alliance."
+
+   EaW-Crocodile_de_Den-invite_country_decision:0 "Inviter [FROM.GetNameDef] dans notre alliance"
