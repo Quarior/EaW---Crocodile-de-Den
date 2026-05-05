@@ -43,14 +43,19 @@ EaW-Crocodile_de_Den-CGI_alternate_plan_communist_quarior = {
 		zebra_fight_to_the_last
 
 		zebra_recover_from_raiding
+		zebra_phase_out_slavery
 
 		zebra_improved_weapons
 		zebra_artillery_effort
 		zebra_support
 		zebra_traditonal_warfair
 		
+		zebra_railway
+		zebra_education_reform
+		zebra_economic_boom
 		zebra_industrial_effort_ii
 		zebra_new_factories
+		zebra_arms_effort_iii
 		
 		zebra_ideological_though
 		zebra_expansionist_focus
