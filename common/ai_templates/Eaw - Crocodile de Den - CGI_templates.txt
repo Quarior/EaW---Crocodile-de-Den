@@ -1,0 +1,78 @@
+infantry_defence_CGI = {
+	available_for  = { CGI }
+	
+	role = infantry_defence
+
+	front_role_override = defence
+	
+	upgrade_prio = { 
+		base = 1
+	}
+	
+	infantry_defence_default_CGI = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 150
+				surrender_progress > 0.50
+			}
+			modifier = {
+				factor = 2
+				num_of_factories < 50
+			}
+		}
+
+		reinforce_prio = 1
+		
+		target_template = {
+			regiments = { 
+				infantry = 6
+			}
+			support = {
+				engineer = 1
+			}
+		}
+		
+		target_min_match = 0.8
+	}
+}
+
+infantry_offence_CGI = {
+	available_for  = { CGI }
+	
+	role = infantry_offence
+
+	front_role_override = offence
+	
+	upgrade_prio = { 
+		base = 1
+	}
+	
+	infantry_offence_default_CGI = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 150
+				surrender_progress > 0.50
+			}
+			modifier = {
+				factor = 2
+				num_of_factories < 50
+			}
+		}
+
+		reinforce_prio = 2
+		
+		target_template = {
+			regiments = { 
+				infantry = 9
+			}
+			support = {
+				artillery = 1
+				engineer = 1
+			}
+		}
+		
+		target_min_match = 0.8
+	}
+}

@@ -292,3 +292,18 @@ RCT = {
 ZZZ = {
 	add_ideas = EaW-Crocodile_de_Den-country_disable_idea
 }
+
+# CGI_KINGDOM claims
+every_state = {
+	limit = {
+		OR = {
+			is_core_of = CGI
+			is_core_of = BKH
+			is_core_of = CTH
+			is_core_of = CVA
+			is_core_of = CDR
+		}
+	}
+	add_claim_by = CGI
+	add_claim_by = BKH
+}

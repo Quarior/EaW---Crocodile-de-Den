@@ -23,42 +23,40 @@ EaW-Crocodile_de_Den-CGI_alternate_plan_communist_quarior = {
 
 	ai_national_focuses = {
 		zebra_political_effort
-		zebra_strengthen_government
-		zebra_fundations_of_a_modern_state
+		zebra_look_to_equestria
+		zebra_gather_support
 		zebra_popular_revolution
 		zebra_land_reform
-		zebra_five_year_plan
-		zebra_industrial_effort
-		zebra_cottage_industry
+
 		zebra_expand_army
+
+		zebra_industrial_effort
 		zebra_arms_effort
+		zebra_cottage_industry
 		zebra_roads
-		zebra_phase_out_slavery
-		zebra_spread_the_revolution
-		zebra_recover_from_raiding
 		zebra_boost_economy
 		zebra_industrial_revolution
 		zebra_arms_effort_ii
-		zebra_railway
+
+		zebra_five_year_plan
+		zebra_spread_the_revolution
 		zebra_fight_to_the_last
-		zebra_education_reform
-		zebra_economic_boom
-		zebra_industrial_effort_ii
-		zebra_new_factories
-		zebra_arms_effort_iii
-		zebra_modernise_society
-		zebra_ideological_though
-		zebra_science_effort
-		zebra_science_effort_ii
-		zebra_universities
-		zebra_scientific_breakthrough
+
+		zebra_recover_from_raiding
+
 		zebra_improved_weapons
 		zebra_artillery_effort
 		zebra_support
-		zebra_modern_warfair
+		zebra_traditonal_warfair
+		
+		zebra_industrial_effort_ii
+		zebra_new_factories
+		
+		zebra_ideological_though
+		zebra_expansionist_focus
+		zebra_special_forces
 		zebra_local_tank_production
 		zebra_doctrine_advancement
-		zebra_expansionist_focus
 	}
 
 	research = {
