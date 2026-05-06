@@ -257,5 +257,11 @@ on_actions = {
 				set_global_flag = GRI_grover_vi_dead
 			}
 		}
+		# WIN
+		effect = {
+			WIN = {
+				complete_national_focus = WIN_the_establishment
+			}
+		}
 	}
 }
