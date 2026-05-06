@@ -295,5 +295,31 @@ on_actions = {
 				}
 			}
 		}
+		# Temp DEN integrations
+		effect = {
+			DEN = {
+				every_possible_country = {
+					limit = {
+						OR = {
+							OR = {
+								# Equus
+								tag = DEN
+								tag = OLE
+								tag = PLB
+								tag = CHN
+								tag = PNG
+								tag = YAK
+								tag = JAK
+								tag = GFF
+								tag = GRF
+							}
+						}
+					}
+					PREV = {
+						PREV = { add_to_ROOT_potential_original_cores = yes }
+					}
+				}
+			}
+		}
 	}
 }
