@@ -1,0 +1,56 @@
+add_namespace = EaW-Crocodile_de_Den-DEN_events
+
+# DEN faction
+country_event = {
+	id = EaW-Crocodile_de_Den-DEN_events.1
+	title = EaW-Crocodile_de_Den-DEN_events.1.title
+	desc = EaW-Crocodile_de_Den-DEN_events.1.desc
+	fire_only_once = yes
+	
+	trigger = {
+		tag = DEN
+		has_government = fascism
+		has_rule = can_create_factions
+		is_in_faction = no
+		is_subject = no
+		has_capitulated = no
+		surrender_progress < 0.5
+		has_completed_focus = ideological_fanaticism
+	}
+	
+	option = {
+		name = EaW-Crocodile_de_Den-DEN_events.1.a
+		ai_chance = {
+			base = 5
+			modifier = {
+				factor = 2
+				has_character = DEN_Crocodile_de_Guy
+			}
+		}
+		create_faction_from_template = {
+			template = faction_template_generic_dominance
+			name = DEN_fascism_faction
+		}
+	}
+	
+	option = {
+		name = EaW-Crocodile_de_Den-DEN_events.1.b
+		ai_chance = {
+			base = 1
+			modifier = {
+				factor = 0
+				has_country_leader = {
+					character = DEN_Crocodile_de_Guy
+					ruling_only = yes
+				}
+			}
+		}
+	}
+
+	after = {
+		unlock_decision_category_tooltip = EaW-Crocodile_de_Den-invite_to_faction_category
+		hidden_effect = {
+			set_country_flag = EaW-Crocodile_de_Den-invite_to_faction_category-available
+		}
+	}
+}

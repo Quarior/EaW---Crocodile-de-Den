@@ -1,6 +1,6 @@
 add_namespace = EaW-Crocodile_de_Den-CGI_events
 
-# Chisimbi unification claims
+# CGI faction
 country_event = {
 	id = EaW-Crocodile_de_Den-CGI_events.1
 	title = EaW-Crocodile_de_Den-CGI_events.1.title

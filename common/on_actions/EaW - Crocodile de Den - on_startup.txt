@@ -283,11 +283,6 @@ on_actions = {
 							}
 							OR = {
 								# Griffonia
-								is_core_of = VED
-								is_core_of = NTR
-								is_core_of = HLR
-								is_core_of = DED
-								is_core_of = FBK
 								is_core_of = NCH
 							}
 							OR = {
