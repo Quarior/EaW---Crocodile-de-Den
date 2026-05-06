@@ -263,5 +263,42 @@ on_actions = {
 				complete_national_focus = WIN_the_establishment
 			}
 		}
+		# Temp DEN claims
+		effect = {
+			DEN = {
+				every_state = {
+					limit = {
+						OR = {
+							OR = {
+								# Equus
+								is_core_of = DEN
+								is_core_of = OLE
+								is_core_of = PLB
+								is_core_of = CHN
+								is_core_of = PNG
+								is_core_of = YAK
+								is_core_of = JAK
+								is_core_of = GFF
+								is_core_of = GRF
+							}
+							OR = {
+								# Griffonia
+								is_core_of = VED
+								is_core_of = NTR
+								is_core_of = HLR
+								is_core_of = DED
+								is_core_of = FBK
+								is_core_of = NCH
+							}
+							OR = {
+								# Zebrica
+								is_core_of = BAT
+							}
+						}
+					}
+					add_claim_by = PREV
+				}
+			}
+		}
 	}
 }

@@ -1,0 +1,183 @@
+DEN_expansion = {
+	allowed = {
+		NOT = { original_tag = DEN }
+	}
+	reversed = yes
+	enable = { 
+		OR = {
+			NOT = {
+				has_government = DEN
+			}
+			any_controlled_state = {
+				OR = {
+					is_core_of = DEN
+					is_claimed_by = DEN
+				}
+			}
+		}
+		any_controlled_state = {
+			is_on_continent = europe # equus
+		}
+	}
+	enable_reverse = { 
+		DEN = { 
+			OR = {
+				has_completed_focus = nationalism_focus
+				has_completed_focus = internationalism_focus
+				has_completed_focus = interventionism_focus
+			}
+		}
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = antagonize
+		id = DEN
+		value = 10
+	}
+	ai_strategy = {
+		type = invade
+		id = DEN
+		value = 100
+	}
+	ai_strategy = {
+		type = conquer
+		id = DEN
+		value = 200
+	}
+}
+
+DEN_allies_equus_reversed = {
+	reversed = yes
+	allowed = {
+		NOT = {
+			original_tag = DEN
+		}
+	}
+	enable = {
+		NOT = {
+			has_war_with = DEN
+		}
+		all_owned_state = {
+			NOT = {
+				is_core_of = DEN
+			}
+			NOT = {
+				is_claimed_by = DEN
+			}
+		}
+		is_subject = no
+		has_government = DEN
+		any_controlled_state = {
+			is_on_continent = europe # equus
+		}
+	}
+	enable_reverse = {
+		DEN = {
+			is_subject = no
+			OR = {
+				has_completed_focus = ideological_fanaticism
+				has_completed_focus = why_we_fight
+			}
+		}
+	}
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = befriend
+		id = DEN
+		value = 5
+	}
+	ai_strategy = {
+		type = alliance
+		id = DEN
+		value = 10
+	}
+}
+
+
+DEN_search_allies_equus_reversed = {
+	reversed = yes
+	allowed = {
+		NOT = {
+			original_tag = DEN
+		}
+	}
+	enable = {
+		NOT = {
+			has_war_with = DEN
+		}
+		all_owned_state = {
+			NOT = {
+				is_core_of = DEN
+			}
+			NOT = {
+				is_claimed_by = DEN
+			}
+		}
+		is_subject = no
+		has_government = DEN
+		any_controlled_state = {
+			is_on_continent = europe # equus
+		}
+		has_opinion = {
+			target = DEN
+			value < 60
+		}
+		OR = {
+			AND = {
+				is_in_faction = no
+				DEN = {
+					is_faction_leader = yes
+				}
+			}
+			AND = {
+				is_faction_leader = yes
+				DEN = {
+					is_in_faction = no
+				}
+			}
+		}
+	}
+	enable_reverse = {
+		DEN = {
+			is_subject = no
+			OR = {
+				has_completed_focus = ideological_fanaticism
+				has_completed_focus = why_we_fight
+			}
+			political_power_daily > 0.2
+		}
+	}
+	abort = {
+		OR = {
+			is_subject = yes
+			any_owned_state = {
+				OR = {
+					is_core_of = DEN
+					is_claimed_by = DEN
+				}
+			}
+			NOT = {
+				has_government = DEN
+			}
+			has_war_with = DEN
+			has_opinion = {
+				target = DEN
+				value > 90
+			}
+			DEN = {
+				OR = {
+					political_power_daily < 0.1
+					is_subject = yes
+				}
+			}
+		}
+	}
+	
+	ai_strategy = {
+		type = diplo_action_desire
+		id = DEN
+		value = 200
+		target = improve_relation
+	}
+}

@@ -18,6 +18,8 @@ state={
 		owner = TRD
 		add_core_of = TRD
 		add_core_of = EQS
+		add_claim_by = STL
+		add_claim_by = STG
 
 		victory_points = { 9484 15 }
 
