@@ -255,6 +255,7 @@ on_actions = {
 				complete_national_focus = GRI_emperor_passed
 				set_global_flag = GRI_emperor_dead
 				set_global_flag = GRI_grover_vi_dead
+				set_global_flag = GRI_junta_flag
 			}
 		}
 		# WIN
@@ -318,6 +319,43 @@ on_actions = {
 					PREV = {
 						PREV = { add_to_ROOT_potential_original_cores = yes }
 					}
+				}
+			}
+		}
+		# Herzland focus tree unlock events 
+		effect = {
+			PYT = {
+				country_event = {
+					id = marschen.40
+					days = 7
+				}
+			}
+			ANG = {
+				country_event = {
+					id = angriver.21
+					days = 7
+				}
+			}
+			FEA = {
+				country_event = {
+					id = feat.78
+					days = 7
+				}
+			}
+			STW = {
+				country_event = {
+					id = strawberry.21
+					days = 7
+				}
+			}
+			BRZ = {
+				country_event = {
+					id = bronzehill.1
+					days = 6
+				}
+				country_event = {
+					id = bronzehill_revenge.1
+					days = 7
 				}
 			}
 		}
