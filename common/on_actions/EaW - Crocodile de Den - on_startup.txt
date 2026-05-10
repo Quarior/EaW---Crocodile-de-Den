@@ -359,5 +359,20 @@ on_actions = {
 				}
 			}
 		}
+		# Add BAR/ZES claims
+		effect = {
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = BAR
+						is_core_of = ZES
+						state = 579
+						state = 412
+					}
+				}
+				add_claim_by = BAR
+				add_claim_by = ZES
+			}
+		}
 	}
 }
