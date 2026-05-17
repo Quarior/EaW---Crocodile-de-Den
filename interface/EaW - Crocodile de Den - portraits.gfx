@@ -16,4 +16,13 @@ SpriteTypes = {
         name = "GFX_portrait_CGI_Quarior_Amastacia_small"
         textureFile = "gfx/characters/CGI/portrait_Quarior_Amastacia_small.dds"
     }
+
+    spriteType = {
+        name = "GFX_portrait_DEN_Aphrodite_large"
+        textureFile = "gfx/characters/DEN/portrait_Aphrodite_large.dds"
+    }
+    spriteType = {
+        name = "GFX_portrait_DEN_Aphrodite_small"
+        textureFile = "gfx/characters/DEN/portrait_Aphrodite_small.dds"
+    }
 }

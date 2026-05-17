@@ -16,4 +16,39 @@ characters = {
 			traits = {  }
 		}
 	}
+	
+	DEN_Aphrodite = {
+		gender = female
+		portraits = {
+			civilian={
+				large="GFX_portrait_DEN_Aphrodite_large"
+				small="GFX_portrait_DEN_Aphrodite_small"
+			}
+			army={
+				large="GFX_portrait_DEN_Aphrodite_large"
+				small="GFX_portrait_DEN_Aphrodite_small"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = DEN_Aphrodite_political_advisor
+			available = {
+				NOT = {
+					has_country_leader = {
+						character = DEN_Aphrodite
+						ruling_only = yes
+					}
+				}
+			}
+			traits = {
+				propaganda_expert
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {  
+				popular_queen
+			}
+		}
+	}
 }

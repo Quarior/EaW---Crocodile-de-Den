@@ -167,6 +167,7 @@ add_equipment_to_stockpile = {
 
 # CHARACTERS
 recruit_character = DEN_Crocodile_de_Guy
+recruit_character = DEN_Aphrodite
 
 # POLITICS
 set_politics = {
