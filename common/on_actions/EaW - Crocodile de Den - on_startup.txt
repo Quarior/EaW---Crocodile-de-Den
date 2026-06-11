@@ -257,6 +257,9 @@ on_actions = {
 				set_global_flag = GRI_grover_vi_dead
 				set_global_flag = GRI_junta_flag
 			}
+			ROU = {
+				set_country_flag = ROU_chaos_in_the_streets
+			}
 		}
 		# WIN
 		effect = {
