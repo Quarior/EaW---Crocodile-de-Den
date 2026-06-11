@@ -25,4 +25,13 @@ SpriteTypes = {
         name = "GFX_portrait_DEN_Aphrodite_small"
         textureFile = "gfx/characters/DEN/portrait_Aphrodite_small.dds"
     }
+
+    spriteType = {
+        name = "GFX_portrait_AVI_Charlotte_large"
+        textureFile = "gfx/characters/AVI/portrait_Charlotte_large.dds"
+    }
+    spriteType = {
+        name = "GFX_portrait_AVI_Charlotte_small"
+        textureFile = "gfx/characters/AVI/portrait_Charlotte_small.dds"
+    }
 }

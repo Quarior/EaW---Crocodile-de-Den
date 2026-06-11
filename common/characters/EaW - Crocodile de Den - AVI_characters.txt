@@ -1,0 +1,31 @@
+characters = {
+	AVI_Charlotte = {
+		gender = female
+		portraits = {
+			civilian={
+				large="GFX_portrait_AVI_Charlotte_large"
+				small="GFX_portrait_AVI_Charlotte_small"
+			}
+			army={
+				large="GFX_portrait_AVI_Charlotte_large"
+				small="GFX_portrait_AVI_Charlotte_small"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AVI_Charlotte_political_advisor
+			available = {
+				NOT = {
+					has_country_leader = {
+						character = AVI_Charlotte
+						ruling_only = yes
+					}
+				}
+				has_government = democratic
+			}
+			traits = {
+				liberal_journalist
+			}
+		}
+	}
+}

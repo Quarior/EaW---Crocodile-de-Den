@@ -307,3 +307,7 @@ every_state = {
 	add_claim_by = CGI
 	add_claim_by = BKH
 }
+
+AVI = {
+	recruit_character = AVI_Charlotte
+}
