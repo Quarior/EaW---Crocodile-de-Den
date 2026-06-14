@@ -8,11 +8,12 @@ state={
 	}
 
 	history={
+		# owner = TIM
 		owner = MAZ
-		add_core_of = MAZ
 		add_core_of = TIM
 		add_claim_by = MAZ
 		add_claim_by = ALO
+		add_core_of = MAZ
 		buildings = {
 			infrastructure = 1
 

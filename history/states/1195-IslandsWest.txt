@@ -10,9 +10,10 @@ state={
 		2453 2353 2322 2306 2303 2249 2140 2112 1799 
 	}
 	history={
+		# owner = EQS
 		owner = MER
-		add_core_of = MER
 		add_core_of = EQS
+		add_core_of = MER
 		victory_points = { 2140 1 }
 		buildings = {
 			infrastructure = 0
@@ -30,6 +31,6 @@ state={
 			}
 		}
 	}
-	manpower=27519
+	manpower=67519
 	buildings_max_level_factor=1.000
 }

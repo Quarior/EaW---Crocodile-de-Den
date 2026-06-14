@@ -4,9 +4,10 @@ state={
 	name="STATE_96"
 
 	history={
+		# owner = EQS
 		owner = LSP
-		add_core_of = LSP
 		add_core_of = EQS
+		add_core_of = LSP
 		victory_points = {
 			9406 2
 		}
@@ -20,8 +21,8 @@ state={
 	provinces={
 		3045 3182 6050 6127 6209 9251 9329 9362 9406 11040 11147 11163 11231 11278 11311 11327 13095 13098 
 	}
-	manpower=146800
+	manpower=221800
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=rural
 	local_supplies=0.000
 }

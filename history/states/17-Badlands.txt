@@ -4,10 +4,11 @@ state={
 	name="STATE_17"
 
 	history={
+		# owner = DRG
 		owner = CES
-		add_core_of = CES
 		add_core_of = DRG
 		add_core_of = EQS
+		add_core_of = CES
 
 	}
 

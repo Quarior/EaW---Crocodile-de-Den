@@ -6,9 +6,10 @@ state={
 		coal = 8
 	}
 	history={
+		# owner = CHN
 		owner = DEN
-		add_core_of = DEN
 		add_core_of = CHN
+		add_core_of = DEN
 		victory_points = {
 			4342 3 
 		}

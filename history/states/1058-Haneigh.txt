@@ -9,6 +9,7 @@ state={
 	history={
 		add_core_of = NVA
 		add_claim_by = KIR
+		# owner = NVA
 		owner = KXN
 		add_core_of = KXN
 		victory_points={

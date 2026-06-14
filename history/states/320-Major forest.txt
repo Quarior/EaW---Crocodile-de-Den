@@ -10,15 +10,20 @@ state={
 		coal = 16
 	}
 
-	manpower=161937
-	state_category = pastoral
+	manpower=261937
+	state_category = rural
 	buildings_max_level_factor=1.00
 
 	history={
+		# owner = CHN
 		owner = DEN
-		add_core_of = DEN
 		add_core_of = CHN
+		add_core_of = DEN
 		
-		victory_points = { 6974 1 }
+		victory_points = { 6974 3 }
+		
+		buildings = {
+			infrastructure = 1
+		}
 	}
 }

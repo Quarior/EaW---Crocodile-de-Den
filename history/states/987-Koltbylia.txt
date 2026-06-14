@@ -7,9 +7,10 @@ state={
 		steel=4.000
 	}
 	history={
+		# owner = OSQ
 		owner = YMN
-		add_core_of = YMN
 		add_core_of = OSQ
+		add_core_of = YMN
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1

@@ -7,9 +7,10 @@ state={
 		crystals=8.000
 	}
 	history={
+		# owner = WAR
 		owner = HIP
-		add_core_of = HIP
 		add_core_of = WAR
+		add_core_of = HIP
 		victory_points = {
 			18629 2
 		}

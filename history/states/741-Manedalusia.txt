@@ -3,11 +3,12 @@ state={
 	name="STATE_741"
 	state_category = city
 	history={
+		# owner = ABY
 		owner = ABY
-		add_core_of = ABY
 		add_claim_by = MGY
 		add_claim_by = ABY
 		add_core_of = MDL
+		add_core_of = ABY
 		victory_points = {
 			12234 20
 		}

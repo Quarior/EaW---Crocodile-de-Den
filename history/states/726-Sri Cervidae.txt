@@ -7,9 +7,10 @@ state={
 		coal = 5
 	}
 	history={
+		# owner = HRV
 		owner = OLV
-		add_core_of = OLV
 		add_core_of = HRV
+		add_core_of = OLV
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 1

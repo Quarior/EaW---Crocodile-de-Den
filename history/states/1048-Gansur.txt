@@ -8,13 +8,14 @@ state={
 	}
 
 	history={
+		# owner = GAR
 		owner = IDT
-		add_core_of = IDT
 		buildings = {
 			infrastructure = 1
 
 		}
 		add_core_of = GAR
+		add_core_of = IDT
 		victory_points = {
 			16874 3 
 		}

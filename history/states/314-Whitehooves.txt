@@ -4,9 +4,10 @@ state={
 	name="STATE_314"
 
 	history={
+		# owner = CHN
 		owner = DEN
-		add_core_of = DEN
 		add_core_of = CHN
+		add_core_of = DEN
 
 	}
 

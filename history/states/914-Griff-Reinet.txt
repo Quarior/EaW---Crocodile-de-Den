@@ -4,9 +4,10 @@ state={
 	name="STATE_914"
 
 	history={
+		# owner = GIF
 		owner = GFS
-		add_core_of = GFS
 		add_core_of = GIF
+		add_core_of = GFS
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1

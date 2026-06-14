@@ -15,10 +15,11 @@ state = {
 	}
 
 	history = {
+		# owner = SRS
 		owner = VED
-		add_core_of = VED
 		add_core_of = SRS
 		add_claim_by = NTR
+		add_core_of = VED
 
 		victory_points = { 1808 2 }
 
@@ -29,5 +30,7 @@ state = {
 				naval_base = 1
 			}
 		}
+
+		set_demilitarized_zone = yes
 	}
 }

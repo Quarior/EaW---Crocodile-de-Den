@@ -4,13 +4,14 @@ state={
 	name="STATE_1113"
 
 	history={
+		# owner = CNT
 		owner = IDT
-		add_core_of = IDT
 		buildings = {
 			infrastructure = 1
 
 		}
 		add_core_of = CNT
+		add_core_of = IDT
 		victory_points = {
 			16487 3
 		}

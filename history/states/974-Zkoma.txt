@@ -11,12 +11,14 @@ state={
 	buildings_max_level_factor=1.000
 
 	history={
+		# owner = HAY
 		owner = MAZ
-		add_core_of = MAZ
 		add_core_of = HAY
 		add_claim_by = MAZ
+		add_core_of = MAZ
 
 		victory_points = { 19426 20 }
+		victory_points = { 19467 3 }
 
 		buildings = {
 			infrastructure = 3

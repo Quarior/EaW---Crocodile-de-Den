@@ -11,9 +11,10 @@ state={
 	buildings_max_level_factor=3.00
 
 	history = {
+		# owner = HAU
 		owner = TRD
-		add_core_of = TRD
 		add_core_of = HAU
+		add_core_of = TRD
 
 		victory_points = { 10522 5 }
 

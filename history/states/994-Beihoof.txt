@@ -7,9 +7,10 @@ state={
 		crystals=6.000
 	}
 	history={
+		# owner = MTA
 		owner = YMN
-		add_core_of = YMN
 		add_core_of = MTA
+		add_core_of = YMN
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1

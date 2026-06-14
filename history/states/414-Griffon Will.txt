@@ -11,6 +11,7 @@ state={
 	buildings_max_level_factor=3.00
 
 	history={
+		# owner = GRW
 		owner = BRF
 		add_core_of = GRW
 		add_core_of = BRF

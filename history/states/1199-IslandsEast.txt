@@ -6,9 +6,10 @@ state={
 		2651 2650 2649 2629 2628 2627 2626 2607 2603 
 	}
 	history={
+		# owner = HIP
 		owner = MER
-		add_core_of = MER
 		add_core_of = HIP
+		add_core_of = MER
 		victory_points = { 2628 1 }
 		buildings = {
 			infrastructure = 1

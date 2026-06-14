@@ -7,9 +7,10 @@ state={
 	}
 
 	history={
+		# owner = SAM
 		owner = OLV
-		add_core_of = OLV
 		add_core_of = SAM
+		add_core_of = OLV
 		buildings = {
 			infrastructure = 1
 

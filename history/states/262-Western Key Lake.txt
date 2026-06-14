@@ -11,9 +11,10 @@ state={
 	buildings_max_level_factor=1.00
 
 	history={
+		# owner = CHN
 		owner = DEN
-		add_core_of = DEN
 		add_core_of = CHN
+		add_core_of = DEN
 		strategic_province_location = {
 			defensive_chokepoint = 7829 
 		}

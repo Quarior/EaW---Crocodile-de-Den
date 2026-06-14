@@ -4,11 +4,12 @@ state={
 	name="STATE_962"
 
 	history={
+		# owner = MTA
 		owner = YMN
-		add_core_of = YMN
-		add_claim_by = MAZ
 		add_core_of = MTA
 		add_claim_by = MSS
+		add_core_of = YMN
+		add_claim_by = MAZ
 		buildings = {
 			infrastructure = 1
 			14325 = {

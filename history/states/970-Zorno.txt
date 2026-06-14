@@ -5,10 +5,11 @@ state={
 		1242 1283 1310 3817 4180 13244 19508 19509 19512 19523 19528 19532 20302 
 	}
 	history={
+		# owner = ZWA
 		owner = MAZ
-		add_core_of = MAZ
 		add_core_of = ZWA
 		add_claim_by = MAZ
+		add_core_of = MAZ
 		buildings = {
 			infrastructure = 1
 		}

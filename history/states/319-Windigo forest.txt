@@ -6,14 +6,18 @@ state={
 		913 3158 4627 9203 9779 11128 12637
 	}
 
-	manpower=39159
-	state_category=wasteland
+	manpower=139159
+	state_category=pastoral
 	buildings_max_level_factor=1.00
 
 	history={
+		# owner = CHN
 		owner = DEN
-		add_core_of = DEN
 		add_core_of = CHN
+		add_core_of = DEN
+		victory_points = {
+			913 1
+		}
 
 		buildings = {
 			infrastructure = 1

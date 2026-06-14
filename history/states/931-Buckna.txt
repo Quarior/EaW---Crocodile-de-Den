@@ -4,10 +4,11 @@ state={
 	name="STATE_931"
 
 	history={
+		# owner = CME
 		owner = ZAR
-		add_core_of = ZAR
 		add_core_of = CME
 		add_claim_by = BLT
+		add_core_of = ZAR
 		victory_points = {
 			5997 2
 		}

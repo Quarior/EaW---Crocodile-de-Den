@@ -3,12 +3,14 @@ state={
 	id=768
 	name="STATE_768"
 	impassable = yes
+	#force_link_ownership_to = 903 # Buckyuda
 	force_link_ownership_to = 897 # Zitsan
 
 	history={
+		# owner = ALO
 		owner = ZAR
-		add_core_of = ZAR
 		add_core_of = ALO
+		add_core_of = ZAR
 		buildings = {
 			infrastructure = 0
 

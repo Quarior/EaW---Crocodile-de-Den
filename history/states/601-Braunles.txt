@@ -11,10 +11,11 @@ state = {
 	}
 
 	history = {
+		# owner = SRS
 		owner = VED
-		add_core_of = VED
 		add_core_of = SRS
 		add_claim_by = NTR
+		add_core_of = VED
 
 		victory_points = { 7853 1 }
 	}

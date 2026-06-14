@@ -7,15 +7,16 @@ state={
 		3082 6079
 	}
 
-	manpower=20790
+	manpower=29790
 	state_category=enclave
 	buildings_max_level_factor=1.00
 
 	history={
+		# owner = EQS
 		owner = GRF
-		add_core_of = GRF
 		add_core_of = EQS
 		add_claim_by = GRF
+		add_core_of = GRF
 		add_claim_by = STL
 		add_claim_by = STG
 

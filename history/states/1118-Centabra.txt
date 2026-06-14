@@ -9,8 +9,8 @@ state={
 	state_category = town
 
 	history={
+		# owner = CNT
 		owner = IDT
-		add_core_of = IDT
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
@@ -20,6 +20,7 @@ state={
 			}
 		}
 		add_core_of = CNT
+		add_core_of = IDT
 		victory_points = {
 			4648 10
 		}

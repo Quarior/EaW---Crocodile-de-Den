@@ -11,14 +11,17 @@ state={
 	buildings_max_level_factor=1.00
 
 	history={
+		# owner = CHN
 		owner = DEN
-		add_core_of = DEN
 		add_core_of = CHN
+		add_core_of = DEN
 
 		victory_points = { 6719 10 }
 
 		buildings = {
 			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 1
 		}
 	}
 }

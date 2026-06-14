@@ -11,10 +11,11 @@ state = {
 	buildings_max_level_factor = 1.00
 
 	history = {
+		# owner = SRS
 		owner = VED
-		add_core_of = VED
 		add_core_of = SRS
 		add_claim_by = NTR
+		add_core_of = VED
 
 		victory_points = { 6196 1 }
 	}

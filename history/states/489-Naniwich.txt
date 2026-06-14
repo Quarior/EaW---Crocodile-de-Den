@@ -11,10 +11,11 @@ state={
 	buildings_max_level_factor=1.00
 
 	history = {
+		# owner = BAN
 		owner = LAK
-		add_core_of = LAK
 		add_core_of = BAN
 		add_core_of = BOI
+		add_core_of = LAK
 		strategic_province_location = {
 			defensive_chokepoint = 3995
 			defensive_chokepoint = 4610

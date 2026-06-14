@@ -4,10 +4,11 @@ state={
 	name="STATE_888"
 
 	history={
+		# owner = BLT
 		owner = ZAR
-		add_core_of = ZAR
 		add_core_of = BLT
 		add_claim_by = CME
+		add_core_of = ZAR
 		buildings = {
 			infrastructure = 1
 

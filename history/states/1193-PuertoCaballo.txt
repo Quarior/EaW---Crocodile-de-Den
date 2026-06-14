@@ -8,8 +8,8 @@ state={
 	}
 
 	history={
+		# owner = PCB
 		owner = OLV
-		add_core_of = OLV
 		buildings = {
 			infrastructure = 3
 			arms_factory = 1
@@ -21,6 +21,7 @@ state={
 			}
 		}
 		add_core_of = PCB
+		add_core_of = OLV
 		victory_points={
 			2345 20
 		}

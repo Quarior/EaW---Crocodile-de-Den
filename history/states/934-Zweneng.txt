@@ -7,10 +7,11 @@ state={
 	}
 
 	history={
+		# owner = IBZ
 		owner = ROA
-		add_core_of = ROA
 		add_core_of = IBZ
 		add_core_of = TSV
+		add_core_of = ROA
 		buildings = {
 			infrastructure = 1
 

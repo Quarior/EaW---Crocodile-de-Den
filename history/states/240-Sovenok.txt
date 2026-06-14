@@ -9,10 +9,11 @@ state={
 	}
 
 	history={
+		# owner = STG
 		owner = STL
-		add_core_of = STL
 		add_core_of = STG
 		add_claim_by = EQS
+		add_core_of = STL
 		victory_points = {
 			6355 1 
 		}
@@ -26,7 +27,7 @@ state={
 	provinces={
 		6252 6330 6355 6386 9384 
 	}
-	manpower=130550
+	manpower=150550
 	buildings_max_level_factor=1.000
 	state_category=pastoral
 	local_supplies=0.000

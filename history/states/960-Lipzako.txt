@@ -4,11 +4,12 @@ state={
 	name="STATE_960"
 
 	history={
+		# owner = MSS
 		owner = MAZ
-		add_core_of = MAZ
-		add_claim_by = YMN
 		add_core_of = MSS
 		add_claim_by = MAZ
+		add_core_of = MAZ
+		add_claim_by = YMN
 		buildings = {
 			infrastructure = 1
 

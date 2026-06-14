@@ -10,9 +10,10 @@ state={
 	buildings_max_level_factor=1.00
 
 	history = {
+		# owner = GRI
 		owner = ROU
-		add_core_of = ROU
 		add_core_of = GRI
+		add_core_of = ROU
 
 		victory_points = { 13002 3 }
 

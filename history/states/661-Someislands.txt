@@ -5,15 +5,16 @@ state={
 		10395 1479 10435
 	}
 
-	manpower=44567
+	manpower=89567
 	state_category = small_island
 	buildings_max_level_factor=1.00
 
 	history={
+		# owner = EQS
 		owner = STL
-		add_core_of = STL
 		add_core_of = EQS
 		add_core_of = STG
+		add_core_of = STL
 
 		victory_points = { 10395 1 }
 		

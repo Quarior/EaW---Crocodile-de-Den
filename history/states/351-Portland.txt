@@ -6,16 +6,17 @@ state={
 		668 671 3299 11529 11544
 	}
 
-	manpower=257400
+	manpower=332400
 	state_category = rural
 	buildings_max_level_factor=1.00
 
 	history={
+		# owner = EQS
 		owner = CES
-		add_core_of = CES
 		add_core_of = EQS
+		add_core_of = CES
 
-		victory_points = { 668 5 }
+		victory_points = { 668 3 }
 
 		buildings = {
 			infrastructure = 1

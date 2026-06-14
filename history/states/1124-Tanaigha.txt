@@ -8,9 +8,10 @@ state={
 	}
 
 	history={
+		# owner = TAI
 		owner = ZOO
-		add_core_of = ZOO
 		add_core_of = TAI
+		add_core_of = ZOO
 		buildings = {
 			infrastructure = 1
 			arms_factory = 1

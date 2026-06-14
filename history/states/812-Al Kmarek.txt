@@ -4,9 +4,10 @@ state={
 	name="STATE_812"
 
 	history={
+		# owner = ASS
 		owner = ANS
-		add_core_of = ANS
 		add_core_of = ASS
+		add_core_of = ANS
 		victory_points = { 15541 2 }
 		buildings = {
 			infrastructure = 0

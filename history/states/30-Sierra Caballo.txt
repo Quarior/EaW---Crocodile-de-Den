@@ -6,14 +6,15 @@ state={
 		521 569 732 3956 5283 7123 7451 11106 11516
 	}
 
-	manpower=400200
+	manpower=520200
 	state_category=town
 	buildings_max_level_factor=1.00
 
 	history={
+		# owner = EQS
 		owner = CES
-		add_core_of = CES
 		add_core_of = EQS
+		add_core_of = CES
 
         victory_points = { 7123 10 }
 

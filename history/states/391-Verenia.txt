@@ -11,9 +11,10 @@ state={
 	buildings_max_level_factor=1.00
 
 	history={
+		# owner = EYR
 		owner = AVI
-		add_core_of = AVI
 		add_core_of = EYR
+		add_core_of = AVI
 
 		victory_points = { 4404 25 }
 		victory_points = { 7701 2 }

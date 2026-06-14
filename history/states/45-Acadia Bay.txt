@@ -11,11 +11,12 @@ state={
 	buildings_max_level_factor=1.00
 
 	history={
+		# owner = EQS
 		owner = VAN
-		add_core_of = VAN
 		add_core_of = EQS
+		add_core_of = VAN
 
-		victory_points = { 7077 5 }
+		victory_points = { 7077 3 }
 
 		buildings = {
 			infrastructure = 2

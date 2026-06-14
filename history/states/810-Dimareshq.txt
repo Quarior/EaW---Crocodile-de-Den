@@ -7,9 +7,10 @@ state={
 	}
 
 	history={
+		# owner = ASS
 		owner = ANS
-		add_core_of = ANS
 		add_core_of = ASS
+		add_core_of = ANS
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 1

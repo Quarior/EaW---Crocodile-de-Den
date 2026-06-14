@@ -7,9 +7,10 @@ state={
 		chromium=6.000
 	}
 	history={
+		# owner = BRS
 		owner = OLV
-		add_core_of = OLV
 		add_core_of = BRS
+		add_core_of = OLV
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 1

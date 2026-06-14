@@ -12,8 +12,8 @@ state={
 	state_category = large_city
 
 	history={
+		# owner = CNT
 		owner = IDT
-		add_core_of = IDT
 		buildings = {
 			infrastructure = 3
 			arms_factory = 2
@@ -25,6 +25,7 @@ state={
 			}
 		}
 		add_core_of = CNT
+		add_core_of = IDT
 		victory_points = {
 			16521 30
 		}

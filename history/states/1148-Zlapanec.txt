@@ -7,9 +7,10 @@ state={
 		crystals = 10
 	}
 	history={
+		# owner = IDO
 		owner = ZOO
-		add_core_of = ZOO
 		add_core_of = IDO
+		add_core_of = ZOO
 		victory_points = {
 			16213 3
 		}

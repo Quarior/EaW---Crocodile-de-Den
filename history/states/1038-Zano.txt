@@ -4,10 +4,11 @@ state={
 	name="STATE_1038"
 
 	history={
+		# owner = HAY
 		owner = MAZ
-		add_core_of = MAZ
 		add_core_of = HAY
 		add_claim_by = MAZ
+		add_core_of = MAZ
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
@@ -15,6 +16,9 @@ state={
 		}
 		victory_points = {
 			19400 10 
+		}
+		victory_points = {
+			19420 1
 		}
 
 	}

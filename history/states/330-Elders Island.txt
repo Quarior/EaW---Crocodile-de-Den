@@ -4,9 +4,10 @@ state={
 	name="STATE_330"
 
 	history={
+		# owner = GAR
 		owner = IDT
-		add_core_of = IDT
 		add_core_of = GAR
+		add_core_of = IDT
 		victory_points = {
 			16893 2
 		}

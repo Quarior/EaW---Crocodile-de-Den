@@ -11,9 +11,10 @@ state={
 	buildings_max_level_factor=1.00
 
 	history = {
+		# owner = DEP
 		owner = LCT
-		add_core_of = LCT
 		add_core_of = DEP
+		add_core_of = LCT
 
 		victory_points = { 11876 1 }
 

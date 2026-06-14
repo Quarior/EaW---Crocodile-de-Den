@@ -4,9 +4,10 @@ state={
 	name="STATE_68"
 
 	history={
+		# owner = EQS
 		owner = LSP
-		add_core_of = LSP
 		add_core_of = EQS
+		add_core_of = LSP
 		victory_points = {
 			11672 10
 		}

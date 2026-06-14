@@ -4,9 +4,10 @@ state={
 	name="STATE_1084"
 	state_category = rural
 	history={
+		# owner = KHM
 		owner = KXN
-		add_core_of = KXN
 		add_core_of = KHM
+		add_core_of = KXN
 		buildings = {
 			infrastructure = 1
 		}

@@ -6,14 +6,15 @@ state={
 		336 3991 4084 4097 7008 7215 7908 8046 11987 12018 12842 13074
 	}
 
-	manpower=119500
+	manpower=199500
 	state_category=pastoral
 	buildings_max_level_factor=1.00
 
 	history={
+		# owner = EQS
 		owner = CES
-		add_core_of = CES
 		add_core_of = EQS
+		add_core_of = CES
 		victory_points = { 336 1 }
 	}
 

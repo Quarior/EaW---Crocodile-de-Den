@@ -4,9 +4,10 @@ state={
 	name="STATE_1107"
 
 	history={
+		# owner = CNT
 		owner = IDT
-		add_core_of = IDT
 		add_core_of = CNT
+		add_core_of = IDT
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1

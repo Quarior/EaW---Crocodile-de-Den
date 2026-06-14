@@ -6,21 +6,23 @@ state={
 		3342 4861 6268 6270 6489 9268 9297 9332 11345 11471
 	}
 
-	manpower=182550
-	state_category=rural
+	manpower=582550
+	state_category=large_town
 	buildings_max_level_factor=1.00
 
 	history={
+		# owner = STG
 		owner = STL
-		add_core_of = STL
 		add_core_of = STG
 		add_claim_by = EQS
+		add_core_of = STL
 
-		victory_points = { 9332 3 }
+		victory_points = { 9332 15 }
 
 		buildings = {
 			infrastructure = 1
-			industrial_complex = 1
+			industrial_complex = 2
+			arms_factory = 1
 		}
 	}
 

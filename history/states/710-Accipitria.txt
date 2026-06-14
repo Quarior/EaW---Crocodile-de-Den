@@ -7,9 +7,10 @@ state={
 	}
 
 	history={
+		# owner = HIP
 		owner = HIP
-		add_core_of = HIP
 		add_core_of = ZUM
+		add_core_of = HIP
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 1

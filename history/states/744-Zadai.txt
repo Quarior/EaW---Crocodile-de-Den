@@ -7,9 +7,10 @@ state={
 		victory_points = {
 			18581 10
 		}
+		# owner = WAR
 		owner = HIP
-		add_core_of = HIP
 		add_core_of = WAR
+		add_core_of = HIP
 		buildings = {
 			industrial_complex = 1
 			infrastructure = 2

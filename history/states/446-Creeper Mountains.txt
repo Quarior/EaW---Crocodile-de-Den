@@ -11,11 +11,12 @@ state={
 	buildings_max_level_factor=1.00
 
 	history={
+		# owner = BAN
 		owner = LAK
-		add_core_of = LAK
 		add_core_of = BAN
 		add_claim_by = CYA
 		add_claim_by = MIT
+		add_core_of = LAK
 
 		victory_points = { 12433 1 }
 	}

@@ -8,9 +8,10 @@ state={
 		16033 16053 16066 16070 16071 16075 16080 16081 16088 16105 16108 16113 16127 16128 16138 16143 16146 16165 16167 16183 16184 16247 
 	}
 	history={
+		# owner = IST
 		owner = ZOO
-		add_core_of = ZOO
 		add_core_of = IST
+		add_core_of = ZOO
 		buildings = {
 			industrial_complex = 1
 			16127 = {

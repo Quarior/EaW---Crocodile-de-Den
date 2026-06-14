@@ -8,9 +8,10 @@ state={
 	}
 
 	history={
+		# owner = HYE
 		owner = ZAR
-		add_core_of = ZAR
 		add_core_of = HYE
+		add_core_of = ZAR
 		buildings = {
 			infrastructure = 3
 			arms_factory = 1

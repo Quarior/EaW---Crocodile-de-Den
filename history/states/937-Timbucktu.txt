@@ -11,11 +11,12 @@ state={
 	buildings_max_level_factor=1.000
 
 	history={
+		# owner = TIM
 		owner = MAZ
-		add_core_of = MAZ
 		add_core_of = TIM
 		add_claim_by = MAZ
 		add_claim_by = ALO
+		add_core_of = MAZ
 
 		victory_points = { 19036 20 }
 		victory_points = { 19067 3 }

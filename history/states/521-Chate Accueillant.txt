@@ -11,10 +11,11 @@ state={
 	buildings_max_level_factor=1.00
 
 	history = {
+		# owner = FRN
 		owner = FRN
-		add_core_of = FRN
 		add_core_of = JES
 		add_claim_by = FRN
+		add_core_of = FRN
 
 		victory_points = { 2093 1 }
 

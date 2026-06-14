@@ -4,11 +4,12 @@ state={
 	name="STATE_653"
 
 	history={
+		# owner = EQS
 		owner = STL
-		add_core_of = STL
 		add_core_of = EQS
 		add_core_of = STG
-		victory_points = { 407 1 }
+		add_core_of = STL
+		victory_points = { 3983 3 }
 		buildings = {
 			infrastructure = 1
 
@@ -19,8 +20,8 @@ state={
 	provinces={
 		407 1593 3983 4983 5067 8009 10308 10873 12704 12756 
 	}
-	manpower=76000
+	manpower=256000
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=rural
 	local_supplies=0.000
 }

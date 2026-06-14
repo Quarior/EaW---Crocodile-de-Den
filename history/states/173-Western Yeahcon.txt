@@ -6,14 +6,15 @@ state={
 		1009 1467 3350 3857 6292 7147 9396 10074 10767 11230 11271 
 	}
 
-	manpower=87100
+	manpower=157100
 	state_category=pastoral
 	buildings_max_level_factor=1.00
 
 	history={
+		# owner = EQS
 		owner = VAN
-		add_core_of = VAN
 		add_core_of = EQS
+		add_core_of = VAN
 		victory_points = {
 			6292 1
 		}

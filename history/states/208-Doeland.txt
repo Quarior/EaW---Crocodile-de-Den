@@ -5,9 +5,10 @@ state={
 	
 
 	history={
+		# owner = FEZ
 		owner = TRD
-		add_core_of = TRD
 		add_core_of = FEZ
+		add_core_of = TRD
 		victory_points = {
 			1792 3
 		}

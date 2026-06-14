@@ -11,9 +11,10 @@ state={
 	state_category=town
 
 	history={
+		# owner = JER
 		owner = HEL
-		add_core_of = HEL
 		add_core_of = JER
+		add_core_of = HEL
 
 		victory_points = { 7817 10 }
 		victory_points = { 4467 3 }

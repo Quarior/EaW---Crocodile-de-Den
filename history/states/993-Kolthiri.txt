@@ -9,9 +9,10 @@ state={
 	}
 
 	history={
+		# owner = HMR
 		owner = YMN
-		add_core_of = YMN
 		add_core_of = HMR
+		add_core_of = YMN
 		buildings = {
 			infrastructure = 1
 

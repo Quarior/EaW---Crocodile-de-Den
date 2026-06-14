@@ -9,9 +9,10 @@ state={
 	}
 
 	history={
+		# owner = IST
 		owner = ZOO
-		add_core_of = ZOO
 		add_core_of = IST
+		add_core_of = ZOO
 		victory_points = {
 			15951 1
 		}

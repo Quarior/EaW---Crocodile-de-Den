@@ -6,13 +6,21 @@ state={
 		10457
 	}
 
-	manpower=148935
-	state_category = rural
+	manpower=248935
+	state_category = large_island
 	buildings_max_level_factor=1.00
 
 	history={
+		# owner = CHN
 		owner = DEN
-		add_core_of = DEN
 		add_core_of = CHN
+		add_core_of = DEN
+		victory_points = {
+			10457 3
+		}
+		buildings = {
+			infrastructure = 1
+			dockyard = 1
+		}
 	}
 }

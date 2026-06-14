@@ -5,9 +5,10 @@ state={
 	impassable = yes
 	force_link_ownership_to = 929 # Zuta
 	history={
+		# owner = ZAI
 		owner = ZAR
-		add_core_of = ZAR
 		add_core_of = ZAI
+		add_core_of = ZAR
 		buildings = {
 			infrastructure = 0
 

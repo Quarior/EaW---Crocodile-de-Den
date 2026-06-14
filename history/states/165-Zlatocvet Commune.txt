@@ -7,16 +7,19 @@ state={
 	}
 
 	history={
+		# owner = STG
 		owner = STL
-		add_core_of = STL
 		add_core_of = STG
 		add_claim_by = EQS
+		add_core_of = STL
 		victory_points = {
-			11161 5 
+			11161 10
 		}
+		victory_points = { 4787 1 }
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
+			fuel_silo = 1
 
 		}
 
@@ -25,8 +28,8 @@ state={
 	provinces={
 		4787 6062 6205 6605 9075 9090 9413 11161 11266 11504 
 	}
-	manpower=426725
+	manpower=526725
 	buildings_max_level_factor=1.000
-	state_category=rural
+	state_category=town
 	local_supplies=0.000
 }

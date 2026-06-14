@@ -11,9 +11,10 @@ state={
 	buildings_max_level_factor=1.00
 
 	history={
+		# owner = EQS
 		owner = SCS
-		add_core_of = SCS
 		add_core_of = EQS
+		add_core_of = SCS
 
 		victory_points = { 782 3 }
 

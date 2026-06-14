@@ -6,9 +6,10 @@ state={
 	}
 	state_category = city
 	history = {
+		# owner = HMR
 		owner = YMN
-		add_core_of = YMN
 		add_core_of = HMR
+		add_core_of = YMN
 		buildings = {
 			dockyard = 1
 			industrial_complex = 2

@@ -6,9 +6,10 @@ state={
 		rubber = 20
 	}
 	history={
+		# owner = CTH
 		owner = HIE
-		add_core_of = HIE
 		add_core_of = CTH
+		add_core_of = HIE
 		buildings = {
 			infrastructure = 1
 		}

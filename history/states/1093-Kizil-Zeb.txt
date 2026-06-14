@@ -6,11 +6,12 @@ state={
 		rubber = 10
 	}
 	history={
+		# owner = CTH
 		owner = HIE
-		add_claim_by = CGI
-		add_core_of = HIE
 		add_claim_by = CTH
 		add_core_of = CVA
+		add_core_of = HIE
+		add_claim_by = CGI
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1

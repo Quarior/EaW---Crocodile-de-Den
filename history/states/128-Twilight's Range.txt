@@ -4,6 +4,7 @@ state={
 	name="STATE_128"
 
 	history={
+		# owner = EQS
 		owner = EQS
 		add_core_of = EQS
 
@@ -17,6 +18,6 @@ state={
 	state_category=wasteland
 	local_supplies=0.000
 	impassable=yes
+	#force_link_ownership_to = 68 # Cloudsdale
 	force_link_ownership_to = 105 # Lavender
-
 }

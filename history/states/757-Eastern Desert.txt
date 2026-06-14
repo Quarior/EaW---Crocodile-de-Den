@@ -6,9 +6,10 @@ state={
 	force_link_ownership_to = 896 # Mareafreh
 
 	history={
+		# owner = ZAI
 		owner = ZAR
-		add_core_of = ZAR
 		add_core_of = ZAI
+		add_core_of = ZAR
 		buildings = {
 			infrastructure = 0
 

@@ -4,6 +4,7 @@ state={
 	name="STATE_283"
 
 	history={
+		# owner = GFF
 		owner = GRF
 		add_core_of = GFF
 		add_core_of = GRF

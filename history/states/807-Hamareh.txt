@@ -4,9 +4,10 @@ state={
 	name="STATE_807"
 
 	history={
+		# owner = ASS
 		owner = ANS
-		add_core_of = ANS
 		add_core_of = ASS
+		add_core_of = ANS
 		buildings = {
 			industrial_complex = 1
 			arms_factory = 1

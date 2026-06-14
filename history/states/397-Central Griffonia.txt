@@ -11,16 +11,18 @@ state={
 	buildings_max_level_factor=1.00
 
 	history = {
+		# owner = GRI
 		owner = ROU
-		add_core_of = ROU
 		add_core_of = GRI
+		add_core_of = ROU
 
 		victory_points = { 12594 10 }
 		victory_points = { 12528 3 }
 
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 2
+			industrial_complex = 1
+			arms_factory = 1
 			fuel_silo = 1
 		}
 	}

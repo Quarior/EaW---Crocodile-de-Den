@@ -4,11 +4,12 @@ state={
 	name="STATE_46"
 
 	history={
+		# owner = EQS
 		owner = VAN
-		add_core_of = VAN
 		add_core_of = EQS
+		add_core_of = VAN
 		victory_points = {
-			2064 10
+			2064 15
 		}
 		victory_points = {
 			6311 5 
@@ -18,9 +19,10 @@ state={
 		}
 		buildings = {
 			infrastructure = 1
-			industrial_complex = 1
+			industrial_complex = 2
+			dockyard = 1
 			2064 = {
-				naval_base = 1
+				naval_base = 2
 
 			}
 
@@ -33,6 +35,6 @@ state={
 	}
 	manpower=1115100
 	buildings_max_level_factor=1.000
-	state_category=town
+	state_category=large_town
 	local_supplies=0.000
 }

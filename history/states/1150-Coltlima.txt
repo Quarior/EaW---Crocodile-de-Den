@@ -6,9 +6,10 @@ state={
 		rubber=6
 	}
 	history={
+		# owner = IDO
 		owner = ZOO
-		add_core_of = ZOO
 		add_core_of = IDO
+		add_core_of = ZOO
 		victory_points = {
 			16117 1
 		}

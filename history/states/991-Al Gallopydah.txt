@@ -4,9 +4,10 @@ state={
 	name="STATE_991"
 
 	history={
+		# owner = HMR
 		owner = YMN
-		add_core_of = YMN
 		add_core_of = HMR
+		add_core_of = YMN
 		buildings = {
 			infrastructure = 2
 			arms_factory = 1

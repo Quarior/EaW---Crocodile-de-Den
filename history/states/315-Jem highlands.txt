@@ -6,15 +6,18 @@ state={
 		1503 4285 5001 12497 12778
 	}
 
-	manpower=91000
+	manpower=191000
 	state_category=pastoral
 	buildings_max_level_factor=1.00
 
 	history={
+		# owner = CHN
 		owner = DEN
-		add_core_of = DEN
 		add_core_of = CHN
-
+		add_core_of = DEN
+		victory_points = {
+			4285 1
+		}
 		buildings = {
 			infrastructure = 1
 		}

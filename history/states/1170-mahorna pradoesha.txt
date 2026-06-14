@@ -7,9 +7,10 @@ state={
 	}
 
 	history={
+		# owner = CTL
 		owner = OLV
-		add_core_of = OLV
 		add_core_of = CTL
+		add_core_of = OLV
 		buildings = {
 			infrastructure = 1
 

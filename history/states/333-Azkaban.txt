@@ -11,10 +11,11 @@ state={
 	buildings_max_level_factor=1.00
 
 	history={
+		# owner = STG
 		owner = STL
-		add_core_of = STL
 		add_core_of = STG
 		add_claim_by = EQS
+		add_core_of = STL
 
 		buildings = {
 			infrastructure = 1

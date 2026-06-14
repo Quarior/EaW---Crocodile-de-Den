@@ -9,8 +9,8 @@ state={
 	}
 
 	history={
+		# owner = CNT
 		owner = IDT
-		add_core_of = IDT
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
@@ -31,6 +31,7 @@ state={
 			16391 5 
 		}
 		add_core_of = CNT
+		add_core_of = IDT
 
 	}
 

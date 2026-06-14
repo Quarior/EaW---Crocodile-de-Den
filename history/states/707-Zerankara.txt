@@ -8,9 +8,10 @@ state={
 	}
 
 	history={
+		# owner = CGI
 		owner = CGI
-		add_core_of = CGI
 		add_core_of = CDR
+		add_core_of = CGI
 		buildings = {
 			infrastructure = 1
 

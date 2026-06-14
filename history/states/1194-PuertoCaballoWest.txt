@@ -9,8 +9,8 @@ state={
 	}
 	state_category = town
 	history={
+		# owner = PCB
 		owner = OLV
-		add_core_of = OLV
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
@@ -19,6 +19,7 @@ state={
 			}
 		}
 		add_core_of = PCB
+		add_core_of = OLV
 		victory_points={
 			1935 5
 		}

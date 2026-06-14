@@ -10,10 +10,11 @@ state={
 	state_category = large_island
 
 	history = {
+		# owner = WNG
 		owner = FRN
-		add_core_of = FRN
 		add_core_of = ABY
 		add_claim_by = WNG
+		add_core_of = FRN
 		buildings = {
 			infrastructure = 2
 			air_base = 1

@@ -5,9 +5,10 @@ state={
 		rubber=9
 	}
 	history={
+		# owner = MEL
 		owner = ZOO
-		add_core_of = ZOO
 		add_core_of = MEL
+		add_core_of = ZOO
 		buildings = {
 			arms_factory = 1
 			dockyard = 1

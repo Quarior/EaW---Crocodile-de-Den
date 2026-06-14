@@ -8,11 +8,12 @@ state={
 	}
 	state_category = pastoral
 	history={
+		# owner = CZR
 		owner = ZAR
-		add_core_of = ZAR
 		add_core_of = CZR
 		add_claim_by = MAZ
 		add_claim_by = ALO
+		add_core_of = ZAR
 		buildings = {
 			infrastructure = 0
 		}	

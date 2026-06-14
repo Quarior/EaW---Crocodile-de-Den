@@ -8,9 +8,10 @@ state={
 		coal = 6
 	}
 	history={
+		# owner = KHM
 		owner = KXN
-		add_core_of = KXN
 		add_core_of = KHM
+		add_core_of = KXN
 		buildings = {
 			infrastructure = 2
 			arms_factory = 1

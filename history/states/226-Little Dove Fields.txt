@@ -6,16 +6,17 @@ state={
 		760 943 6024 6132 6836 9764 9797 11102 11834 11875 13279
 	}
 
-	manpower=240895
+	manpower=360895
 	state_category=rural
 	buildings_max_level_factor=1.00
 
 	history={
+		# owner = EQS
 		owner = NLR
-		add_core_of = NLR
 		add_core_of = EQS
+		add_core_of = NLR
 
-		victory_points = { 11875 3 }
+		victory_points = { 11875 5 }
 
 		buildings = {
 			infrastructure = 2

@@ -6,9 +6,10 @@ state={
 		chromium=15.000
 	}
 	history={
+		# owner = OSQ
 		owner = YMN
-		add_core_of = YMN
 		add_core_of = OSQ
+		add_core_of = YMN
 		victory_points = {
 			14505 5
 		}
