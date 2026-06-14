@@ -1,0 +1,9 @@
+﻿l_simp_chinese:
+ occupation_zone_category: "占领区" #NT!
+ install_occupation_zone: "在[FROM.GetNameDef]安装占领区" #NT!
+ annex_occupation_zone: "附件[FROM.GetNameDef]" #NT!
+ is_colonial_state_started_tt: "[?country_to_check.GetNonIdeologyName] 游戏开始时是一个殖民国家" #NT!
+ is_colonial_state_started_tt_NOT: "[?country_to_check.GetNonIdeologyName] 游戏开始时不是一个殖民国家吗" #NT!
+ merge_occupation_zone: "将[FROM.GetName]的占领区与[FROM.capital.GetCapitalVictoryPointName]的占领区合并" #NT!
+ take_over_occupation_zone: "控制[FROM.GetNameDef]" #NT!
+ take_over_occupation_zone_desc: "我们的一个科目就从事这一领域；我们应该控制它。" #NT!

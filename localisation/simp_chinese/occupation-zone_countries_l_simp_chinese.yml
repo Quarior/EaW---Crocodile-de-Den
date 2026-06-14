@@ -1,0 +1,4 @@
+﻿l_simp_chinese:
+ COUNTRY_autonomy_occupation_zone: "$OVERLORDADJ$ $NONIDEOLOGY$ 占领区" #NT!
+ COUNTRY_autonomy_occupation_zone_DEF: "$NONIDEOLOGY$ 的 $OVERLORDADJ$ 占领区" #NT!
+  
