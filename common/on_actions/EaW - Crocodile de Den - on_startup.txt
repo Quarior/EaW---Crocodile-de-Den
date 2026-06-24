@@ -380,5 +380,29 @@ on_actions = {
 				add_claim_by = ZES
 			}
 		}
+		# HLQ
+		effect = {
+			HLQ = {
+				every_core_state = {
+					remove_core_of = LNS
+					add_claim_by = LNS
+				}
+			}
+		}
+		# LNS integration
+		effect = {
+			LNS = {
+				every_possible_country = {
+					limit = {
+						OR = {
+							tag = HLQ
+						}
+					}
+					PREV = {
+						PREV = { add_to_ROOT_potential_original_cores = yes }
+					}
+				}
+			}
+		}
 	}
 }
