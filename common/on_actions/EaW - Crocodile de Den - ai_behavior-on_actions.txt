@@ -18,5 +18,26 @@ on_actions = {
 				}
 			}
 		}
+		effect = {
+			DEN = {
+				random_list = {
+					1 = {
+						modifier = {
+							factor = 0
+							NOT = {
+								has_character = DEN_Crocodile_de_Guy
+							}
+						}
+						set_country_flag = DEN_AI_FASCIST_CROCODILE
+					}
+					1 = {
+						modifier = {
+							factor = 0
+							is_historical_focus_on = yes
+						}
+					}
+				}
+			}
+		}
 	}
 }
