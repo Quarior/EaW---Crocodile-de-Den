@@ -10,6 +10,7 @@ bookmarks = {
 		"HIP"={
 			history = "HIP_GATHERING_STORM_DESC"
 			ideology = democratic
+			# label = { hippogriff_race_filter }
 			ideas = {
 				HIP_divided_society_5
 				HIP_royal_line_of_novo
@@ -23,6 +24,7 @@ bookmarks = {
 		"BAT"={
 			history = "BAT_GATHERING_STORM_DESC"
 			ideology = fascism
+			# label = { pony_race_filter }
 			ideas = {
 				BAT_bitter_remnants
 				BAT_army_with_a_state
@@ -37,6 +39,7 @@ bookmarks = {
 		"HIE"={
 			history = "HIE_GATHERING_STORM_DESC"
 			ideology = fascism
+			# label = { zebra_race_filter }
 			ideas = {
 				CVA_CTH_collapsed_economy
 				#HIE_CTH_struggle_against_the_end
@@ -49,6 +52,7 @@ bookmarks = {
 		"KIR" = {
 			history = "KIR_GATHERING_STORM_DESC"
 			ideology = democratic
+			# label = { kirin_race_filter }
 			ideas = {
 				KIR_equestrian_treaty
 				KIR_the_silence_dummy
@@ -63,6 +67,7 @@ bookmarks = {
 		"ZAR"={
 			history = "ZAR_GATHERING_STORM_DESC"
 			ideology = fascism
+			# label = { zebra_race_filter }
 			ideas = {
 				zebrica_legacy_of_storm3
 				ZAR_the_desert_tribes
@@ -75,6 +80,7 @@ bookmarks = {
 		"OLV"={
 			history = "OLV_GATHERING_STORM_DESC"
 			ideology = neutrality
+			# label = { deer_race_filter }
 			ideas = {
 				primitive_economy
 			}
@@ -95,6 +101,7 @@ bookmarks = {
 			minor = yes
 			history = "SLC_GATHERING_STORM_DESC"
 			ideology = fascism
+			# label = { yeti_race_filter }
 			ideas = {
 				SLC_junta_armed_forces
 				SLC_zwahile_collaboration
@@ -109,6 +116,7 @@ bookmarks = {
 			minor = yes
 			history = "MAZ_GATHERING_STORM_DESC"
 			ideology = neutrality
+			# label = { zebra_race_filter }
 			ideas = {
 				zebrica_legacy_of_storm1
 				MAZ_destroyed_army
@@ -121,6 +129,7 @@ bookmarks = {
 			minor = yes
 			history = "KXN_GATHERING_STORM_DESC"
 			ideology = fascism
+			# label = { kirin_race_filter }
 			ideas = {
 				KXN_Lan_Kir_Banners_DUMMY
 				KXN_Matriarch_Cult_DUMMY
@@ -136,6 +145,7 @@ bookmarks = {
 			minor = yes
 			history = "ABY_GATHERING_STORM_DESC"
 			ideology = neutrality
+			# label = { cat_race_filter }
 			ideas = {
 				ABY_wingbardian_concessions
 				ABY_angry_slaves
@@ -151,6 +161,7 @@ bookmarks = {
 			minor = yes
 			history = "TBK_GATHERING_STORM_DESC"
 			ideology = neutrality
+			# label = { pony_race_filter }
 			ideas = {
 				TBK_fake_republic
 				TBK_warlord_reliance
@@ -166,6 +177,7 @@ bookmarks = {
 			minor = yes
 			history = "WIN_GATHERING_STORM_DESC"
 			ideology = neutrality
+			# label = { hippogriff_race_filter }
 			ideas = {
 				WIN_the_great_game
 			}
@@ -177,6 +189,7 @@ bookmarks = {
 			minor = yes
 			history = "CGI_GATHERING_STORM_DESC"
 			ideology = neutrality
+			# label = { zebra_race_filter }
 			ideas = {
 				zebrica_legacy_of_storm3
 				CGI_diamond_road
@@ -189,6 +202,7 @@ bookmarks = {
 			minor = yes
 			history = "YMN_GATHERING_STORM_DESC"
 			ideology = neutrality
+			# label = { horse_race_filter }
 			ideas = {
 				zebrica_legacy_of_storm2
 			}
@@ -199,6 +213,7 @@ bookmarks = {
 			minor = yes
 			history = "ZOO_GATHERING_STORM_DESC"
 			ideology = neutrality
+			# label = { zebra_race_filter }
 			ideas = {
 				ZOO_regency_1
 				ZOO_army_reforms_1
@@ -214,6 +229,7 @@ bookmarks = {
 			minor = yes
 			history = "ANS_GATHERING_STORM_DESC"
 			ideology = neutrality
+			# label = { donkey_race_filter }
 			ideas = {
 			}
 			focuses = {
@@ -223,6 +239,7 @@ bookmarks = {
 			minor = yes
 			history = "IDT_GATHERING_STORM_DESC"
 			ideology = fascism
+			# label = { dragon_race_filter }
 			ideas = {
 			}
 			focuses = {
@@ -232,6 +249,7 @@ bookmarks = {
 			minor = yes
 			history = "ROA_GATHERING_STORM_DESC"
 			ideology = fascism
+			# label = { zebra_race_filter }
 			ideas = {
 				chisimbi_unification_wars
 				ROA_legionaries_idea
@@ -244,6 +262,7 @@ bookmarks = {
 			minor = yes
 			history = "GFS_GATHERING_STORM_DESC"
 			ideology = neutrality
+			# label = { zebra_race_filter }
 			ideas = {
 				chisimbi_unification_wars
 				GFS_griffon_minorities_idea

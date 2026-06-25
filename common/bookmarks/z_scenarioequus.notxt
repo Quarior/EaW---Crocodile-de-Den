@@ -10,6 +10,7 @@ bookmarks = {
 		"EQS"={
 			history = "EQS_GATHERING_STORM_DESC"
 			ideology = democratic
+			# label = { pony_race_filter }
 			ideas = {
 				home_of_ponies
 				alicorn_sisters
@@ -24,6 +25,7 @@ bookmarks = {
 		"CRY"={
 			history = "CRY_GATHERING_STORM_DESC"
 			ideology = democratic
+			# label = { pony_race_filter }
 			ideas = {
 				crystal_heart
 				royal_family
@@ -38,6 +40,7 @@ bookmarks = {
 		"STL"={
 			history = "STL_GATHERING_STORM_DESC"
 			ideology = communism
+			# label = { pony_race_filter }
 			ideas = {
 				STL_city_state
 				STL_equality_past
@@ -51,6 +54,7 @@ bookmarks = {
 		"DEN"={
 			history = "DEN_GATHERING_STORM_DESC"
 			ideology = fascism
+			# label = { changeling_race_filter }
 			ideas = {
 			}
 			focuses = {
@@ -59,6 +63,7 @@ bookmarks = {
 		"OLE"={
 			history = "OLE_GATHERING_STORM_DESC"
 			ideology = neutrality
+			# label = { deer_race_filter }
 			ideas = {
 				OLE_currupt_government
 				OLE_raising_dissent
@@ -72,6 +77,7 @@ bookmarks = {
 		"GRF"={
 			history = "GRF_GATHERING_STORM_DESC"
 			ideology = neutrality
+			# label = { griffon_race_filter }
 			ideas = {
 				GRF_colonial_economy
 				GRF_falcons_of_griffinstone
@@ -86,6 +92,7 @@ bookmarks = {
 		"NLR"={
 			history = "NLR_GATHERING_STORM_DESC"
 			ideology = fascism
+			# label = { pony_race_filter }
 			ideas = {
 				eqs_civil_war
 			}
@@ -105,6 +112,7 @@ bookmarks = {
 			minor = yes
 			history = "YAK_GATHERING_STORM_DESC"
 			ideology = democratic
+			# label = { yak_race_filter }
 			ideas = {
 				YAK_resilience
 				YAK_banner_army
@@ -120,6 +128,7 @@ bookmarks = {
 			minor = yes
 			history = "JAK_GATHERING_STORM_DESC"
 			ideology = neutrality
+			# label = { yak_race_filter }
 			ideas = {
 				YAK_resilience
 				YAK_banner_army
@@ -135,6 +144,7 @@ bookmarks = {
 			minor = yes
 			history = "VAN_GATHERING_STORM_DESC"
 			ideology = communism
+			# label = { pony_race_filter }
 			ideas = {
 			}
 			focuses = {
@@ -146,6 +156,7 @@ bookmarks = {
 			minor = yes
 			history = "LSP_GATHERING_STORM_DESC"
 			ideology = democratic
+			# label = { pony_race_filter }
 			ideas = {
 				LSP_chaotic_politics
 				LSP_chaotic_army
@@ -159,6 +170,7 @@ bookmarks = {
 			minor = yes
 			history = "SCS_GATHERING_STORM_DESC"
 			ideology = neutrality
+			# label = { pony_race_filter }
 			ideas = {
 				SCS_buffalo_issue_idea
 				SCS_royalism_tracker
@@ -172,6 +184,7 @@ bookmarks = {
 			minor = yes
 			history = "CES_GATHERING_STORM_DESC"
 			ideology = democratic
+			# label = { pony_race_filter }
 			ideas = {
 			}
 			focuses = {
@@ -182,6 +195,7 @@ bookmarks = {
 			minor = yes
 			history = "JUN_GATHERING_STORM_DESC"
 			ideology = neutrality
+			# label = { pony_race_filter }
 			ideas = {
 			}
 			focuses = {
@@ -192,6 +206,7 @@ bookmarks = {
 			minor = yes
 			history = "DRG_GATHERING_STORM_DESC"
 			ideology = democratic
+			# label = { dragon_race_filter }
 			ideas = {
 			}
 			focuses = {
@@ -202,6 +217,7 @@ bookmarks = {
 			minor = yes
 			history = "PLB_GATHERING_STORM_DESC"
 			ideology = neutrality
+			# label = { polar_race_filter }
 			ideas = {
 				PLB_bears
 				PLB_outcasts
@@ -217,6 +233,7 @@ bookmarks = {
 			minor = yes
 			history = "PNG_GATHERING_STORM_DESC"
 			ideology = neutrality
+			# label = { penguin_race_filter }
 			ideas = {
 			}
 			focuses = {
