@@ -26,7 +26,6 @@ GSPD_set_up_occupation_zone = {
 		limit = {
 			all_of_scopes = {
 				array = old_owned_state
-				is_core_of = var:country_create_occupation_zone
 				is_controlled_by = var:master_country
 			}
 		}
@@ -34,6 +33,13 @@ GSPD_set_up_occupation_zone = {
 			master_annex_country = 1
 		}
 		log = "GSPD - Scripted Peace Deal - All cores states owned by [?country_create_occupation_zone.GetNameDef] are controlled by [?master_country.GetNameDef], so [?master_country.GetNameDef] will annex [?country_create_occupation_zone.GetNameDef]."
+		set_temp_variable = {
+			GSPD_loser_country = var:country_create_occupation_zone
+		}
+		set_temp_variable = {
+			GSPD_winner_country = var:master_country
+		}
+		GSPD_force_peace_effect = yes
 		var:country_create_occupation_zone = {
 			var:master_country = {
 				annex_country = {
@@ -507,14 +513,38 @@ GSPD_transfer_state = {
 				}
 				if = {
 					limit = {
-						is_fully_controlled_by = CONTROLLER
+						FROM = {
+							all_owned_state = {
+								state = PREV.PREV
+							}
+						}
 					}
-					transfer_state_to = var:this_country
-					log = "GSPD - Scripted Peace Deal - Transfer the state of [THIS.GetName] to [?this_country.GetNameDef]"
+					set_temp_variable = {
+						GSPD_loser_country = FROM
+					}
+					set_temp_variable = {
+						GSPD_winner_country = var:this_country
+					}
+					GSPD_force_peace_effect = yes
+					var:this_country = {
+						annex_country = {
+							target = FROM
+							transfer_troops = no
+						}
+					}
 				}
 				else = {
-					set_state_owner_to = var:this_country
-					log = "GSPD - Scripted Peace Deal - Set the owner of the state of [THIS.GetName] to [?this_country.GetNameDef]"
+					if = {
+						limit = {
+							is_fully_controlled_by = CONTROLLER
+						}
+						transfer_state_to = var:this_country
+						log = "GSPD - Scripted Peace Deal - Transfer the state of [THIS.GetName] to [?this_country.GetNameDef]"
+					}
+					else = {
+						set_state_owner_to = var:this_country
+						log = "GSPD - Scripted Peace Deal - Set the owner of the state of [THIS.GetName] to [?this_country.GetNameDef]"
+					}
 				}
 				remove_from_array = {
 					array = FROM.owned_states_peace_conference
@@ -613,14 +643,38 @@ GSPD_transfer_state = {
 				}
 				if = {
 					limit = {
-						is_fully_controlled_by = CONTROLLER
+						FROM = {
+							all_owned_state = {
+								state = PREV.PREV
+							}
+						}
 					}
-					transfer_state_to = var:this_country
-					log = "GSPD - Scripted Peace Deal - Transfer the state of [THIS.GetName] to [?this_country.GetNameDef]"
+					set_temp_variable = {
+						GSPD_loser_country = FROM
+					}
+					set_temp_variable = {
+						GSPD_winner_country = var:this_country
+					}
+					GSPD_force_peace_effect = yes
+					var:this_country = {
+						annex_country = {
+							target = FROM
+							transfer_troops = no
+						}
+					}
 				}
 				else = {
-					set_state_owner_to = var:this_country
-					log = "GSPD - Scripted Peace Deal - Set the owner of the state of [THIS.GetName] to [?this_country.GetNameDef]"
+					if = {
+						limit = {
+							is_fully_controlled_by = CONTROLLER
+						}
+						transfer_state_to = var:this_country
+						log = "GSPD - Scripted Peace Deal - Transfer the state of [THIS.GetName] to [?this_country.GetNameDef]"
+					}
+					else = {
+						set_state_owner_to = var:this_country
+						log = "GSPD - Scripted Peace Deal - Set the owner of the state of [THIS.GetName] to [?this_country.GetNameDef]"
+					}
 				}
 				remove_from_array = {
 					array = FROM.owned_states_peace_conference
@@ -719,14 +773,38 @@ GSPD_transfer_state = {
 				}
 				if = {
 					limit = {
-						is_fully_controlled_by = CONTROLLER
+						FROM = {
+							all_owned_state = {
+								state = PREV.PREV
+							}
+						}
 					}
-					transfer_state_to = var:this_country
-					log = "GSPD - Scripted Peace Deal - Transfer the state of [THIS.GetName] to [?this_country.GetNameDef]"
+					set_temp_variable = {
+						GSPD_loser_country = FROM
+					}
+					set_temp_variable = {
+						GSPD_winner_country = var:this_country
+					}
+					GSPD_force_peace_effect = yes
+					var:this_country = {
+						annex_country = {
+							target = FROM
+							transfer_troops = no
+						}
+					}
 				}
 				else = {
-					set_state_owner_to = var:this_country
-					log = "GSPD - Scripted Peace Deal - Set the owner of the state of [THIS.GetName] to [?this_country.GetNameDef]"
+					if = {
+						limit = {
+							is_fully_controlled_by = CONTROLLER
+						}
+						transfer_state_to = var:this_country
+						log = "GSPD - Scripted Peace Deal - Transfer the state of [THIS.GetName] to [?this_country.GetNameDef]"
+					}
+					else = {
+						set_state_owner_to = var:this_country
+						log = "GSPD - Scripted Peace Deal - Set the owner of the state of [THIS.GetName] to [?this_country.GetNameDef]"
+					}
 				}
 				remove_from_array = {
 					array = FROM.owned_states_peace_conference
@@ -762,14 +840,38 @@ GSPD_transfer_state = {
 			}
 			if = {
 				limit = {
-					is_fully_controlled_by = CONTROLLER
+					FROM = {
+						all_owned_state = {
+							state = PREV.PREV
+						}
+					}
 				}
-				transfer_state_to = var:this_country
-				log = "GSPD - Scripted Peace Deal - Transfer the state of [THIS.GetName] to [?this_country.GetNameDef]"
+				set_temp_variable = {
+					GSPD_loser_country = FROM
+				}
+				set_temp_variable = {
+					GSPD_winner_country = var:this_country
+				}
+				GSPD_force_peace_effect = yes
+				var:this_country = {
+					annex_country = {
+						target = FROM
+						transfer_troops = no
+					}
+				}
 			}
 			else = {
-				set_state_owner_to = var:this_country
-				log = "GSPD - Scripted Peace Deal - Set the owner of the state of [THIS.GetName] to [?this_country.GetNameDef]"
+				if = {
+					limit = {
+						is_fully_controlled_by = CONTROLLER
+					}
+					transfer_state_to = var:this_country
+					log = "GSPD - Scripted Peace Deal - Transfer the state of [THIS.GetName] to [?this_country.GetNameDef]"
+				}
+				else = {
+					set_state_owner_to = var:this_country
+					log = "GSPD - Scripted Peace Deal - Set the owner of the state of [THIS.GetName] to [?this_country.GetNameDef]"
+				}
 			}
 			remove_from_array = {
 				array = FROM.owned_states_peace_conference
@@ -1288,6 +1390,40 @@ GSPD_popup_effect = {
 			flag = show_GSPD_peace_gui
 			value = 1
 			days = 15
+		}
+	}
+}
+
+# set_temp_variable = {
+# 	GSPD_loser_country = FROM
+# }
+# set_temp_variable = {
+# 	GSPD_winner_country = ROOT
+# }
+GSPD_force_peace_effect = {
+	random_country = {
+		limit = {
+			NOT = {
+				tag = var:GSPD_loser_country
+			}
+			has_war_with = var:GSPD_loser_country
+			if = {
+				limit = {
+					var:GSPD_winner_country = {
+						has_war_with = var:GSPD_loser_country
+					}
+				}
+				tag = var:GSPD_winner_country
+			}
+			else = {
+				always = yes
+			}
+		}
+		start_peace_conference = {
+			tag = var:GSPD_loser_country
+			score_factor = 0
+			winner_scope = ALL
+			loser_scope = LIMITED
 		}
 	}
 }
