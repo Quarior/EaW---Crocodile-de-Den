@@ -1,0 +1,23 @@
+opinion_modifiers = {
+	DEN_NCH_diplomatic_ties = {
+		value = 15
+	}
+	DEN_NCH_maritime_cooperation = {
+		value = 20
+	}
+	DEN_NCH_trade_agreement = {
+		value = 25
+	}
+	DEN_NCH_intelligence_sharing = {
+		value = 20
+	}
+	DEN_NCH_defence_convention = {
+		value = 30
+	}
+	DEN_NCH_invitation_accepted = {
+		value = 25
+	}
+	DEN_NCH_invitation_refused = {
+		value = -15
+	}
+}
