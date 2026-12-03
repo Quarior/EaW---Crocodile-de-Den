@@ -18,7 +18,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_national_rebirth
-		icon = GFX_goal_generic_nationalism
+		icon = GFX_goal_red_eagle
 		x = 12
 		y = 0
 		cost = 5
@@ -35,7 +35,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_restore_central_authority
-		icon = GFX_goal_generic_political_reform
+		icon = GFX_goal_royal_dictatorship_fist
 		x = 12
 		y = 1
 		cost = 5
@@ -53,7 +53,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_crocodiles_mandate
-		icon = GFX_goal_generic_political_reform
+		icon = GFX_goal_supremacy_of_will
 		x = 11
 		y = 2
 		cost = 5
@@ -71,7 +71,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_denian_identity
-		icon = GFX_goal_generic_propaganda
+		icon = GFX_goal_red_eagle_two
 		x = 13
 		y = 2
 		cost = 5
@@ -89,7 +89,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_unified_administration
-		icon = GFX_goal_generic_political_reform
+		icon = GFX_goal_civil_service
 		x = 12
 		y = 3
 		cost = 5
@@ -108,7 +108,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_reform_the_courts
-		icon = GFX_goal_generic_political_reform
+		icon = GFX_goal_document
 		x = 11
 		y = 4
 		cost = 5
@@ -126,7 +126,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_national_education
-		icon = GFX_goal_generic_propaganda
+		icon = GFX_goal_education
 		x = 13
 		y = 4
 		cost = 5
@@ -144,7 +144,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_internal_security
-		icon = GFX_goal_generic_security
+		icon = GFX_goal_secret_agents
 		x = 11
 		y = 5
 		cost = 5
@@ -162,7 +162,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_civil_service
-		icon = GFX_goal_generic_political_reform
+		icon = GFX_goal_civil_service
 		x = 13
 		y = 5
 		cost = 5
@@ -179,7 +179,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_reich_council
-		icon = GFX_goal_generic_political_reform
+		icon = GFX_goal_economic_control
 		x = 12
 		y = 6
 		cost = 5
@@ -198,7 +198,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_state_discipline
-		icon = GFX_goal_generic_propaganda
+		icon = GFX_goal_Focus_Military_Mobilisation
 		x = 11
 		y = 7
 		cost = 5
@@ -216,7 +216,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_order_of_den
-		icon = GFX_goal_generic_nationalism
+		icon = GFX_goal_red_eagle
 		x = 13
 		y = 7
 		cost = 5
@@ -234,7 +234,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_economic_reconstruction
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_goal_improve_industry
 		x = 2
 		y = 1
 		cost = 5
@@ -252,7 +252,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_industrial_census
-		icon = GFX_goal_generic_production
+		icon = GFX_goal_document
 		x = 1
 		y = 2
 		cost = 5
@@ -269,7 +269,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_private_investment
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_goal_free_market
 		x = 3
 		y = 2
 		cost = 5
@@ -286,7 +286,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_transport_infrastructure
-		icon = GFX_goal_generic_construct_infrastructure
+		icon = GFX_infrastructure_road
 		x = 1
 		y = 3
 		cost = 5
@@ -303,7 +303,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_industrial_corridors
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_goal_factory_complex
 		x = 1
 		y = 4
 		cost = 5
@@ -320,7 +320,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_resource_surveys
-		icon = GFX_goal_generic_production
+		icon = GFX_goal_All_resource
 		x = 3
 		y = 3
 		cost = 5
@@ -337,7 +337,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_expand_extraction
-		icon = GFX_goal_generic_production
+		icon = GFX_goal_Copper_Mining
 		x = 3
 		y = 4
 		cost = 5
@@ -354,7 +354,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_machine_tools
-		icon = GFX_goal_generic_production
+		icon = GFX_goal_Industrial_Supremacy
 		x = 2
 		y = 5
 		cost = 5
@@ -372,7 +372,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_civilian_construction
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_goal_factory_complex
 		x = 0
 		y = 6
 		cost = 5
@@ -389,7 +389,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_arms_industry
-		icon = GFX_goal_generic_construct_mil_factory
+		icon = GFX_goal_Arms_Export
 		x = 4
 		y = 6
 		cost = 5
@@ -406,7 +406,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_production_standards
-		icon = GFX_goal_generic_production
+		icon = GFX_goal_Industrial_Supremacy
 		x = 4
 		y = 7
 		cost = 5
@@ -423,7 +423,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_war_industry
-		icon = GFX_goal_generic_construct_mil_factory
+		icon = GFX_goal_Focus_Military_Mobilisation
 		x = 2
 		y = 8
 		cost = 5
@@ -443,7 +443,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_army_reform
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_goal_generic_army_zeeb
 		x = 7
 		y = 1
 		cost = 5
@@ -461,7 +461,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_officer_corps
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_goal_generic_army_zeeb
 		x = 6
 		y = 2
 		cost = 5
@@ -479,7 +479,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_queens_guard
-		icon = GFX_goal_generic_position_armies
+		icon = GFX_goal_unicorn_soldier
 		x = 8
 		y = 2
 		cost = 5
@@ -497,7 +497,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_jager_corps
-		icon = GFX_goal_generic_special_forces
+		icon = GFX_specialforces_gen
 		x = 6
 		y = 3
 		cost = 5
@@ -514,7 +514,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_motorisation
-		icon = GFX_goal_generic_army_motorized
+		icon = GFX_goal_Automobile_Production
 		x = 8
 		y = 3
 		cost = 5
@@ -531,7 +531,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_artillery_modernisation
-		icon = GFX_goal_generic_equipment
+		icon = GFX_goal_artillery_factories
 		x = 6
 		y = 4
 		cost = 5
@@ -548,7 +548,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_armour_school
-		icon = GFX_goal_generic_army_tanks
+		icon = GFX_tank_H
 		x = 8
 		y = 4
 		cost = 5
@@ -566,7 +566,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_general_staff
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_goal_generic_army_zeeb
 		x = 7
 		y = 5
 		cost = 5
@@ -585,7 +585,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_joint_arms_exercises
-		icon = GFX_goal_generic_position_armies
+		icon = GFX_goal_Land_and_Sea
 		x = 7
 		y = 6
 		cost = 5
@@ -603,7 +603,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_logistics_command
-		icon = GFX_goal_generic_army_motorized
+		icon = GFX_goal_generic_secret_documents
 		x = 9
 		y = 6
 		cost = 5
@@ -620,7 +620,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_land_doctrine
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_goal_doctrine_tank_warfare
 		x = 7
 		y = 7
 		cost = 5
@@ -638,7 +638,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_offensive_army
-		icon = GFX_goal_generic_territory_or_war
+		icon = GFX_goal_supremacy_of_will
 		x = 8
 		y = 8
 		cost = 5
@@ -674,7 +674,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_equus_intelligence
-		icon = GFX_goal_generic_intelligence
+		icon = GFX_goal_secret_agents
 		x = 15
 		y = 2
 		cost = 5
@@ -692,7 +692,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_changeling_inheritance
-		icon = GFX_goal_generic_nationalism
+		icon = GFX_GRI_changeling_attache_focus
 		x = 17
 		y = 2
 		cost = 5
@@ -713,7 +713,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_olenian_claims
-		icon = GFX_goal_generic_territory_or_war
+		icon = GFX_goal_solar_attack_ole
 		x = 14
 		y = 3
 		cost = 5
@@ -733,7 +733,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_northern_claims
-		icon = GFX_goal_generic_territory_or_war
+		icon = GFX_goal_solar_attack_north
 		x = 16
 		y = 3
 		cost = 5
@@ -755,7 +755,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_griffon_claims
-		icon = GFX_goal_generic_territory_or_war
+		icon = GFX_goal_solar_attack_griffonia
 		x = 18
 		y = 3
 		cost = 5
@@ -777,7 +777,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_frontier_supply
-		icon = GFX_goal_generic_construct_infrastructure
+		icon = GFX_goal_generic_secret_documents
 		x = 15
 		y = 4
 		cost = 5
@@ -795,7 +795,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_frontier_mobilisation
-		icon = GFX_goal_generic_allies_build_infantry
+		icon = GFX_goal_Focus_Military_Mobilisation
 		x = 17
 		y = 4
 		cost = 5
@@ -813,7 +813,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_equus_staff
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_goal_generic_army_zeeb
 		x = 16
 		y = 5
 		cost = 5
@@ -832,7 +832,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_equus_campaign_plan
-		icon = GFX_goal_generic_major_war
+		icon = GFX_goal_generic_territory_or_war
 		x = 16
 		y = 6
 		cost = 5
@@ -850,7 +850,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_olenian_campaign
-		icon = GFX_goal_generic_territory_or_war
+		icon = GFX_goal_solar_attack_ole
 		x = 14
 		y = 7
 		cost = 5
@@ -871,7 +871,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_northern_campaign
-		icon = GFX_goal_generic_territory_or_war
+		icon = GFX_goal_solar_attack_north
 		x = 16
 		y = 7
 		cost = 5
@@ -904,7 +904,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_griffon_campaign
-		icon = GFX_goal_generic_territory_or_war
+		icon = GFX_goal_solar_attack_griffonia
 		x = 18
 		y = 7
 		cost = 5
@@ -929,7 +929,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_equus_administration
-		icon = GFX_goal_generic_political_reform
+		icon = GFX_goal_civil_service
 		x = 16
 		y = 8
 		cost = 5
@@ -967,7 +967,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_greneclyf_opening
-		icon = GFX_goal_generic_improve_relations
+		icon = GFX_goal_foreign_diplomacy
 		x = 21
 		y = 1
 		cost = 5
@@ -987,7 +987,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_envoys_to_greneclyf
-		icon = GFX_goal_generic_diplomatic_treaty
+		icon = GFX_goal_foreign_diplomacy
 		x = 20
 		y = 2
 		cost = 5
@@ -1008,7 +1008,7 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_diplomatic_tie
 
 	focus = {
 		id = DEN_maritime_understanding
-		icon = GFX_goal_generic_navy
+		icon = GFX_goal_expand_dockyard
 		x = 22
 		y = 2
 		cost = 5
@@ -1029,7 +1029,7 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_maritime_coope
 
 	focus = {
 		id = DEN_greneclyf_trade
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_goal_trade_oil_pony_pony
 		x = 22
 		y = 3
 		cost = 5
@@ -1051,7 +1051,7 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_maritime_coope
 
 	focus = {
 		id = DEN_academic_exchange
-		icon = GFX_goal_generic_scientific_exchange
+		icon = GFX_goal_scientific_exchange
 		x = 20
 		y = 3
 		cost = 5
@@ -1071,7 +1071,7 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_maritime_coope
 
 	focus = {
 		id = DEN_intelligence_sharing
-		icon = GFX_goal_generic_intelligence
+		icon = GFX_goal_generic_secret_documents
 		x = 20
 		y = 4
 		cost = 5
@@ -1093,7 +1093,7 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_maritime_coope
 
 	focus = {
 		id = DEN_common_security
-		icon = GFX_goal_generic_position_armies
+		icon = GFX_goal_Land_and_Sea
 		x = 22
 		y = 4
 		cost = 5
@@ -1115,7 +1115,7 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_maritime_coope
 
 	focus = {
 		id = DEN_greneclyf_defence_treaty
-		icon = GFX_goal_generic_diplomatic_treaty
+		icon = GFX_goal_tripartite_pact_pony
 		x = 21
 		y = 5
 		cost = 5
@@ -1138,7 +1138,7 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 
 	focus = {
 		id = DEN_invite_greneclyf_to_pax
-		icon = GFX_goal_generic_allies
+		icon = GFX_focus_generic_diplomatic_treaty_pony
 		x = 21
 		y = 6
 		cost = 5
@@ -1170,7 +1170,7 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 
 	focus = {
 		id = DEN_greneclyf_alliance
-		icon = GFX_goal_generic_allies
+		icon = GFX_goal_united_ponies_alliance
 		x = 21
 		y = 7
 		cost = 5
@@ -1193,7 +1193,7 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 
 	focus = {
 		id = DEN_pax_denensis_vision
-		icon = GFX_goal_generic_allies
+		icon = GFX_goal_foreign_diplomacy
 		x = 25
 		y = 1
 		cost = 5
@@ -1210,7 +1210,7 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 
 	focus = {
 		id = DEN_charter_of_pax_denensis
-		icon = GFX_goal_generic_diplomatic_treaty
+		icon = GFX_goal_document
 		x = 24
 		y = 2
 		cost = 5
@@ -1229,7 +1229,7 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 
 	focus = {
 		id = DEN_members_council
-		icon = GFX_goal_generic_political_reform
+		icon = GFX_goal_civil_service
 		x = 26
 		y = 2
 		cost = 5
@@ -1246,7 +1246,7 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 
 	focus = {
 		id = DEN_joint_staff
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_goal_Land_and_Sea
 		x = 24
 		y = 3
 		cost = 5
@@ -1264,7 +1264,7 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 
 	focus = {
 		id = DEN_collective_defence
-		icon = GFX_goal_generic_position_armies
+		icon = GFX_goal_tripartite_pact_pony
 		x = 24
 		y = 4
 		cost = 5
@@ -1282,7 +1282,7 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 
 	focus = {
 		id = DEN_common_armaments
-		icon = GFX_goal_generic_equipment
+		icon = GFX_goal_Arms_Export
 		x = 26
 		y = 4
 		cost = 5
@@ -1299,7 +1299,7 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 
 	focus = {
 		id = DEN_industrial_cooperation
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_goal_Industrial_Supremacy
 		x = 26
 		y = 3
 		cost = 5
@@ -1316,7 +1316,7 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 
 	focus = {
 		id = DEN_invitation_policy
-		icon = GFX_goal_generic_allies
+		icon = GFX_goal_foreign_diplomacy
 		x = 26
 		y = 5
 		cost = 5
@@ -1335,7 +1335,7 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 
 	focus = {
 		id = DEN_expand_pax_denensis
-		icon = GFX_goal_generic_allies
+		icon = GFX_goal_united_ponies_alliance
 		x = 25
 		y = 6
 		cost = 5
@@ -1354,7 +1354,7 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 
 	focus = {
 		id = DEN_pax_denensis_leadership
-		icon = GFX_goal_generic_diplomatic_treaty
+		icon = GFX_goal_red_eagle
 		x = 25
 		y = 7
 		cost = 5
