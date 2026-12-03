@@ -143,8 +143,8 @@ DEN_invade_OLE_weak = {
 		OLE = { strength_ratio = { tag = DEN ratio > 0.5 } }
 	}
 	ai_strategy = {
-		type = antagonize id = OLE value = 100
-		# These values guide target selection; the focus itself only grants a war goal.
+		type = antagonize
+		id = OLE
 		value = 100
 	}
 	ai_strategy = { type = consider_weak id = OLE value = 100 }
