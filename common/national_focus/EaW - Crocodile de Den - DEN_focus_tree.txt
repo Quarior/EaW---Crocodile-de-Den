@@ -1044,8 +1044,8 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_maritime_coope
 		available_if_capitulated = no
 		completion_reward = {
 			add_ideas = DEN_greneclyf_trade_spirit
-						add_opinion_modifier = { target = NCH modifier = DEN_NCH_diplomatic_ties }
-NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_diplomatic_ties } }
+			add_opinion_modifier = { target = NCH modifier = DEN_NCH_trade_agreement }
+			NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_trade_agreement } }
 		}
 	}
 
@@ -1085,8 +1085,8 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_diplomatic_tie
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_opinion_modifier = { target = NCH modifier = DEN_NCH_diplomatic_ties }
-NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_diplomatic_ties } }
+			add_opinion_modifier = { target = NCH modifier = DEN_NCH_intelligence_sharing }
+			NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_intelligence_sharing } }
 						add_political_power = 25
 		}
 	}
