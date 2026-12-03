@@ -24,11 +24,12 @@ country_event = {
 				has_war_with = FROM
 			}
 		}
-		FROM = {
-			if = {
-				limit = { is_faction_leader = yes is_in_faction = yes }
-				ROOT = { add_to_faction = FROM }
+		if = {
+			limit = {
+				FROM = { is_faction_leader = yes is_in_faction = yes }
+				NOT = { has_war_with = FROM }
 			}
+			add_to_faction = FROM
 		}
 		add_opinion_modifier = {
 			target = FROM
