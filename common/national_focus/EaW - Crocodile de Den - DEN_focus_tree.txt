@@ -149,7 +149,7 @@ focus_tree = {
 		y = 5
 		cost = 5
 		prerequisite = { focus = DEN_reform_the_courts }
-		search_filters = { FOCUS_FILTER_STABILITY }
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -203,7 +203,7 @@ focus_tree = {
 		y = 7
 		cost = 5
 		prerequisite = { focus = DEN_reich_council }
-		search_filters = { FOCUS_FILTER_STABILITY }
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -661,7 +661,7 @@ focus_tree = {
 		y = 1
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -679,7 +679,7 @@ focus_tree = {
 		y = 2
 		cost = 5
 		prerequisite = { focus = DEN_equus_programme }
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -697,7 +697,7 @@ focus_tree = {
 		y = 2
 		cost = 5
 		prerequisite = { focus = DEN_equus_programme }
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -718,7 +718,7 @@ focus_tree = {
 		y = 3
 		cost = 5
 		prerequisite = { focus = DEN_equus_intelligence }
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -738,7 +738,7 @@ focus_tree = {
 		y = 3
 		cost = 5
 		prerequisite = { focus = DEN_equus_intelligence }
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -760,7 +760,7 @@ focus_tree = {
 		y = 3
 		cost = 5
 		prerequisite = { focus = DEN_changeling_inheritance }
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -783,7 +783,7 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = DEN_olenian_claims }
 		prerequisite = { focus = DEN_northern_claims }
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -800,7 +800,7 @@ focus_tree = {
 		y = 4
 		cost = 5
 		prerequisite = { focus = DEN_griffon_claims }
-		search_filters = { FOCUS_FILTER_MANPOWER }
+		search_filters = { FOCUS_FILTER_ARMY }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -837,7 +837,7 @@ focus_tree = {
 		y = 6
 		cost = 5
 		prerequisite = { focus = DEN_equus_staff }
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -856,7 +856,7 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = DEN_equus_campaign_plan }
 		prerequisite = { focus = DEN_olenian_claims }
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -877,7 +877,7 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = DEN_equus_campaign_plan }
 		prerequisite = { focus = DEN_northern_claims }
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -910,7 +910,7 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = DEN_equus_campaign_plan }
 		prerequisite = { focus = DEN_griffon_claims }
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -936,7 +936,7 @@ focus_tree = {
 		prerequisite = { focus = DEN_olenian_campaign }
 		prerequisite = { focus = DEN_northern_campaign }
 		prerequisite = { focus = DEN_griffon_campaign }
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
