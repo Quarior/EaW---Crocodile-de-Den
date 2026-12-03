@@ -1,80 +1,84 @@
 EaW-Crocodile_de_Den-DEN_historical_plan = {
-	name = "DEN alternate plan: Den is going communist with Crocodile"
-	desc = ""
-	
-	allowed = {
-		original_tag = DEN
-	}
-	enable = {
-		has_country_flag = DEN_AI_FASCIST_CROCODILE
-		# OR = {
-		# 	has_country_flag = DEN_AI_FASCIST_CROCODILE
-		# 	# has_game_rule = {
-		# 	# 	rule = DEN_ai_behavior
-		# 	# 	option = FASCIST
-		# 	# }
-		# }
-	}
-	abort = {
-		NOT = {
-			has_character = DEN_Crocodile_de_Guy
-		}
-	}
-
+	name = "DEN historical plan: The rise of Crocodile"
+	desc = "The Reich of Den consolidates its institutions, industry and armed forces before pursuing its programme in Equus and building Pax Denensis."
+	allowed = { original_tag = DEN }
+	enable = { has_country_flag = DEN_AI_FASCIST_CROCODILE }
+	abort = { NOT = { has_character = DEN_Crocodile_de_Guy } }
 	ai_national_focuses = {
-		political_effort
-		collectivist_ethos
-		nationalism_focus
-
-		army_effort
-		doctrine_effort
-
-		industrial_effort
-		production_effort
-		construction_effort
-		construction_effort_2
-		infrastructure_effort
-		infrastructure_effort_2
-		construction_effort_3
-		production_effort_2
-
-		militarism
-		military_youth
-		paramilitarism
-
-		equipment_effort
-		equipment_effort_2
-		motorization_effort
-		mechanization_effort
-		
-		extra_tech_slot
-		remove_tribal_society
-		remove_agrarian_society
-		remove_pre_industrial_society
-		remove_outdated_industry
-		
-		ideological_fanaticism
-		doctrine_effort_2
-		equipment_effort_3
-		armor_effort
-		special_forces
+		DEN_national_rebirth
+		DEN_restore_central_authority
+		DEN_crocodiles_mandate
+		DEN_denian_identity
+		DEN_unified_administration
+		DEN_reform_the_courts
+		DEN_national_education
+		DEN_internal_security
+		DEN_civil_service
+		DEN_reich_council
+		DEN_state_discipline
+		DEN_order_of_den
+		DEN_economic_reconstruction
+		DEN_industrial_census
+		DEN_private_investment
+		DEN_transport_infrastructure
+		DEN_industrial_corridors
+		DEN_resource_surveys
+		DEN_expand_extraction
+		DEN_machine_tools
+		DEN_civilian_construction
+		DEN_arms_industry
+		DEN_production_standards
+		DEN_war_industry
+		DEN_army_reform
+		DEN_officer_corps
+		DEN_queens_guard
+		DEN_jager_corps
+		DEN_motorisation
+		DEN_artillery_modernisation
+		DEN_armour_school
+		DEN_general_staff
+		DEN_joint_arms_exercises
+		DEN_logistics_command
+		DEN_land_doctrine
+		DEN_offensive_army
+		DEN_equus_programme
+		DEN_equus_intelligence
+		DEN_changeling_inheritance
+		DEN_olenian_claims
+		DEN_northern_claims
+		DEN_griffon_claims
+		DEN_frontier_supply
+		DEN_frontier_mobilisation
+		DEN_equus_staff
+		DEN_equus_campaign_plan
+		DEN_olenian_campaign
+		DEN_northern_campaign
+		DEN_griffon_campaign
+		DEN_equus_administration
+		DEN_greneclyf_opening
+		DEN_envoys_to_greneclyf
+		DEN_maritime_understanding
+		DEN_greneclyf_trade
+		DEN_academic_exchange
+		DEN_intelligence_sharing
+		DEN_common_security
+		DEN_greneclyf_defence_treaty
+		DEN_invite_greneclyf_to_pax
+		DEN_greneclyf_alliance
+		DEN_pax_denensis_vision
+		DEN_charter_of_pax_denensis
+		DEN_members_council
+		DEN_joint_staff
+		DEN_collective_defence
+		DEN_common_armaments
+		DEN_industrial_cooperation
+		DEN_invitation_policy
+		DEN_expand_pax_denensis
+		DEN_pax_denensis_leadership
 	}
-
-	research = {
-		
-	}
-	
-	ideas = {
-		
-	}
-	
-	# Keep small, as it is used as a factor for some things (such as research needs)
-	# Recommended around 1.0. Useful for relation between plans
+	research = { }
+	ideas = { }
 	weight = {
 		factor = 1.0
-		modifier = {
-			factor = 1.0
-		}
 	}
 }
-
