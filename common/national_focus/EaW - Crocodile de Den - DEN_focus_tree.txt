@@ -144,7 +144,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_internal_security
-		icon = GFX_goal_secret_agents
+		icon = GFX_goal_chn_spy
 		x = 11
 		y = 5
 		cost = 5
@@ -320,7 +320,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_resource_surveys
-		icon = GFX_goal_All_resource
+		icon = GFX_goal_chn_archives
 		x = 3
 		y = 3
 		cost = 5
@@ -354,7 +354,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_machine_tools
-		icon = GFX_goal_Industrial_Supremacy
+		icon = GFX_goal_chn_red_industry_of_hives
 		x = 2
 		y = 5
 		cost = 5
@@ -389,7 +389,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_arms_industry
-		icon = GFX_goal_Arms_Export
+		icon = GFX_goal_chn_red_military_factories
 		x = 4
 		y = 6
 		cost = 5
@@ -656,7 +656,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_equus_programme
-		icon = GFX_goal_generic_territory_or_war
+		icon = GFX_goal_foreign_diplomacy
 		x = 16
 		y = 1
 		cost = 5
@@ -674,7 +674,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_equus_intelligence
-		icon = GFX_goal_secret_agents
+		icon = GFX_goal_chn_spy
 		x = 15
 		y = 2
 		cost = 5
@@ -692,7 +692,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_changeling_inheritance
-		icon = GFX_GRI_changeling_attache_focus
+		icon = GFX_goal_chn_changeling
 		x = 17
 		y = 2
 		cost = 5
@@ -777,7 +777,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_frontier_supply
-		icon = GFX_goal_generic_secret_documents
+		icon = GFX_goal_chn_red_hives
 		x = 15
 		y = 4
 		cost = 5
@@ -813,7 +813,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_equus_staff
-		icon = GFX_goal_generic_army_zeeb
+		icon = GFX_goal_chn_changeling_army
 		x = 16
 		y = 5
 		cost = 5
@@ -832,7 +832,7 @@ focus_tree = {
 
 	focus = {
 		id = DEN_equus_campaign_plan
-		icon = GFX_goal_generic_territory_or_war
+		icon = GFX_goal_solar_attack_griffonia
 		x = 16
 		y = 6
 		cost = 5
