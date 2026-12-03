@@ -14,6 +14,37 @@ focus_tree = {
 	default = no
 	reset_on_civilwar = no
 	continuous_focus_position = { x = 50 y = 1100 }
+
+	shortcut = {
+		name = DEN_political_shortcut
+		target = DEN_restore_central_authority
+		scroll_wheel_factor = 0.5
+	}
+	shortcut = {
+		name = DEN_industry_shortcut
+		target = DEN_economic_reconstruction
+		scroll_wheel_factor = 0.5
+	}
+	shortcut = {
+		name = DEN_army_shortcut
+		target = DEN_army_reform
+		scroll_wheel_factor = 0.5
+	}
+	shortcut = {
+		name = DEN_equus_shortcut
+		target = DEN_equus_programme
+		scroll_wheel_factor = 0.5
+	}
+	shortcut = {
+		name = DEN_greneclyf_shortcut
+		target = DEN_greneclyf_opening
+		scroll_wheel_factor = 0.5
+	}
+	shortcut = {
+		name = DEN_pax_denensis_shortcut
+		target = DEN_pax_denensis_vision
+		scroll_wheel_factor = 0.5
+	}
 	initial_show_position = { x = 12 y = 0 }
 
 	focus = {
@@ -29,15 +60,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_political_power = 100
-						add_stability = 0.05
+			add_stability = 0.05
 		}
 	}
 
 	focus = {
 		id = DEN_restore_central_authority
 		icon = GFX_goal_royal_dictatorship_fist
-		x = 12
+		x = 0
 		y = 1
+		relative_position_id = DEN_national_rebirth
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -47,15 +79,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_political_power = 75
-						add_stability = 0.05
+			add_stability = 0.05
 		}
 	}
 
 	focus = {
 		id = DEN_crocodiles_mandate
 		icon = GFX_goal_supremacy_of_will
-		x = 11
-		y = 2
+		x = -1
+		y = 1
+		relative_position_id = DEN_restore_central_authority
 		cost = 5
 		prerequisite = { focus = DEN_restore_central_authority }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -65,15 +98,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_ideas = DEN_crocodile_mandate_spirit
-						add_political_power = 50
+			add_political_power = 50
 		}
 	}
 
 	focus = {
 		id = DEN_denian_identity
 		icon = GFX_goal_red_eagle_two
-		x = 13
-		y = 2
+		x = 1
+		y = 1
+		relative_position_id = DEN_restore_central_authority
 		cost = 5
 		prerequisite = { focus = DEN_restore_central_authority }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -83,15 +117,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_stability = 0.05
-						add_war_support = 0.03
+			add_war_support = 0.03
 		}
 	}
 
 	focus = {
 		id = DEN_unified_administration
 		icon = GFX_goal_civil_service
-		x = 12
-		y = 3
+		x = 1
+		y = 1
+		relative_position_id = DEN_crocodiles_mandate
 		cost = 5
 		prerequisite = { focus = DEN_crocodiles_mandate }
 		prerequisite = { focus = DEN_denian_identity }
@@ -102,15 +137,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_ideas = DEN_reich_administration_spirit
-						add_political_power = 50
+			add_political_power = 50
 		}
 	}
 
 	focus = {
 		id = DEN_reform_the_courts
 		icon = GFX_goal_document
-		x = 11
-		y = 4
+		x = -1
+		y = 1
+		relative_position_id = DEN_unified_administration
 		cost = 5
 		prerequisite = { focus = DEN_unified_administration }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -120,15 +156,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_political_power = 50
-						add_stability = 0.02
+			add_stability = 0.02
 		}
 	}
 
 	focus = {
 		id = DEN_national_education
 		icon = GFX_goal_education
-		x = 13
-		y = 4
+		x = 1
+		y = 1
+		relative_position_id = DEN_unified_administration
 		cost = 5
 		prerequisite = { focus = DEN_unified_administration }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -138,15 +175,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_manpower = 15000
-						add_political_power = 25
+			add_political_power = 25
 		}
 	}
 
 	focus = {
 		id = DEN_internal_security
 		icon = GFX_goal_chn_spy
-		x = 11
-		y = 5
+		x = 0
+		y = 1
+		relative_position_id = DEN_reform_the_courts
 		cost = 5
 		prerequisite = { focus = DEN_reform_the_courts }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -156,15 +194,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_stability = 0.03
-						add_command_power = 10
+			add_command_power = 10
 		}
 	}
 
 	focus = {
 		id = DEN_civil_service
 		icon = GFX_goal_civil_service
-		x = 13
-		y = 5
+		x = 0
+		y = 1
+		relative_position_id = DEN_national_education
 		cost = 5
 		prerequisite = { focus = DEN_national_education }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -180,8 +219,9 @@ focus_tree = {
 	focus = {
 		id = DEN_reich_council
 		icon = GFX_goal_economic_control
-		x = 12
-		y = 6
+		x = 1
+		y = 1
+		relative_position_id = DEN_internal_security
 		cost = 5
 		prerequisite = { focus = DEN_internal_security }
 		prerequisite = { focus = DEN_civil_service }
@@ -192,15 +232,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_ideas = DEN_reich_administration_spirit
-						add_command_power = 15
+			add_command_power = 15
 		}
 	}
 
 	focus = {
 		id = DEN_state_discipline
 		icon = GFX_goal_Focus_Military_Mobilisation
-		x = 11
-		y = 7
+		x = -1
+		y = 1
+		relative_position_id = DEN_reich_council
 		cost = 5
 		prerequisite = { focus = DEN_reich_council }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -210,15 +251,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_stability = 0.05
-						add_war_support = 0.03
+			add_war_support = 0.03
 		}
 	}
 
 	focus = {
 		id = DEN_order_of_den
 		icon = GFX_goal_red_eagle
-		x = 13
-		y = 7
+		x = 1
+		y = 1
+		relative_position_id = DEN_reich_council
 		cost = 5
 		prerequisite = { focus = DEN_reich_council }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -228,15 +270,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_political_power = 50
-						add_command_power = 15
+			add_command_power = 15
 		}
 	}
 
 	focus = {
 		id = DEN_economic_reconstruction
 		icon = GFX_goal_improve_industry
-		x = 2
+		x = -10
 		y = 1
+		relative_position_id = DEN_national_rebirth
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -246,15 +289,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_ideas = DEN_industrial_planning_spirit
-						add_political_power = 50
+			add_political_power = 50
 		}
 	}
 
 	focus = {
 		id = DEN_industrial_census
 		icon = GFX_goal_document
-		x = 1
-		y = 2
+		x = -1
+		y = 1
+		relative_position_id = DEN_economic_reconstruction
 		cost = 5
 		prerequisite = { focus = DEN_economic_reconstruction }
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -270,8 +314,9 @@ focus_tree = {
 	focus = {
 		id = DEN_private_investment
 		icon = GFX_goal_free_market
-		x = 3
-		y = 2
+		x = 1
+		y = 1
+		relative_position_id = DEN_economic_reconstruction
 		cost = 5
 		prerequisite = { focus = DEN_economic_reconstruction }
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -287,8 +332,9 @@ focus_tree = {
 	focus = {
 		id = DEN_transport_infrastructure
 		icon = GFX_infrastructure_road
-		x = 1
-		y = 3
+		x = 0
+		y = 1
+		relative_position_id = DEN_industrial_census
 		cost = 5
 		prerequisite = { focus = DEN_industrial_census }
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -304,8 +350,9 @@ focus_tree = {
 	focus = {
 		id = DEN_industrial_corridors
 		icon = GFX_goal_factory_complex
-		x = 1
-		y = 4
+		x = 0
+		y = 1
+		relative_position_id = DEN_transport_infrastructure
 		cost = 5
 		prerequisite = { focus = DEN_transport_infrastructure }
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -321,8 +368,9 @@ focus_tree = {
 	focus = {
 		id = DEN_resource_surveys
 		icon = GFX_goal_chn_archives
-		x = 3
-		y = 3
+		x = 0
+		y = 1
+		relative_position_id = DEN_private_investment
 		cost = 5
 		prerequisite = { focus = DEN_private_investment }
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -338,8 +386,9 @@ focus_tree = {
 	focus = {
 		id = DEN_expand_extraction
 		icon = GFX_goal_Copper_Mining
-		x = 3
-		y = 4
+		x = 0
+		y = 1
+		relative_position_id = DEN_resource_surveys
 		cost = 5
 		prerequisite = { focus = DEN_resource_surveys }
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -355,8 +404,9 @@ focus_tree = {
 	focus = {
 		id = DEN_machine_tools
 		icon = GFX_goal_chn_red_industry_of_hives
-		x = 2
-		y = 5
+		x = 1
+		y = 3
+		relative_position_id = DEN_industrial_census
 		cost = 5
 		prerequisite = { focus = DEN_industrial_census }
 		prerequisite = { focus = DEN_expand_extraction }
@@ -373,8 +423,9 @@ focus_tree = {
 	focus = {
 		id = DEN_civilian_construction
 		icon = GFX_goal_factory_complex
-		x = 0
-		y = 6
+		x = -1
+		y = 2
+		relative_position_id = DEN_industrial_corridors
 		cost = 5
 		prerequisite = { focus = DEN_industrial_corridors }
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -390,8 +441,9 @@ focus_tree = {
 	focus = {
 		id = DEN_arms_industry
 		icon = GFX_goal_chn_red_military_factories
-		x = 4
-		y = 6
+		x = 2
+		y = 1
+		relative_position_id = DEN_machine_tools
 		cost = 5
 		prerequisite = { focus = DEN_machine_tools }
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -407,8 +459,9 @@ focus_tree = {
 	focus = {
 		id = DEN_production_standards
 		icon = GFX_goal_Industrial_Supremacy
-		x = 4
-		y = 7
+		x = 0
+		y = 1
+		relative_position_id = DEN_arms_industry
 		cost = 5
 		prerequisite = { focus = DEN_arms_industry }
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -425,7 +478,8 @@ focus_tree = {
 		id = DEN_war_industry
 		icon = GFX_goal_Focus_Military_Mobilisation
 		x = 2
-		y = 8
+		y = 2
+		relative_position_id = DEN_civilian_construction
 		cost = 5
 		prerequisite = { focus = DEN_civilian_construction }
 		prerequisite = { focus = DEN_production_standards }
@@ -436,16 +490,17 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_ideas = DEN_war_industry_spirit
-						add_research_slot = 1
-						add_political_power = 50
+			add_research_slot = 1
+			add_political_power = 50
 		}
 	}
 
 	focus = {
 		id = DEN_army_reform
 		icon = GFX_goal_generic_army_zeeb
-		x = 7
+		x = -5
 		y = 1
+		relative_position_id = DEN_national_rebirth
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
 		search_filters = { FOCUS_FILTER_ARMY }
@@ -455,15 +510,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_ideas = DEN_army_reform_spirit
-						add_army_experience = 10
+			add_army_experience = 10
 		}
 	}
 
 	focus = {
 		id = DEN_officer_corps
 		icon = GFX_goal_generic_army_zeeb
-		x = 6
-		y = 2
+		x = -1
+		y = 1
+		relative_position_id = DEN_army_reform
 		cost = 5
 		prerequisite = { focus = DEN_army_reform }
 		search_filters = { FOCUS_FILTER_ARMY }
@@ -473,15 +529,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_army_experience = 25
-						add_political_power = 25
+			add_political_power = 25
 		}
 	}
 
 	focus = {
 		id = DEN_queens_guard
 		icon = GFX_goal_unicorn_soldier
-		x = 8
-		y = 2
+		x = 1
+		y = 1
+		relative_position_id = DEN_army_reform
 		cost = 5
 		prerequisite = { focus = DEN_army_reform }
 		search_filters = { FOCUS_FILTER_ARMY }
@@ -491,15 +548,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_manpower = 10000
-						add_command_power = 10
+			add_command_power = 10
 		}
 	}
 
 	focus = {
 		id = DEN_jager_corps
 		icon = GFX_specialforces_gen
-		x = 6
-		y = 3
+		x = 0
+		y = 1
+		relative_position_id = DEN_officer_corps
 		cost = 5
 		prerequisite = { focus = DEN_officer_corps }
 		search_filters = { FOCUS_FILTER_ARMY }
@@ -515,8 +573,9 @@ focus_tree = {
 	focus = {
 		id = DEN_motorisation
 		icon = GFX_goal_Automobile_Production
-		x = 8
-		y = 3
+		x = 0
+		y = 1
+		relative_position_id = DEN_queens_guard
 		cost = 5
 		prerequisite = { focus = DEN_queens_guard }
 		search_filters = { FOCUS_FILTER_ARMY }
@@ -532,8 +591,9 @@ focus_tree = {
 	focus = {
 		id = DEN_artillery_modernisation
 		icon = GFX_goal_artillery_factories
-		x = 6
-		y = 4
+		x = 0
+		y = 1
+		relative_position_id = DEN_jager_corps
 		cost = 5
 		prerequisite = { focus = DEN_jager_corps }
 		search_filters = { FOCUS_FILTER_ARMY }
@@ -549,8 +609,9 @@ focus_tree = {
 	focus = {
 		id = DEN_armour_school
 		icon = GFX_tank_H
-		x = 8
-		y = 4
+		x = 0
+		y = 1
+		relative_position_id = DEN_motorisation
 		cost = 5
 		prerequisite = { focus = DEN_motorisation }
 		search_filters = { FOCUS_FILTER_ARMY }
@@ -560,15 +621,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_army_experience = 15
-						add_command_power = 10
+			add_command_power = 10
 		}
 	}
 
 	focus = {
 		id = DEN_general_staff
 		icon = GFX_goal_generic_army_zeeb
-		x = 7
-		y = 5
+		x = 1
+		y = 1
+		relative_position_id = DEN_artillery_modernisation
 		cost = 5
 		prerequisite = { focus = DEN_artillery_modernisation }
 		prerequisite = { focus = DEN_armour_school }
@@ -579,15 +641,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_ideas = DEN_general_staff_spirit
-						add_army_experience = 15
+			add_army_experience = 15
 		}
 	}
 
 	focus = {
 		id = DEN_joint_arms_exercises
 		icon = GFX_goal_Land_and_Sea
-		x = 7
-		y = 6
+		x = 0
+		y = 1
+		relative_position_id = DEN_general_staff
 		cost = 5
 		prerequisite = { focus = DEN_general_staff }
 		search_filters = { FOCUS_FILTER_ARMY }
@@ -597,15 +660,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_army_experience = 25
-						add_command_power = 10
+			add_command_power = 10
 		}
 	}
 
 	focus = {
 		id = DEN_logistics_command
 		icon = GFX_goal_generic_secret_documents
-		x = 9
-		y = 6
+		x = 2
+		y = 1
+		relative_position_id = DEN_general_staff
 		cost = 5
 		prerequisite = { focus = DEN_general_staff }
 		search_filters = { FOCUS_FILTER_ARMY }
@@ -621,8 +685,9 @@ focus_tree = {
 	focus = {
 		id = DEN_land_doctrine
 		icon = GFX_goal_doctrine_tank_warfare
-		x = 7
-		y = 7
+		x = 0
+		y = 1
+		relative_position_id = DEN_joint_arms_exercises
 		cost = 5
 		prerequisite = { focus = DEN_joint_arms_exercises }
 		prerequisite = { focus = DEN_logistics_command }
@@ -639,8 +704,9 @@ focus_tree = {
 	focus = {
 		id = DEN_offensive_army
 		icon = GFX_goal_supremacy_of_will
-		x = 8
-		y = 8
+		x = 1
+		y = 1
+		relative_position_id = DEN_land_doctrine
 		cost = 5
 		prerequisite = { focus = DEN_land_doctrine }
 		search_filters = { FOCUS_FILTER_ARMY }
@@ -650,15 +716,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_ideas = DEN_offensive_spirit
-						add_army_experience = 20
+			add_army_experience = 20
 		}
 	}
 
 	focus = {
 		id = DEN_equus_programme
 		icon = GFX_goal_foreign_diplomacy
-		x = 16
+		x = 4
 		y = 1
+		relative_position_id = DEN_national_rebirth
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -668,15 +735,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_ideas = DEN_equus_campaign_spirit
-						add_political_power = 25
+			add_political_power = 25
 		}
 	}
 
 	focus = {
 		id = DEN_equus_intelligence
 		icon = GFX_goal_chn_spy
-		x = 15
-		y = 2
+		x = -1
+		y = 1
+		relative_position_id = DEN_equus_programme
 		cost = 5
 		prerequisite = { focus = DEN_equus_programme }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -686,15 +754,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_political_power = 50
-						add_army_experience = 10
+			add_army_experience = 10
 		}
 	}
 
 	focus = {
 		id = DEN_changeling_inheritance
 		icon = GFX_goal_chn_changeling
-		x = 17
-		y = 2
+		x = 1
+		y = 1
+		relative_position_id = DEN_equus_programme
 		cost = 5
 		prerequisite = { focus = DEN_equus_programme }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -704,18 +773,19 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			every_state = {
-							limit = { is_core_of = CHN NOT = { is_owned_by = ROOT } }
-							add_claim_by = ROOT
-						}
-						add_war_support = 0.03
+				limit = { is_core_of = CHN NOT = { is_owned_by = ROOT } }
+				add_claim_by = ROOT
+			}
+			add_war_support = 0.03
 		}
 	}
 
 	focus = {
 		id = DEN_olenian_claims
 		icon = GFX_goal_solar_attack_ole
-		x = 14
-		y = 3
+		x = -1
+		y = 1
+		relative_position_id = DEN_equus_intelligence
 		cost = 5
 		prerequisite = { focus = DEN_equus_intelligence }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -725,17 +795,18 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			every_state = {
-							limit = { is_core_of = OLE }
-							add_claim_by = ROOT
-						}
+				limit = { is_core_of = OLE }
+				add_claim_by = ROOT
+			}
 		}
 	}
 
 	focus = {
 		id = DEN_northern_claims
 		icon = GFX_goal_solar_attack_north
-		x = 16
-		y = 3
+		x = 1
+		y = 1
+		relative_position_id = DEN_equus_intelligence
 		cost = 5
 		prerequisite = { focus = DEN_equus_intelligence }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -745,19 +816,20 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			every_state = {
-							limit = {
-								OR = { is_core_of = PLB is_core_of = PNG is_core_of = YAK is_core_of = JAK }
-							}
-							add_claim_by = ROOT
-						}
+				limit = {
+					OR = { is_core_of = PLB is_core_of = PNG is_core_of = YAK is_core_of = JAK }
+				}
+				add_claim_by = ROOT
+			}
 		}
 	}
 
 	focus = {
 		id = DEN_griffon_claims
 		icon = GFX_goal_solar_attack_griffonia
-		x = 18
-		y = 3
+		x = 1
+		y = 1
+		relative_position_id = DEN_changeling_inheritance
 		cost = 5
 		prerequisite = { focus = DEN_changeling_inheritance }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -767,19 +839,20 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			every_state = {
-							limit = {
-								OR = { is_core_of = GFF is_core_of = GRF }
-							}
-							add_claim_by = ROOT
-						}
+				limit = {
+					OR = { is_core_of = GFF is_core_of = GRF }
+				}
+				add_claim_by = ROOT
+			}
 		}
 	}
 
 	focus = {
 		id = DEN_frontier_supply
 		icon = GFX_goal_chn_red_hives
-		x = 15
-		y = 4
+		x = 1
+		y = 1
+		relative_position_id = DEN_olenian_claims
 		cost = 5
 		prerequisite = { focus = DEN_olenian_claims }
 		prerequisite = { focus = DEN_northern_claims }
@@ -796,8 +869,9 @@ focus_tree = {
 	focus = {
 		id = DEN_frontier_mobilisation
 		icon = GFX_goal_Focus_Military_Mobilisation
-		x = 17
-		y = 4
+		x = -1
+		y = 1
+		relative_position_id = DEN_griffon_claims
 		cost = 5
 		prerequisite = { focus = DEN_griffon_claims }
 		search_filters = { FOCUS_FILTER_ARMY }
@@ -807,15 +881,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_manpower = 50000
-						add_war_support = 0.05
+			add_war_support = 0.05
 		}
 	}
 
 	focus = {
 		id = DEN_equus_staff
 		icon = GFX_goal_chn_changeling_army
-		x = 16
-		y = 5
+		x = 1
+		y = 1
+		relative_position_id = DEN_frontier_supply
 		cost = 5
 		prerequisite = { focus = DEN_frontier_supply }
 		prerequisite = { focus = DEN_frontier_mobilisation }
@@ -826,15 +901,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_army_experience = 25
-						add_command_power = 15
+			add_command_power = 15
 		}
 	}
 
 	focus = {
 		id = DEN_equus_campaign_plan
 		icon = GFX_goal_solar_attack_griffonia
-		x = 16
-		y = 6
+		x = 0
+		y = 1
+		relative_position_id = DEN_equus_staff
 		cost = 5
 		prerequisite = { focus = DEN_equus_staff }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -844,15 +920,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_ideas = DEN_offensive_spirit
-						add_political_power = 50
+			add_political_power = 50
 		}
 	}
 
 	focus = {
 		id = DEN_olenian_campaign
 		icon = GFX_goal_solar_attack_ole
-		x = 14
-		y = 7
+		x = -2
+		y = 1
+		relative_position_id = DEN_equus_campaign_plan
 		cost = 5
 		prerequisite = { focus = DEN_equus_campaign_plan }
 		prerequisite = { focus = DEN_olenian_claims }
@@ -863,17 +940,18 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			if = {
-							limit = { OLE = { exists = yes } NOT = { has_war_with = OLE } NOT = { has_wargoal_against = OLE } NOT = { is_ally_with = OLE } }
-							create_wargoal = { type = annex_everything target = OLE }
-						}
+				limit = { OLE = { exists = yes } NOT = { has_war_with = OLE } NOT = { has_wargoal_against = OLE } NOT = { is_ally_with = OLE } }
+				create_wargoal = { type = annex_everything target = OLE }
+			}
 		}
 	}
 
 	focus = {
 		id = DEN_northern_campaign
 		icon = GFX_goal_solar_attack_north
-		x = 16
-		y = 7
+		x = 0
+		y = 1
+		relative_position_id = DEN_equus_campaign_plan
 		cost = 5
 		prerequisite = { focus = DEN_equus_campaign_plan }
 		prerequisite = { focus = DEN_northern_claims }
@@ -884,29 +962,30 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			if = {
-							limit = { PLB = { exists = yes } NOT = { has_war_with = PLB } NOT = { has_wargoal_against = PLB } NOT = { is_ally_with = PLB } }
-							create_wargoal = { type = annex_everything target = PLB }
-						}
-						if = {
-							limit = { PNG = { exists = yes } NOT = { has_war_with = PNG } NOT = { has_wargoal_against = PNG } NOT = { is_ally_with = PNG } }
-							create_wargoal = { type = annex_everything target = PNG }
-						}
-						if = {
-							limit = { YAK = { exists = yes } NOT = { has_war_with = YAK } NOT = { has_wargoal_against = YAK } NOT = { is_ally_with = YAK } }
-							create_wargoal = { type = annex_everything target = YAK }
-						}
-						if = {
-							limit = { JAK = { exists = yes } NOT = { has_war_with = JAK } NOT = { has_wargoal_against = JAK } NOT = { is_ally_with = JAK } }
-							create_wargoal = { type = annex_everything target = JAK }
-						}
+				limit = { PLB = { exists = yes } NOT = { has_war_with = PLB } NOT = { has_wargoal_against = PLB } NOT = { is_ally_with = PLB } }
+				create_wargoal = { type = annex_everything target = PLB }
+			}
+			if = {
+				limit = { PNG = { exists = yes } NOT = { has_war_with = PNG } NOT = { has_wargoal_against = PNG } NOT = { is_ally_with = PNG } }
+				create_wargoal = { type = annex_everything target = PNG }
+			}
+			if = {
+				limit = { YAK = { exists = yes } NOT = { has_war_with = YAK } NOT = { has_wargoal_against = YAK } NOT = { is_ally_with = YAK } }
+				create_wargoal = { type = annex_everything target = YAK }
+			}
+			if = {
+				limit = { JAK = { exists = yes } NOT = { has_war_with = JAK } NOT = { has_wargoal_against = JAK } NOT = { is_ally_with = JAK } }
+				create_wargoal = { type = annex_everything target = JAK }
+			}
 		}
 	}
 
 	focus = {
 		id = DEN_griffon_campaign
 		icon = GFX_goal_solar_attack_griffonia
-		x = 18
-		y = 7
+		x = 2
+		y = 1
+		relative_position_id = DEN_equus_campaign_plan
 		cost = 5
 		prerequisite = { focus = DEN_equus_campaign_plan }
 		prerequisite = { focus = DEN_griffon_claims }
@@ -917,21 +996,22 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			if = {
-							limit = { GFF = { exists = yes } NOT = { has_war_with = GFF } NOT = { has_wargoal_against = GFF } NOT = { is_ally_with = GFF } }
-							create_wargoal = { type = annex_everything target = GFF }
-						}
-						if = {
-							limit = { GRF = { exists = yes } NOT = { has_war_with = GRF } NOT = { has_wargoal_against = GRF } NOT = { is_ally_with = GRF } }
-							create_wargoal = { type = annex_everything target = GRF }
-						}
+				limit = { GFF = { exists = yes } NOT = { has_war_with = GFF } NOT = { has_wargoal_against = GFF } NOT = { is_ally_with = GFF } }
+				create_wargoal = { type = annex_everything target = GFF }
+			}
+			if = {
+				limit = { GRF = { exists = yes } NOT = { has_war_with = GRF } NOT = { has_wargoal_against = GRF } NOT = { is_ally_with = GRF } }
+				create_wargoal = { type = annex_everything target = GRF }
+			}
 		}
 	}
 
 	focus = {
 		id = DEN_equus_administration
 		icon = GFX_goal_civil_service
-		x = 16
-		y = 8
+		x = 2
+		y = 1
+		relative_position_id = DEN_olenian_campaign
 		cost = 5
 		prerequisite = { focus = DEN_olenian_campaign }
 		prerequisite = { focus = DEN_northern_campaign }
@@ -943,33 +1023,34 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			DEN = {
-							every_possible_country = {
-								limit = {
-									OR = {
-										tag = DEN
-										tag = OLE
-										tag = PLB
-										tag = CHN
-										tag = PNG
-										tag = YAK
-										tag = JAK
-										tag = GFF
-										tag = GRF
-									}
-								}
-								PREV = {
-									PREV = { add_to_ROOT_potential_original_cores = yes }
-								}
-							}
+				every_possible_country = {
+					limit = {
+						OR = {
+							tag = DEN
+							tag = OLE
+							tag = PLB
+							tag = CHN
+							tag = PNG
+							tag = YAK
+							tag = JAK
+							tag = GFF
+							tag = GRF
 						}
+					}
+					PREV = {
+						PREV = { add_to_ROOT_potential_original_cores = yes }
+					}
+				}
+			}
 		}
 	}
 
 	focus = {
 		id = DEN_greneclyf_opening
 		icon = GFX_goal_foreign_diplomacy
-		x = 21
+		x = 9
 		y = 1
+		relative_position_id = DEN_national_rebirth
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
 		available = {
@@ -988,8 +1069,9 @@ focus_tree = {
 	focus = {
 		id = DEN_envoys_to_greneclyf
 		icon = GFX_goal_foreign_diplomacy
-		x = 20
-		y = 2
+		x = -1
+		y = 1
+		relative_position_id = DEN_greneclyf_opening
 		cost = 5
 		prerequisite = { focus = DEN_greneclyf_opening }
 		available = {
@@ -1002,15 +1084,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_opinion_modifier = { target = NCH modifier = DEN_NCH_diplomatic_ties }
-NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_diplomatic_ties } }
+			NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_diplomatic_ties } }
 		}
 	}
 
 	focus = {
 		id = DEN_maritime_understanding
 		icon = GFX_goal_expand_dockyard
-		x = 22
-		y = 2
+		x = 1
+		y = 1
+		relative_position_id = DEN_greneclyf_opening
 		cost = 5
 		prerequisite = { focus = DEN_greneclyf_opening }
 		available = {
@@ -1023,15 +1106,16 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_diplomatic_tie
 		available_if_capitulated = no
 		completion_reward = {
 			add_opinion_modifier = { target = NCH modifier = DEN_NCH_maritime_cooperation }
-NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_maritime_cooperation } }
+			NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_maritime_cooperation } }
 		}
 	}
 
 	focus = {
 		id = DEN_greneclyf_trade
 		icon = GFX_goal_trade_oil_pony_pony
-		x = 22
-		y = 3
+		x = 0
+		y = 1
+		relative_position_id = DEN_maritime_understanding
 		cost = 5
 		prerequisite = { focus = DEN_maritime_understanding }
 		available = {
@@ -1052,8 +1136,9 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_maritime_coope
 	focus = {
 		id = DEN_academic_exchange
 		icon = GFX_goal_scientific_exchange
-		x = 20
-		y = 3
+		x = 0
+		y = 1
+		relative_position_id = DEN_envoys_to_greneclyf
 		cost = 5
 		prerequisite = { focus = DEN_envoys_to_greneclyf }
 		available = {
@@ -1072,8 +1157,9 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_maritime_coope
 	focus = {
 		id = DEN_intelligence_sharing
 		icon = GFX_goal_generic_secret_documents
-		x = 20
-		y = 4
+		x = 0
+		y = 1
+		relative_position_id = DEN_academic_exchange
 		cost = 5
 		prerequisite = { focus = DEN_academic_exchange }
 		available = {
@@ -1087,15 +1173,16 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_maritime_coope
 		completion_reward = {
 			add_opinion_modifier = { target = NCH modifier = DEN_NCH_intelligence_sharing }
 			NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_intelligence_sharing } }
-						add_political_power = 25
+			add_political_power = 25
 		}
 	}
 
 	focus = {
 		id = DEN_common_security
 		icon = GFX_goal_Land_and_Sea
-		x = 22
-		y = 4
+		x = 0
+		y = 2
+		relative_position_id = DEN_maritime_understanding
 		cost = 5
 		prerequisite = { focus = DEN_maritime_understanding }
 		available = {
@@ -1108,16 +1195,17 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_maritime_coope
 		available_if_capitulated = no
 		completion_reward = {
 			add_opinion_modifier = { target = NCH modifier = DEN_NCH_maritime_cooperation }
-NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_maritime_cooperation } }
-						add_command_power = 10
+			NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_maritime_cooperation } }
+			add_command_power = 10
 		}
 	}
 
 	focus = {
 		id = DEN_greneclyf_defence_treaty
 		icon = GFX_goal_tripartite_pact_pony
-		x = 21
-		y = 5
+		x = 1
+		y = 1
+		relative_position_id = DEN_intelligence_sharing
 		cost = 5
 		prerequisite = { focus = DEN_intelligence_sharing }
 		prerequisite = { focus = DEN_common_security }
@@ -1131,16 +1219,17 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_maritime_coope
 		available_if_capitulated = no
 		completion_reward = {
 			add_ideas = DEN_greneclyf_defence_spirit
-						add_opinion_modifier = { target = NCH modifier = DEN_NCH_defence_convention }
-NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_convention } }
+			add_opinion_modifier = { target = NCH modifier = DEN_NCH_defence_convention }
+			NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_convention } }
 		}
 	}
 
 	focus = {
 		id = DEN_invite_greneclyf_to_pax
 		icon = GFX_focus_generic_diplomatic_treaty_pony
-		x = 21
-		y = 6
+		x = 0
+		y = 1
+		relative_position_id = DEN_greneclyf_defence_treaty
 		cost = 5
 		prerequisite = { focus = DEN_greneclyf_defence_treaty }
 		available = {
@@ -1171,8 +1260,9 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 	focus = {
 		id = DEN_greneclyf_alliance
 		icon = GFX_goal_united_ponies_alliance
-		x = 21
-		y = 7
+		x = 0
+		y = 1
+		relative_position_id = DEN_invite_greneclyf_to_pax
 		cost = 5
 		prerequisite = { focus = DEN_invite_greneclyf_to_pax }
 		prerequisite = { focus = DEN_greneclyf_trade }
@@ -1186,16 +1276,17 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 		available_if_capitulated = no
 		completion_reward = {
 			add_ideas = DEN_greneclyf_defence_spirit
-						add_political_power = 50
-						add_stability = 0.03
+			add_political_power = 50
+			add_stability = 0.03
 		}
 	}
 
 	focus = {
 		id = DEN_pax_denensis_vision
 		icon = GFX_goal_foreign_diplomacy
-		x = 25
+		x = 13
 		y = 1
+		relative_position_id = DEN_national_rebirth
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1211,8 +1302,9 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 	focus = {
 		id = DEN_charter_of_pax_denensis
 		icon = GFX_goal_document
-		x = 24
-		y = 2
+		x = -1
+		y = 1
+		relative_position_id = DEN_pax_denensis_vision
 		cost = 5
 		prerequisite = { focus = DEN_pax_denensis_vision }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1222,16 +1314,17 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 		available_if_capitulated = no
 		completion_reward = {
 			add_ideas = DEN_pax_denensis_spirit
-						unlock_decision_category_tooltip = EaW-Crocodile_de_Den-invite_to_faction_category
-						set_country_flag = EaW-Crocodile_de-Den-invite_to_faction_category-available
+			unlock_decision_category_tooltip = EaW-Crocodile_de_Den-invite_to_faction_category
+			set_country_flag = EaW-Crocodile_de-Den-invite_to_faction_category-available
 		}
 	}
 
 	focus = {
 		id = DEN_members_council
 		icon = GFX_goal_civil_service
-		x = 26
-		y = 2
+		x = 1
+		y = 1
+		relative_position_id = DEN_pax_denensis_vision
 		cost = 5
 		prerequisite = { focus = DEN_pax_denensis_vision }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1247,8 +1340,9 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 	focus = {
 		id = DEN_joint_staff
 		icon = GFX_goal_Land_and_Sea
-		x = 24
-		y = 3
+		x = 0
+		y = 1
+		relative_position_id = DEN_charter_of_pax_denensis
 		cost = 5
 		prerequisite = { focus = DEN_charter_of_pax_denensis }
 		search_filters = { FOCUS_FILTER_ARMY }
@@ -1258,15 +1352,16 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 		available_if_capitulated = no
 		completion_reward = {
 			add_army_experience = 15
-						add_command_power = 10
+			add_command_power = 10
 		}
 	}
 
 	focus = {
 		id = DEN_collective_defence
 		icon = GFX_goal_tripartite_pact_pony
-		x = 24
-		y = 4
+		x = 0
+		y = 1
+		relative_position_id = DEN_joint_staff
 		cost = 5
 		prerequisite = { focus = DEN_joint_staff }
 		search_filters = { FOCUS_FILTER_ARMY }
@@ -1276,15 +1371,16 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 		available_if_capitulated = no
 		completion_reward = {
 			add_ideas = DEN_pax_denensis_spirit
-						add_war_support = 0.03
+			add_war_support = 0.03
 		}
 	}
 
 	focus = {
 		id = DEN_common_armaments
 		icon = GFX_goal_Arms_Export
-		x = 26
-		y = 4
+		x = 2
+		y = 1
+		relative_position_id = DEN_joint_staff
 		cost = 5
 		prerequisite = { focus = DEN_joint_staff }
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1300,8 +1396,9 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 	focus = {
 		id = DEN_industrial_cooperation
 		icon = GFX_goal_Industrial_Supremacy
-		x = 26
-		y = 3
+		x = 0
+		y = 1
+		relative_position_id = DEN_members_council
 		cost = 5
 		prerequisite = { focus = DEN_members_council }
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1317,8 +1414,9 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 	focus = {
 		id = DEN_invitation_policy
 		icon = GFX_goal_foreign_diplomacy
-		x = 26
-		y = 5
+		x = 0
+		y = 3
+		relative_position_id = DEN_members_council
 		cost = 5
 		prerequisite = { focus = DEN_members_council }
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1328,16 +1426,17 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 		available_if_capitulated = no
 		completion_reward = {
 			unlock_decision_category_tooltip = EaW-Crocodile_de_Den-invite_to_faction_category
-						set_country_flag = EaW-Crocodile-de-Den-invite_to_faction_category-available
-						add_political_power = 25
+			set_country_flag = EaW-Crocodile-de-Den-invite_to_faction_category-available
+			add_political_power = 25
 		}
 	}
 
 	focus = {
 		id = DEN_expand_pax_denensis
 		icon = GFX_goal_united_ponies_alliance
-		x = 25
-		y = 6
+		x = -1
+		y = 1
+		relative_position_id = DEN_invitation_policy
 		cost = 5
 		prerequisite = { focus = DEN_invitation_policy }
 		prerequisite = { focus = DEN_collective_defence }
@@ -1348,15 +1447,16 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 		available_if_capitulated = no
 		completion_reward = {
 			add_political_power = 50
-						add_war_support = 0.03
+			add_war_support = 0.03
 		}
 	}
 
 	focus = {
 		id = DEN_pax_denensis_leadership
 		icon = GFX_goal_red_eagle
-		x = 25
-		y = 7
+		x = 0
+		y = 1
+		relative_position_id = DEN_expand_pax_denensis
 		cost = 5
 		prerequisite = { focus = DEN_expand_pax_denensis }
 		prerequisite = { focus = DEN_common_armaments }
@@ -1368,8 +1468,8 @@ NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_conven
 		available_if_capitulated = no
 		completion_reward = {
 			add_ideas = DEN_pax_denensis_spirit
-						add_stability = 0.03
-						add_political_power = 50
+			add_stability = 0.03
+			add_political_power = 50
 		}
 	}
 }
