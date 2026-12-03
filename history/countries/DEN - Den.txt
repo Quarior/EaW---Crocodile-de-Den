@@ -1,5 +1,12 @@
 capital = 323
 
+# PAX DENENSIS
+create_faction_from_template = {
+	template = faction_template_generic_dominance
+	name = DEN_fascism_faction
+}
+set_country_flag = EaW-Crocodile-de-Den-invite_to_faction_category-available
+
 set_research_slots = 3
 starting_train_buffer = 2
 
