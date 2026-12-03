@@ -1152,10 +1152,19 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			if = {
-							limit = { NCH = { is_subject = no is_in_faction = no } NOT = { has_war_with = NCH } }
-							add_to_faction = NCH
-						}
-						add_political_power = 25
+				limit = {
+					NCH = { exists = yes is_subject = no is_in_faction = no }
+					NOT = { has_war_with = NCH }
+				}
+				NCH = {
+					country_event = {
+						id = EaW-Crocodile_de_Den-DEN_events.1
+						days = 1
+					}
+				}
+			}
+			add_political_power = 25
+		}
 		}
 	}
 
