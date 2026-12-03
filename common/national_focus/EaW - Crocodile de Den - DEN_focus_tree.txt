@@ -1166,7 +1166,6 @@ focus_tree = {
 			}
 			add_political_power = 25
 		}
-		}
 	}
 
 	focus = {
