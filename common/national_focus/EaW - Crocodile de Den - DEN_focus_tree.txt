@@ -1002,6 +1002,7 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_opinion_modifier = { target = NCH modifier = DEN_NCH_diplomatic_ties }
+						reverse_add_opinion_modifier = { target = NCH modifier = DEN_NCH_diplomatic_ties }
 		}
 	}
 
@@ -1022,6 +1023,7 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_opinion_modifier = { target = NCH modifier = DEN_NCH_maritime_cooperation }
+						reverse_add_opinion_modifier = { target = NCH modifier = DEN_NCH_maritime_cooperation }
 		}
 	}
 
@@ -1043,6 +1045,7 @@ focus_tree = {
 		completion_reward = {
 			add_ideas = DEN_greneclyf_trade_spirit
 						add_opinion_modifier = { target = NCH modifier = DEN_NCH_diplomatic_ties }
+						reverse_add_opinion_modifier = { target = NCH modifier = DEN_NCH_diplomatic_ties }
 		}
 	}
 
@@ -1083,6 +1086,7 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_opinion_modifier = { target = NCH modifier = DEN_NCH_diplomatic_ties }
+						reverse_add_opinion_modifier = { target = NCH modifier = DEN_NCH_diplomatic_ties }
 						add_political_power = 25
 		}
 	}
@@ -1104,6 +1108,7 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_opinion_modifier = { target = NCH modifier = DEN_NCH_maritime_cooperation }
+						reverse_add_opinion_modifier = { target = NCH modifier = DEN_NCH_maritime_cooperation }
 						add_command_power = 10
 		}
 	}
@@ -1127,6 +1132,7 @@ focus_tree = {
 		completion_reward = {
 			add_ideas = DEN_greneclyf_defence_spirit
 						add_opinion_modifier = { target = NCH modifier = DEN_NCH_defence_convention }
+						reverse_add_opinion_modifier = { target = NCH modifier = DEN_NCH_defence_convention }
 		}
 	}
 
