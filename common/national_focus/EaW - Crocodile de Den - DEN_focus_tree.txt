@@ -14,12 +14,12 @@ focus_tree = {
 	default = no
 	reset_on_civilwar = no
 	continuous_focus_position = { x = 50 y = 1100 }
-	initial_show_position = { x = 0 y = 0 }
+	initial_show_position = { x = 12 y = 0 }
 
 	focus = {
 		id = DEN_national_rebirth
 		icon = GFX_goal_generic_nationalism
-		x = 0
+		x = 12
 		y = 0
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -36,7 +36,7 @@ focus_tree = {
 	focus = {
 		id = DEN_restore_central_authority
 		icon = GFX_goal_generic_political_reform
-		x = 0
+		x = 12
 		y = 1
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
@@ -54,7 +54,7 @@ focus_tree = {
 	focus = {
 		id = DEN_crocodiles_mandate
 		icon = GFX_goal_generic_political_reform
-		x = -1
+		x = 11
 		y = 2
 		cost = 5
 		prerequisite = { focus = DEN_restore_central_authority }
@@ -72,7 +72,7 @@ focus_tree = {
 	focus = {
 		id = DEN_denian_identity
 		icon = GFX_goal_generic_propaganda
-		x = 1
+		x = 13
 		y = 2
 		cost = 5
 		prerequisite = { focus = DEN_restore_central_authority }
@@ -90,7 +90,7 @@ focus_tree = {
 	focus = {
 		id = DEN_unified_administration
 		icon = GFX_goal_generic_political_reform
-		x = 0
+		x = 12
 		y = 3
 		cost = 5
 		prerequisite = { focus = DEN_crocodiles_mandate }
@@ -109,7 +109,7 @@ focus_tree = {
 	focus = {
 		id = DEN_reform_the_courts
 		icon = GFX_goal_generic_political_reform
-		x = -1
+		x = 11
 		y = 4
 		cost = 5
 		prerequisite = { focus = DEN_unified_administration }
@@ -127,7 +127,7 @@ focus_tree = {
 	focus = {
 		id = DEN_national_education
 		icon = GFX_goal_generic_propaganda
-		x = 1
+		x = 13
 		y = 4
 		cost = 5
 		prerequisite = { focus = DEN_unified_administration }
@@ -145,7 +145,7 @@ focus_tree = {
 	focus = {
 		id = DEN_internal_security
 		icon = GFX_goal_generic_security
-		x = -1
+		x = 11
 		y = 5
 		cost = 5
 		prerequisite = { focus = DEN_reform_the_courts }
@@ -163,7 +163,7 @@ focus_tree = {
 	focus = {
 		id = DEN_civil_service
 		icon = GFX_goal_generic_political_reform
-		x = 1
+		x = 13
 		y = 5
 		cost = 5
 		prerequisite = { focus = DEN_national_education }
@@ -180,7 +180,7 @@ focus_tree = {
 	focus = {
 		id = DEN_reich_council
 		icon = GFX_goal_generic_political_reform
-		x = 0
+		x = 12
 		y = 6
 		cost = 5
 		prerequisite = { focus = DEN_internal_security }
@@ -199,7 +199,7 @@ focus_tree = {
 	focus = {
 		id = DEN_state_discipline
 		icon = GFX_goal_generic_propaganda
-		x = -1
+		x = 11
 		y = 7
 		cost = 5
 		prerequisite = { focus = DEN_reich_council }
@@ -217,7 +217,7 @@ focus_tree = {
 	focus = {
 		id = DEN_order_of_den
 		icon = GFX_goal_generic_nationalism
-		x = 1
+		x = 13
 		y = 7
 		cost = 5
 		prerequisite = { focus = DEN_reich_council }
@@ -235,7 +235,7 @@ focus_tree = {
 	focus = {
 		id = DEN_economic_reconstruction
 		icon = GFX_goal_generic_construct_civ_factory
-		x = -10
+		x = 2
 		y = 1
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
@@ -253,7 +253,7 @@ focus_tree = {
 	focus = {
 		id = DEN_industrial_census
 		icon = GFX_goal_generic_production
-		x = -11
+		x = 1
 		y = 2
 		cost = 5
 		prerequisite = { focus = DEN_economic_reconstruction }
@@ -270,7 +270,7 @@ focus_tree = {
 	focus = {
 		id = DEN_private_investment
 		icon = GFX_goal_generic_construct_civ_factory
-		x = -9
+		x = 3
 		y = 2
 		cost = 5
 		prerequisite = { focus = DEN_economic_reconstruction }
@@ -287,7 +287,7 @@ focus_tree = {
 	focus = {
 		id = DEN_transport_infrastructure
 		icon = GFX_goal_generic_construct_infrastructure
-		x = -11
+		x = 1
 		y = 3
 		cost = 5
 		prerequisite = { focus = DEN_industrial_census }
@@ -304,7 +304,7 @@ focus_tree = {
 	focus = {
 		id = DEN_industrial_corridors
 		icon = GFX_goal_generic_construct_civ_factory
-		x = -11
+		x = 1
 		y = 4
 		cost = 5
 		prerequisite = { focus = DEN_transport_infrastructure }
@@ -321,7 +321,7 @@ focus_tree = {
 	focus = {
 		id = DEN_resource_surveys
 		icon = GFX_goal_generic_production
-		x = -9
+		x = 3
 		y = 3
 		cost = 5
 		prerequisite = { focus = DEN_private_investment }
@@ -338,7 +338,7 @@ focus_tree = {
 	focus = {
 		id = DEN_expand_extraction
 		icon = GFX_goal_generic_production
-		x = -9
+		x = 3
 		y = 4
 		cost = 5
 		prerequisite = { focus = DEN_resource_surveys }
@@ -355,7 +355,7 @@ focus_tree = {
 	focus = {
 		id = DEN_machine_tools
 		icon = GFX_goal_generic_production
-		x = -10
+		x = 2
 		y = 5
 		cost = 5
 		prerequisite = { focus = DEN_industrial_census }
@@ -373,7 +373,7 @@ focus_tree = {
 	focus = {
 		id = DEN_civilian_construction
 		icon = GFX_goal_generic_construct_civ_factory
-		x = -12
+		x = 0
 		y = 6
 		cost = 5
 		prerequisite = { focus = DEN_industrial_corridors }
@@ -390,7 +390,7 @@ focus_tree = {
 	focus = {
 		id = DEN_arms_industry
 		icon = GFX_goal_generic_construct_mil_factory
-		x = -8
+		x = 4
 		y = 6
 		cost = 5
 		prerequisite = { focus = DEN_machine_tools }
@@ -407,7 +407,7 @@ focus_tree = {
 	focus = {
 		id = DEN_production_standards
 		icon = GFX_goal_generic_production
-		x = -8
+		x = 4
 		y = 7
 		cost = 5
 		prerequisite = { focus = DEN_arms_industry }
@@ -424,7 +424,7 @@ focus_tree = {
 	focus = {
 		id = DEN_war_industry
 		icon = GFX_goal_generic_construct_mil_factory
-		x = -10
+		x = 2
 		y = 8
 		cost = 5
 		prerequisite = { focus = DEN_civilian_construction }
@@ -444,7 +444,7 @@ focus_tree = {
 	focus = {
 		id = DEN_army_reform
 		icon = GFX_goal_generic_army_doctrines
-		x = -5
+		x = 7
 		y = 1
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
@@ -462,7 +462,7 @@ focus_tree = {
 	focus = {
 		id = DEN_officer_corps
 		icon = GFX_goal_generic_army_doctrines
-		x = -6
+		x = 6
 		y = 2
 		cost = 5
 		prerequisite = { focus = DEN_army_reform }
@@ -480,7 +480,7 @@ focus_tree = {
 	focus = {
 		id = DEN_queens_guard
 		icon = GFX_goal_generic_position_armies
-		x = -4
+		x = 8
 		y = 2
 		cost = 5
 		prerequisite = { focus = DEN_army_reform }
@@ -498,7 +498,7 @@ focus_tree = {
 	focus = {
 		id = DEN_jager_corps
 		icon = GFX_goal_generic_special_forces
-		x = -6
+		x = 6
 		y = 3
 		cost = 5
 		prerequisite = { focus = DEN_officer_corps }
@@ -515,7 +515,7 @@ focus_tree = {
 	focus = {
 		id = DEN_motorisation
 		icon = GFX_goal_generic_army_motorized
-		x = -4
+		x = 8
 		y = 3
 		cost = 5
 		prerequisite = { focus = DEN_queens_guard }
@@ -532,7 +532,7 @@ focus_tree = {
 	focus = {
 		id = DEN_artillery_modernisation
 		icon = GFX_goal_generic_equipment
-		x = -6
+		x = 6
 		y = 4
 		cost = 5
 		prerequisite = { focus = DEN_jager_corps }
@@ -549,7 +549,7 @@ focus_tree = {
 	focus = {
 		id = DEN_armour_school
 		icon = GFX_goal_generic_army_tanks
-		x = -4
+		x = 8
 		y = 4
 		cost = 5
 		prerequisite = { focus = DEN_motorisation }
@@ -567,7 +567,7 @@ focus_tree = {
 	focus = {
 		id = DEN_general_staff
 		icon = GFX_goal_generic_army_doctrines
-		x = -5
+		x = 7
 		y = 5
 		cost = 5
 		prerequisite = { focus = DEN_artillery_modernisation }
@@ -586,7 +586,7 @@ focus_tree = {
 	focus = {
 		id = DEN_joint_arms_exercises
 		icon = GFX_goal_generic_position_armies
-		x = -5
+		x = 7
 		y = 6
 		cost = 5
 		prerequisite = { focus = DEN_general_staff }
@@ -604,7 +604,7 @@ focus_tree = {
 	focus = {
 		id = DEN_logistics_command
 		icon = GFX_goal_generic_army_motorized
-		x = -3
+		x = 9
 		y = 6
 		cost = 5
 		prerequisite = { focus = DEN_general_staff }
@@ -621,7 +621,7 @@ focus_tree = {
 	focus = {
 		id = DEN_land_doctrine
 		icon = GFX_goal_generic_army_doctrines
-		x = -5
+		x = 7
 		y = 7
 		cost = 5
 		prerequisite = { focus = DEN_joint_arms_exercises }
@@ -639,7 +639,7 @@ focus_tree = {
 	focus = {
 		id = DEN_offensive_army
 		icon = GFX_goal_generic_territory_or_war
-		x = -4
+		x = 8
 		y = 8
 		cost = 5
 		prerequisite = { focus = DEN_land_doctrine }
@@ -657,7 +657,7 @@ focus_tree = {
 	focus = {
 		id = DEN_equus_programme
 		icon = GFX_goal_generic_territory_or_war
-		x = 4
+		x = 16
 		y = 1
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
@@ -675,7 +675,7 @@ focus_tree = {
 	focus = {
 		id = DEN_equus_intelligence
 		icon = GFX_goal_generic_intelligence
-		x = 3
+		x = 15
 		y = 2
 		cost = 5
 		prerequisite = { focus = DEN_equus_programme }
@@ -693,7 +693,7 @@ focus_tree = {
 	focus = {
 		id = DEN_changeling_inheritance
 		icon = GFX_goal_generic_nationalism
-		x = 5
+		x = 17
 		y = 2
 		cost = 5
 		prerequisite = { focus = DEN_equus_programme }
@@ -704,7 +704,7 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			every_state = {
-							limit = { is_core_of = CHN }
+							limit = { is_core_of = CHN NOT = { is_owned_by = ROOT } }
 							add_claim_by = ROOT
 						}
 						add_war_support = 0.03
@@ -714,7 +714,7 @@ focus_tree = {
 	focus = {
 		id = DEN_olenian_claims
 		icon = GFX_goal_generic_territory_or_war
-		x = 2
+		x = 14
 		y = 3
 		cost = 5
 		prerequisite = { focus = DEN_equus_intelligence }
@@ -734,7 +734,7 @@ focus_tree = {
 	focus = {
 		id = DEN_northern_claims
 		icon = GFX_goal_generic_territory_or_war
-		x = 4
+		x = 16
 		y = 3
 		cost = 5
 		prerequisite = { focus = DEN_equus_intelligence }
@@ -756,7 +756,7 @@ focus_tree = {
 	focus = {
 		id = DEN_griffon_claims
 		icon = GFX_goal_generic_territory_or_war
-		x = 6
+		x = 18
 		y = 3
 		cost = 5
 		prerequisite = { focus = DEN_changeling_inheritance }
@@ -778,7 +778,7 @@ focus_tree = {
 	focus = {
 		id = DEN_frontier_supply
 		icon = GFX_goal_generic_construct_infrastructure
-		x = 3
+		x = 15
 		y = 4
 		cost = 5
 		prerequisite = { focus = DEN_olenian_claims }
@@ -796,7 +796,7 @@ focus_tree = {
 	focus = {
 		id = DEN_frontier_mobilisation
 		icon = GFX_goal_generic_allies_build_infantry
-		x = 5
+		x = 17
 		y = 4
 		cost = 5
 		prerequisite = { focus = DEN_griffon_claims }
@@ -814,7 +814,7 @@ focus_tree = {
 	focus = {
 		id = DEN_equus_staff
 		icon = GFX_goal_generic_army_doctrines
-		x = 4
+		x = 16
 		y = 5
 		cost = 5
 		prerequisite = { focus = DEN_frontier_supply }
@@ -833,7 +833,7 @@ focus_tree = {
 	focus = {
 		id = DEN_equus_campaign_plan
 		icon = GFX_goal_generic_major_war
-		x = 4
+		x = 16
 		y = 6
 		cost = 5
 		prerequisite = { focus = DEN_equus_staff }
@@ -851,7 +851,7 @@ focus_tree = {
 	focus = {
 		id = DEN_olenian_campaign
 		icon = GFX_goal_generic_territory_or_war
-		x = 2
+		x = 14
 		y = 7
 		cost = 5
 		prerequisite = { focus = DEN_equus_campaign_plan }
@@ -872,7 +872,7 @@ focus_tree = {
 	focus = {
 		id = DEN_northern_campaign
 		icon = GFX_goal_generic_territory_or_war
-		x = 4
+		x = 16
 		y = 7
 		cost = 5
 		prerequisite = { focus = DEN_equus_campaign_plan }
@@ -905,7 +905,7 @@ focus_tree = {
 	focus = {
 		id = DEN_griffon_campaign
 		icon = GFX_goal_generic_territory_or_war
-		x = 6
+		x = 18
 		y = 7
 		cost = 5
 		prerequisite = { focus = DEN_equus_campaign_plan }
@@ -930,7 +930,7 @@ focus_tree = {
 	focus = {
 		id = DEN_equus_administration
 		icon = GFX_goal_generic_political_reform
-		x = 4
+		x = 16
 		y = 8
 		cost = 5
 		prerequisite = { focus = DEN_olenian_campaign }
@@ -968,7 +968,7 @@ focus_tree = {
 	focus = {
 		id = DEN_greneclyf_opening
 		icon = GFX_goal_generic_improve_relations
-		x = 9
+		x = 21
 		y = 1
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
@@ -988,7 +988,7 @@ focus_tree = {
 	focus = {
 		id = DEN_envoys_to_greneclyf
 		icon = GFX_goal_generic_diplomatic_treaty
-		x = 8
+		x = 20
 		y = 2
 		cost = 5
 		prerequisite = { focus = DEN_greneclyf_opening }
@@ -1009,7 +1009,7 @@ focus_tree = {
 	focus = {
 		id = DEN_maritime_understanding
 		icon = GFX_goal_generic_navy
-		x = 10
+		x = 22
 		y = 2
 		cost = 5
 		prerequisite = { focus = DEN_greneclyf_opening }
@@ -1030,7 +1030,7 @@ focus_tree = {
 	focus = {
 		id = DEN_greneclyf_trade
 		icon = GFX_goal_generic_construct_civ_factory
-		x = 10
+		x = 22
 		y = 3
 		cost = 5
 		prerequisite = { focus = DEN_maritime_understanding }
@@ -1051,7 +1051,7 @@ focus_tree = {
 	focus = {
 		id = DEN_academic_exchange
 		icon = GFX_goal_generic_scientific_exchange
-		x = 8
+		x = 20
 		y = 3
 		cost = 5
 		prerequisite = { focus = DEN_envoys_to_greneclyf }
@@ -1071,7 +1071,7 @@ focus_tree = {
 	focus = {
 		id = DEN_intelligence_sharing
 		icon = GFX_goal_generic_intelligence
-		x = 8
+		x = 20
 		y = 4
 		cost = 5
 		prerequisite = { focus = DEN_academic_exchange }
@@ -1093,7 +1093,7 @@ focus_tree = {
 	focus = {
 		id = DEN_common_security
 		icon = GFX_goal_generic_position_armies
-		x = 10
+		x = 22
 		y = 4
 		cost = 5
 		prerequisite = { focus = DEN_maritime_understanding }
@@ -1115,7 +1115,7 @@ focus_tree = {
 	focus = {
 		id = DEN_greneclyf_defence_treaty
 		icon = GFX_goal_generic_diplomatic_treaty
-		x = 9
+		x = 21
 		y = 5
 		cost = 5
 		prerequisite = { focus = DEN_intelligence_sharing }
@@ -1138,7 +1138,7 @@ focus_tree = {
 	focus = {
 		id = DEN_invite_greneclyf_to_pax
 		icon = GFX_goal_generic_allies
-		x = 9
+		x = 21
 		y = 6
 		cost = 5
 		prerequisite = { focus = DEN_greneclyf_defence_treaty }
@@ -1162,7 +1162,7 @@ focus_tree = {
 	focus = {
 		id = DEN_greneclyf_alliance
 		icon = GFX_goal_generic_allies
-		x = 9
+		x = 21
 		y = 7
 		cost = 5
 		prerequisite = { focus = DEN_invite_greneclyf_to_pax }
@@ -1185,7 +1185,7 @@ focus_tree = {
 	focus = {
 		id = DEN_pax_denensis_vision
 		icon = GFX_goal_generic_allies
-		x = 13
+		x = 25
 		y = 1
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
@@ -1202,7 +1202,7 @@ focus_tree = {
 	focus = {
 		id = DEN_charter_of_pax_denensis
 		icon = GFX_goal_generic_diplomatic_treaty
-		x = 12
+		x = 24
 		y = 2
 		cost = 5
 		prerequisite = { focus = DEN_pax_denensis_vision }
@@ -1221,7 +1221,7 @@ focus_tree = {
 	focus = {
 		id = DEN_members_council
 		icon = GFX_goal_generic_political_reform
-		x = 14
+		x = 26
 		y = 2
 		cost = 5
 		prerequisite = { focus = DEN_pax_denensis_vision }
@@ -1238,7 +1238,7 @@ focus_tree = {
 	focus = {
 		id = DEN_joint_staff
 		icon = GFX_goal_generic_army_doctrines
-		x = 12
+		x = 24
 		y = 3
 		cost = 5
 		prerequisite = { focus = DEN_charter_of_pax_denensis }
@@ -1256,7 +1256,7 @@ focus_tree = {
 	focus = {
 		id = DEN_collective_defence
 		icon = GFX_goal_generic_position_armies
-		x = 12
+		x = 24
 		y = 4
 		cost = 5
 		prerequisite = { focus = DEN_joint_staff }
@@ -1274,7 +1274,7 @@ focus_tree = {
 	focus = {
 		id = DEN_common_armaments
 		icon = GFX_goal_generic_equipment
-		x = 14
+		x = 26
 		y = 4
 		cost = 5
 		prerequisite = { focus = DEN_joint_staff }
@@ -1291,7 +1291,7 @@ focus_tree = {
 	focus = {
 		id = DEN_industrial_cooperation
 		icon = GFX_goal_generic_construct_civ_factory
-		x = 14
+		x = 26
 		y = 3
 		cost = 5
 		prerequisite = { focus = DEN_members_council }
@@ -1308,7 +1308,7 @@ focus_tree = {
 	focus = {
 		id = DEN_invitation_policy
 		icon = GFX_goal_generic_allies
-		x = 14
+		x = 26
 		y = 5
 		cost = 5
 		prerequisite = { focus = DEN_members_council }
@@ -1327,7 +1327,7 @@ focus_tree = {
 	focus = {
 		id = DEN_expand_pax_denensis
 		icon = GFX_goal_generic_allies
-		x = 13
+		x = 25
 		y = 6
 		cost = 5
 		prerequisite = { focus = DEN_invitation_policy }
@@ -1346,7 +1346,7 @@ focus_tree = {
 	focus = {
 		id = DEN_pax_denensis_leadership
 		icon = GFX_goal_generic_diplomatic_treaty
-		x = 13
+		x = 25
 		y = 7
 		cost = 5
 		prerequisite = { focus = DEN_expand_pax_denensis }
