@@ -1,0 +1,10 @@
+﻿l_simp_chinese:
+  EaW-Crocodile_de_Den-join_faction_category:0 "外交结盟"
+  EaW-Crocodile_de_Den-join_faction_category_desc:0 "[ROOT.GetNameDefCap]可以选择与一个主要国家或现有阵营结盟。"
+
+  EaW-Crocodile_de_Den-join_country_decision:0 "加入[FROM.GetAdjective]阵营"
+
+  EaW-Crocodile_de_Den-invite_to_faction_category:0 "扩大[ROOT.GetAdjective]阵营"
+  EaW-Crocodile_de_Den-invite_to_faction_category_desc:0 "[ROOT.GetNameDefCap]可以邀请其他国家加入自己的阵营。"
+
+  EaW-Crocodile_de_Den-invite_country_decision:0 "邀请[FROM.GetNameDef]加入我国阵营"
