@@ -1,5 +1,5 @@
 ﻿l_french:
   EaW-Crocodile_de_Den-DEN_events.1.title:0 "Une invitation à rejoindre la Pax Denensis"
-  EaW-Crocodile_de_Den-DEN_events.1.desc:0 "Le Reich de Den propose à Greneclyf de rejoindre la Pax Denensis. Cette offre promet une coopération diplomatique et défensive plus étroite tout en reconnaissant officiellement notre indépendance. Devons-nous l'accepter ?"
+  EaW-Crocodile_de_Den-DEN_events.1.desc:0 "[FROM.GetNameDefCap] propose à Greneclyf de rejoindre la Pax Denensis. Cette offre promet une coopération diplomatique et défensive plus étroite tout en reconnaissant officiellement notre indépendance. Devons-nous l'accepter ?"
   EaW-Crocodile_de_Den-DEN_events.1.a:0 "Rejoignons le pacte."
   EaW-Crocodile_de_Den-DEN_events.1.b:0 "Nous resterons indépendants."

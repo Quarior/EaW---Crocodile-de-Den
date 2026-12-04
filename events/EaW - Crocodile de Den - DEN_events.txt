@@ -9,27 +9,24 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = EaW-Crocodile_de_Den-DEN_events.1.a
+		trigger = {
+			NOT = {
+				has_war_with = FROM
+			}
+		}
 		ai_chance = {
 			base = 20
 			modifier = {
 				factor = 2
 				has_opinion = { target = FROM value > 75 }
 			}
-			modifier = {
-				factor = 0
-				has_war_with = FROM
-			}
 		}
-		if = {
-			limit = {
-				FROM = { is_faction_leader = yes is_in_faction = yes }
-				NOT = { has_war_with = FROM }
+		FROM = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = DEN_NCH_invitation_accepted
 			}
-			add_to_faction = FROM
-		}
-		add_opinion_modifier = {
-			target = FROM
-			modifier = DEN_NCH_invitation_accepted
+			add_to_faction = ROOT
 		}
 	}
 	option = {
@@ -40,10 +37,6 @@ country_event = {
 				factor = 0
 				has_opinion = { target = FROM value > 100 }
 			}
-		}
-		add_opinion_modifier = {
-			target = FROM
-			modifier = DEN_NCH_invitation_refused
 		}
 		FROM = {
 			add_opinion_modifier = {
