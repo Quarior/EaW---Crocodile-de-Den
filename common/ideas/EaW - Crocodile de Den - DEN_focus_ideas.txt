@@ -270,7 +270,7 @@ ideas = {
 		
 
 		DEN_cryptology_spirit = {
-			picture = generic_intelligence_exchange
+			picture = generic_political_support
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
@@ -283,7 +283,7 @@ ideas = {
 		}
 		
 		DEN_intelligence_sharing_spirit = {
-			picture = generic_intelligence_exchange
+			picture = generic_political_support
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
