@@ -1711,13 +1711,10 @@ focus_tree = {
 			add_political_power = 25
 		}
 		bypass = {
-			OR = {
-				NCH = { is_in_faction_with = ROOT }
-				NCH = { exists = no }
-				NCH = { has_war_with = ROOT }
-				NCH = { NOT = { ideology = ROOT } }
-				NCH = { is_subject = yes }
-				NCH = { is_in_faction = yes NOT = { is_in_faction_with = ROOT } }
+			NCH = { 
+				exists = yes
+				ideology = ROOT
+				is_in_faction_with = ROOT
 			}
 		}
 		bypass_effect = {
