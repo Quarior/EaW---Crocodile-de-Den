@@ -7,117 +7,163 @@ ideas = {
 			removal_cost = -1
 			modifier = {
 				political_power_factor = 0.05
-							stability_factor = 0.03
+				stability_factor = 0.03
+			}
+			cancel = {
+				NOT = {
+					has_country_leader = {
+						character = DEN_Crocodile_de_Guy
+						ruling_only = yes
+					}
+				}
 			}
 		}
-
+		
 		DEN_reich_administration_spirit = {
 			picture = generic_political_reform
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
 				stability_factor = 0.03
-							political_power_factor = 0.03
+				political_power_factor = 0.03
+			}
+			cancel = {
+				NOT = {
+					has_government = fascism
+				}
 			}
 		}
-
+		
 		DEN_industrial_planning_spirit = {
 			picture = generic_industry
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
 				industrial_capacity_factory = 0.05
-							production_speed_buildings_factor = 0.05
+				production_speed_buildings_factor = 0.05
 			}
 		}
-
+		
 		DEN_war_industry_spirit = {
 			picture = generic_industry
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
 				industrial_capacity_factory = 0.05
-							production_speed_buildings_factor = 0.03
+				production_speed_buildings_factor = 0.03
 			}
 		}
-
+		
 		DEN_army_reform_spirit = {
 			picture = generic_army
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
 				army_org_factor = 0.05
-							army_attack_factor = 0.02
+				army_attack_factor = 0.02
 			}
 		}
-
+		
 		DEN_general_staff_spirit = {
 			picture = generic_army
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
 				planning_speed = 0.05
-							army_defence_factor = 0.02
+				army_defence_factor = 0.02
 			}
 		}
-
+		
 		DEN_logistics_spirit = {
 			picture = generic_army
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
 				supply_consumption_factor = -0.05
-							army_speed_factor = 0.03
+				army_speed_factor = 0.03
 			}
 		}
-
+		
 		DEN_offensive_spirit = {
 			picture = generic_army
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
 				army_attack_factor = 0.05
-							war_support_factor = 0.03
+				war_support_factor = 0.03
 			}
 		}
-
+		
 		DEN_equus_campaign_spirit = {
 			picture = generic_nationalism
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
 				war_support_factor = 0.05
-							justify_war_goal_time = -0.05
+				justify_war_goal_time = -0.05
 			}
 		}
-
+		
 		DEN_greneclyf_trade_spirit = {
 			picture = generic_industry
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
 				industrial_capacity_factory = 0.02
-							production_speed_buildings_factor = 0.02
+				production_speed_buildings_factor = 0.02
+			}
+			cancel = {
+				OR = {
+					has_war_with = DEN
+					has_war_with = NCH
+				}
 			}
 		}
-
+		
 		DEN_greneclyf_defence_spirit = {
 			picture = generic_diplomatic_treaty
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
 				stability_factor = 0.02
-							war_support_factor = 0.03
+				war_support_factor = 0.03
+			}
+			cancel = {
+				OR = {
+					has_war_with = DEN
+					has_war_with = NCH
+				}
 			}
 		}
-
+		
 		DEN_pax_denensis_spirit = {
 			picture = generic_diplomatic_treaty
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
 				political_power_factor = 0.05
-							war_support_factor = 0.03
+				war_support_factor = 0.03
+			}
+			cancel = {
+				if = {
+					limit = {
+						tag = DEN
+					}
+					is_in_faction = no
+				}
+				else = {
+					OR = {
+						DEN = {
+							NOT = {
+								has_idea = DEN_pax_denensis_spirit
+							}
+							is_in_faction_with = ROOT
+						}
+						NOT = {
+							is_in_faction_with = DEN
+						}
+					}
+				}
 			}
 		}
 	}
