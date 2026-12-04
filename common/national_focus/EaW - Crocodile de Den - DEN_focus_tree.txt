@@ -78,7 +78,7 @@ focus_tree = {
 		relative_position_id = DEN_national_rebirth
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
-		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_POLITICAL_CHARACTER }
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -101,7 +101,7 @@ focus_tree = {
 		relative_position_id = DEN_restore_central_authority
 		cost = 5
 		prerequisite = { focus = DEN_restore_central_authority }
-		search_filters = { FOCUS_FILTER_POLITICAL_CHARACTER }
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -129,7 +129,7 @@ focus_tree = {
 		relative_position_id = DEN_restore_central_authority
 		cost = 5
 		prerequisite = { focus = DEN_restore_central_authority }
-		search_filters = { FOCUS_FILTER_POLITICAL_CHARACTER FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT }
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -155,7 +155,7 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = DEN_crocodiles_mandate }
 		prerequisite = { focus = DEN_denian_identity }
-		search_filters = { FOCUS_FILTER_POLITICAL }
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -193,7 +193,7 @@ focus_tree = {
 		relative_position_id = DEN_unified_administration
 		cost = 5
 		prerequisite = { focus = DEN_unified_administration }
-		search_filters = { FOCUS_FILTER_MANPOWER }
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -212,7 +212,7 @@ focus_tree = {
 		relative_position_id = DEN_reform_the_courts
 		cost = 5
 		prerequisite = { focus = DEN_reform_the_courts }
-		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
+		search_filters = { FOCUS_FILTER_STABILITY }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -231,7 +231,7 @@ focus_tree = {
 		relative_position_id = DEN_national_education
 		cost = 5
 		prerequisite = { focus = DEN_national_education }
-		search_filters = { FOCUS_FILTER_POLITICAL }
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -252,7 +252,7 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = DEN_internal_security }
 		prerequisite = { focus = DEN_civil_service }
-		search_filters = { FOCUS_FILTER_POLITICAL_CHARACTER }
+		search_filters = {  }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -296,7 +296,7 @@ focus_tree = {
 		relative_position_id = DEN_reich_council
 		cost = 5
 		prerequisite = { focus = DEN_reich_council }
-		search_filters = { FOCUS_FILTER_POLITICAL_CHARACTER }
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -315,7 +315,7 @@ focus_tree = {
 		relative_position_id = DEN_national_rebirth
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
-		search_filters = { FOCUS_FILTER_INDUSTRY }
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -352,7 +352,7 @@ focus_tree = {
 		relative_position_id = DEN_economic_reconstruction
 		cost = 5
 		prerequisite = { focus = DEN_economic_reconstruction }
-		search_filters = { FOCUS_FILTER_INDUSTRY }
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -372,7 +372,7 @@ focus_tree = {
 		relative_position_id = DEN_industrial_census
 		cost = 5
 		prerequisite = { focus = DEN_industrial_census }
-		search_filters = { FOCUS_FILTER_INDUSTRY }
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -446,7 +446,7 @@ focus_tree = {
 		relative_position_id = DEN_transport_infrastructure
 		cost = 5
 		prerequisite = { focus = DEN_transport_infrastructure }
-		search_filters = { FOCUS_FILTER_INDUSTRY }
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH FOCUS_FILTER_STABILITY }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -465,7 +465,7 @@ focus_tree = {
 		relative_position_id = DEN_private_investment
 		cost = 5
 		prerequisite = { focus = DEN_private_investment }
-		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -473,7 +473,6 @@ focus_tree = {
 		completion_reward = {
 			add_political_power = 50
 			add_tech_bonus = { name = DEN_resource_surveys_bonus bonus = 1.0 uses = 1 category = excavation_tech }
-			add_political_power = 75
 		}
 	}
 	
@@ -485,7 +484,7 @@ focus_tree = {
 		relative_position_id = DEN_resource_surveys
 		cost = 5
 		prerequisite = { focus = DEN_resource_surveys }
-		search_filters = { FOCUS_FILTER_INDUSTRY }
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -522,7 +521,7 @@ focus_tree = {
 		relative_position_id = DEN_industrial_corridors
 		cost = 5
 		prerequisite = { focus = DEN_industrial_corridors }
-		search_filters = { FOCUS_FILTER_INDUSTRY }
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -604,7 +603,7 @@ focus_tree = {
 		relative_position_id = DEN_machine_tools
 		cost = 5
 		prerequisite = { focus = DEN_machine_tools }
-		search_filters = { FOCUS_FILTER_INDUSTRY }
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -686,7 +685,7 @@ focus_tree = {
 		relative_position_id = DEN_arms_industry
 		cost = 5
 		prerequisite = { focus = DEN_arms_industry }
-		search_filters = { FOCUS_FILTER_INDUSTRY }
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -705,7 +704,7 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = DEN_civilian_construction }
 		prerequisite = { focus = DEN_production_standards }
-		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -725,7 +724,7 @@ focus_tree = {
 		relative_position_id = DEN_national_rebirth
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
-		search_filters = { FOCUS_FILTER_MILITARY_CHARACTER FOCUS_FILTER_ARMY_XP }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -744,7 +743,7 @@ focus_tree = {
 		relative_position_id = DEN_army_reform
 		cost = 5
 		prerequisite = { focus = DEN_army_reform }
-		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_MILITARY_CHARACTER }
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -763,7 +762,7 @@ focus_tree = {
 		relative_position_id = DEN_army_reform
 		cost = 5
 		prerequisite = { focus = DEN_army_reform }
-		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_MILITARY_CHARACTER }
+		search_filters = { FOCUS_FILTER_MANPOWER }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -782,7 +781,7 @@ focus_tree = {
 		relative_position_id = DEN_officer_corps
 		cost = 5
 		prerequisite = { focus = DEN_officer_corps }
-		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_MILITARY_CHARACTER }
+		search_filters = { FOCUS_FILTER_RESEARCH }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -800,13 +799,13 @@ focus_tree = {
 		relative_position_id = DEN_queens_guard
 		cost = 5
 		prerequisite = { focus = DEN_queens_guard }
-		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_MILITARY_CHARACTER }
+		search_filters = { FOCUS_FILTER_RESEARCH }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			army_experience = 15
+			add_tech_bonus = { name = DEN_motorisation bonus = 1.0 uses = 2 category = motorized_equipment }
 		}
 	}
 	
@@ -818,13 +817,13 @@ focus_tree = {
 		relative_position_id = DEN_jager_corps
 		cost = 5
 		prerequisite = { focus = DEN_jager_corps }
-		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_ARMY_XP }
+		search_filters = { FOCUS_FILTER_RESEARCH }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_tech_bonus = { name = DEN_artillery_bonus bonus = 1.0 uses = 2 category = artillery }
+			add_tech_bonus = { name = DEN_artillery_bonus bonus = 1.0 uses = 2 category = mio_cat_all_artillery_equipment }
 		}
 	}
 	
@@ -836,14 +835,13 @@ focus_tree = {
 		relative_position_id = DEN_motorisation
 		cost = 5
 		prerequisite = { focus = DEN_motorisation }
-		search_filters = { FOCUS_FILTER_MILITARY_CHARACTER FOCUS_FILTER_ARMY_XP }
+		search_filters = { FOCUS_FILTER_RESEARCH }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			army_experience = 15
-			add_command_power = 10
+			add_tech_bonus = { name = DEN_armour_school bonus = 1.0 uses = 2 category = mio_cat_tech_all_armor_and_modules }
 		}
 	}
 	
@@ -856,7 +854,7 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = DEN_artillery_modernisation }
 		prerequisite = { focus = DEN_armour_school }
-		search_filters = { FOCUS_FILTER_MILITARY_CHARACTER FOCUS_FILTER_ARMY_XP }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -894,7 +892,7 @@ focus_tree = {
 		relative_position_id = DEN_general_staff
 		cost = 5
 		prerequisite = { focus = DEN_general_staff }
-		search_filters = { FOCUS_FILTER_MILITARY_CHARACTER }
+		search_filters = {  }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -931,7 +929,7 @@ focus_tree = {
 		relative_position_id = DEN_land_doctrine
 		cost = 5
 		prerequisite = { focus = DEN_land_doctrine }
-		search_filters = { FOCUS_FILTER_MILITARY_CHARACTER FOCUS_FILTER_WAR_SUPPORT }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -969,7 +967,7 @@ focus_tree = {
 		relative_position_id = DEN_equus_programme
 		cost = 5
 		prerequisite = { focus = DEN_equus_programme }
-		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MILITARY_CHARACTER }
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ARMY_XP }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -989,14 +987,22 @@ focus_tree = {
 		relative_position_id = DEN_equus_programme
 		cost = 5
 		prerequisite = { focus = DEN_equus_programme }
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_WAR_SUPPORT }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		available = {
+			is_subject = no
+		}
 		completion_reward = {
 			every_state = {
-				limit = { is_core_of = CHN }
+				limit = { 
+					OR = {
+						is_core_of = DEN
+						is_core_of = CHN
+					}
+				}
 				add_claim_by = ROOT
 			}
 			every_other_country = {
@@ -1028,20 +1034,13 @@ focus_tree = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		available = {
-			any_state = { is_core_of = OLE NOT = { is_owned_by = ROOT } }
-		}
-		bypass = {
-			NOT = { any_state = { is_core_of = OLE NOT = { is_owned_by = ROOT } } }
-		}
-		bypass_effect = {
-			add_political_power = 25
+			is_subject = no
 		}
 		completion_reward = {
 			every_state = {
 				limit = { is_core_of = OLE }
 				add_claim_by = ROOT
 			}
-			add_political_power = 25
 		}
 	}
 	
@@ -1059,13 +1058,7 @@ focus_tree = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		available = {
-			any_state = { OR = { is_core_of = PLB is_core_of = PNG is_core_of = YAK is_core_of = JAK } NOT = { is_owned_by = ROOT } }
-		}
-		bypass = {
-			NOT = { any_state = { OR = { is_core_of = PLB is_core_of = PNG is_core_of = YAK is_core_of = JAK } NOT = { is_owned_by = ROOT } } }
-		}
-		bypass_effect = {
-			add_political_power = 25
+			is_subject = no
 		}
 		completion_reward = {
 			every_state = {
@@ -1079,7 +1072,6 @@ focus_tree = {
 				}
 				add_claim_by = ROOT
 			}
-			add_political_power = 25
 		}
 	}
 	
@@ -1097,13 +1089,7 @@ focus_tree = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		available = {
-			any_state = { OR = { is_core_of = GFF is_core_of = GRF } NOT = { is_owned_by = ROOT } }
-		}
-		bypass = {
-			NOT = { any_state = { OR = { is_core_of = GFF is_core_of = GRF } NOT = { is_owned_by = ROOT } } }
-		}
-		bypass_effect = {
-			add_political_power = 25
+			is_subject = no
 		}
 		completion_reward = {
 			every_state = {
@@ -1112,7 +1098,6 @@ focus_tree = {
 				}
 				add_claim_by = ROOT
 			}
-			add_political_power = 25
 		}
 	}
 	
@@ -1165,7 +1150,7 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = DEN_frontier_supply }
 		prerequisite = { focus = DEN_frontier_mobilisation }
-		search_filters = { FOCUS_FILTER_MILITARY_CHARACTER FOCUS_FILTER_ARMY_XP }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1184,13 +1169,20 @@ focus_tree = {
 		relative_position_id = DEN_equus_staff
 		cost = 5
 		prerequisite = { focus = DEN_equus_staff }
-		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_MILITARY_CHARACTER }
+		search_filters = { 
+			FOCUS_FILTER_POLITICAL
+			FOCUS_FILTER_ARMY_XP
+		}
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_ideas = DEN_offensive_spirit
+			add_named_threat = {
+				threat = 5
+				name = DEN_equus_campaign_plan
+			}
+			add_ideas = DEN_equus_campaign_plan_spirit
 			add_political_power = 50
 			army_experience = 15
 			add_command_power = 10
@@ -1199,7 +1191,7 @@ focus_tree = {
 	
 	focus = {
 		id = DEN_olenian_campaign
-		icon = GFX_goal_solar_attack_ole
+		icon = GFX_goal_chn_conquest_of_olenia
 		x = -2
 		y = 1
 		relative_position_id = DEN_equus_campaign_plan
@@ -1212,13 +1204,7 @@ focus_tree = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		available = {
-			OLE = { exists = yes has_capitulated = no }
-		}
-		bypass = {
-			OLE = { OR = { exists = no has_capitulated = yes } }
-		}
-		bypass_effect = {
-			add_political_power = 25
+			is_subject = no
 		}
 		completion_reward = {
 			every_other_country = {
@@ -1236,7 +1222,7 @@ focus_tree = {
 	
 	focus = {
 		id = DEN_northern_campaign
-		icon = GFX_goal_solar_attack_north
+		icon = GFX_goal_chn_plb_strike
 		x = 0
 		y = 1
 		relative_position_id = DEN_equus_campaign_plan
@@ -1249,13 +1235,7 @@ focus_tree = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		available = {
-			OR = { PLB = { exists = yes has_capitulated = no } PNG = { exists = yes has_capitulated = no } YAK = { exists = yes has_capitulated = no } JAK = { exists = yes has_capitulated = no } }
-		}
-		bypass = {
-			NOT = { OR = { PLB = { exists = yes has_capitulated = no } PNG = { exists = yes has_capitulated = no } YAK = { exists = yes has_capitulated = no } JAK = { exists = yes has_capitulated = no } } }
-		}
-		bypass_effect = {
-			add_political_power = 25
+			is_subject = no
 		}
 		completion_reward = {
 			every_other_country = {
@@ -1276,7 +1256,7 @@ focus_tree = {
 	
 	focus = {
 		id = DEN_griffon_campaign
-		icon = GFX_goal_solar_attack_griffonia
+		icon = GFX_goal_chn_strike_grf
 		x = 2
 		y = 1
 		relative_position_id = DEN_equus_campaign_plan
@@ -1289,13 +1269,7 @@ focus_tree = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		available = {
-			OR = { GFF = { exists = yes has_capitulated = no } GRF = { exists = yes has_capitulated = no } }
-		}
-		bypass = {
-			NOT = { OR = { GFF = { exists = yes has_capitulated = no } GRF = { exists = yes has_capitulated = no } } }
-		}
-		bypass_effect = {
-			add_political_power = 25
+			is_subject = no
 		}
 		completion_reward = {
 			every_other_country = {
@@ -1333,6 +1307,9 @@ focus_tree = {
 					has_capitulated = yes
 					exists = no
 				}
+				any_core_state = {
+					is_controlled_by = ROOT
+				}
 			}
 			AND = {
 				CHN = {
@@ -1340,11 +1317,17 @@ focus_tree = {
 						has_capitulated = yes
 						exists = no
 					}
+					any_core_state = {
+						is_controlled_by = ROOT
+					}
 				}
 				PLB = {
 					OR = {
 						has_capitulated = yes
 						exists = no
+					}
+					any_core_state = {
+						is_controlled_by = ROOT
 					}
 				}
 				PNG = {
@@ -1352,17 +1335,26 @@ focus_tree = {
 						has_capitulated = yes
 						exists = no
 					}
+					any_core_state = {
+						is_controlled_by = ROOT
+					}
 				}
 				YAK = {
 					OR = {
 						has_capitulated = yes
 						exists = no
 					}
+					any_core_state = {
+						is_controlled_by = ROOT
+					}
 				}
 				JAK = {
 					OR = {
 						has_capitulated = yes
 						exists = no
+					}
+					any_core_state = {
+						is_controlled_by = ROOT
 					}
 				}
 			}
@@ -1372,21 +1364,26 @@ focus_tree = {
 						has_capitulated = yes
 						exists = no
 					}
+					any_core_state = {
+						is_controlled_by = ROOT
+					}
 				}
 				GRF = {
 					OR = {
 						has_capitulated = yes
 						exists = no
 					}
+					any_core_state = {
+						is_controlled_by = ROOT
+					}
 				}
 			}
 		}
 		completion_reward = {
-			DEN = {
+			ROOT = {
 				every_possible_country = {
 					limit = {
 						OR = {
-							tag = DEN
 							tag = OLE
 							tag = CHN
 							tag = PLB
@@ -1617,7 +1614,7 @@ focus_tree = {
 				}
 			}
 		}
-		search_filters = { FOCUS_FILTER_MILITARY_CHARACTER }
+		search_filters = {  }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1655,7 +1652,7 @@ focus_tree = {
 				}
 			}
 		}
-		search_filters = { FOCUS_FILTER_MILITARY_CHARACTER FOCUS_FILTER_POLITICAL }
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1846,7 +1843,7 @@ focus_tree = {
 		relative_position_id = DEN_charter_of_pax_denensis
 		cost = 5
 		prerequisite = { focus = DEN_charter_of_pax_denensis }
-		search_filters = { FOCUS_FILTER_MILITARY_CHARACTER FOCUS_FILTER_ARMY_XP }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1879,7 +1876,7 @@ focus_tree = {
 		relative_position_id = DEN_joint_staff
 		cost = 5
 		prerequisite = { focus = DEN_joint_staff }
-		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_MILITARY_CHARACTER }
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1978,11 +1975,11 @@ focus_tree = {
 	focus = {
 		id = DEN_invitation_policy
 		icon = GFX_goal_foreign_diplomacy
-		x = 1
+		x = 3
 		y = 3
-		relative_position_id = DEN_members_council
+		relative_position_id = DEN_pax_denensis_vision
 		cost = 5
-		prerequisite = { focus = DEN_members_council }
+		prerequisite = { focus = DEN_pax_denensis_vision }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
@@ -2031,7 +2028,7 @@ focus_tree = {
 		relative_position_id = DEN_expand_pax_denensis
 		cost = 5
 		prerequisite = { focus = DEN_expand_pax_denensis }
-		search_filters = { FOCUS_FILTER_POLITICAL_CHARACTER FOCUS_FILTER_POLITICAL }
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no

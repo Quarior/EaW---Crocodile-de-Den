@@ -104,6 +104,45 @@ ideas = {
 			}
 		}
 		
+		DEN_equus_campaign_plan_spirit = {
+			name = DEN_equus_campaign_plan
+			picture = generic_army
+			allowed = { original_tag = DEN }
+			removal_cost = -1
+			targeted_modifier = {
+				attack_bonus_against = 0.05
+				tag = OLE
+			}
+			targeted_modifier = {
+				attack_bonus_against = 0.05
+				tag = CHN
+			}
+			targeted_modifier = {
+				attack_bonus_against = 0.05
+				tag = PLB
+			}
+			targeted_modifier = {
+				attack_bonus_against = 0.05
+				tag = PNG
+			}
+			targeted_modifier = {
+				attack_bonus_against = 0.05
+				tag = YAK
+			}
+			targeted_modifier = {
+				attack_bonus_against = 0.05
+				tag = JAK
+			}
+			targeted_modifier = {
+				attack_bonus_against = 0.05
+				tag = GFF
+			}
+			targeted_modifier = {
+				attack_bonus_against = 0.05
+				tag = GRF
+			}
+		}
+		
 		DEN_greneclyf_trade_spirit = {
 			picture = generic_industry
 			allowed = { always = yes }

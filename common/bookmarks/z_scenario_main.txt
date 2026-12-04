@@ -85,6 +85,9 @@ bookmarks = {
 			ideas = {
 			}
 			focuses = {
+				DEN_restore_central_authority
+				DEN_equus_programme
+				DEN_pax_denensis_vision
 			}
 		}
 		"OLE"={
