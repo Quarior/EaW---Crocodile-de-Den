@@ -994,12 +994,19 @@ focus_tree = {
 		available_if_capitulated = no
 		available = {
 			is_subject = no
+			any_controlled_state = {
+				any_neighbor_state = {
+					OR = {
+						is_controlled_by = CHN
+						is_core_of = CHN
+					}
+				}
+			}
 		}
 		completion_reward = {
 			every_state = {
 				limit = { 
 					OR = {
-						is_core_of = DEN
 						is_core_of = CHN
 					}
 				}
@@ -1008,7 +1015,6 @@ focus_tree = {
 			every_other_country = {
 				limit = {
 					OR = {
-						original_tag = DEN
 						original_tag = CHN
 					}
 				}
@@ -1018,7 +1024,6 @@ focus_tree = {
 			}
 			add_war_support = 0.03
 		}
-		will_lead_to_war_with = DEN
 		will_lead_to_war_with = CHN
 	}
 	
@@ -1040,7 +1045,11 @@ focus_tree = {
 		}
 		completion_reward = {
 			every_state = {
-				limit = { is_core_of = OLE }
+				limit = { 
+					OR = {
+						is_core_of = OLE
+					}
+				}
 				add_claim_by = ROOT
 			}
 		}
@@ -1139,7 +1148,7 @@ focus_tree = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_manpower = 50000
+			add_manpower = 300000
 			add_war_support = 0.05
 		}
 	}
@@ -1214,6 +1223,14 @@ focus_tree = {
 		available_if_capitulated = no
 		available = {
 			is_subject = no
+			any_controlled_state = {
+				any_neighbor_state = {
+					OR = {
+						is_controlled_by = OLE
+						is_core_of = OLE
+					}
+				}
+			}
 		}
 		completion_reward = {
 			every_other_country = {
@@ -1245,6 +1262,28 @@ focus_tree = {
 		available_if_capitulated = no
 		available = {
 			is_subject = no
+			any_controlled_state = {
+				any_neighbor_state = {
+					OR = {
+						OR = {
+							is_controlled_by = PLB
+							is_core_of = PLB
+						}
+						OR = {
+							is_controlled_by = PNG
+							is_core_of = PNG
+						}
+						OR = {
+							is_controlled_by = YAK
+							is_core_of = YAK
+						}
+						OR = {
+							is_controlled_by = JAK
+							is_core_of = JAK
+						}
+					}
+				}
+			}
 		}
 		completion_reward = {
 			every_other_country = {
@@ -1283,6 +1322,20 @@ focus_tree = {
 		available_if_capitulated = no
 		available = {
 			is_subject = no
+			any_controlled_state = {
+				any_neighbor_state = {
+					OR = {
+						OR = {
+							is_controlled_by = GFF
+							is_core_of = GFF
+						}
+						OR = {
+							is_controlled_by = GRF
+							is_core_of = GRF
+						}
+					}
+				}
+			}
 		}
 		completion_reward = {
 			every_other_country = {
