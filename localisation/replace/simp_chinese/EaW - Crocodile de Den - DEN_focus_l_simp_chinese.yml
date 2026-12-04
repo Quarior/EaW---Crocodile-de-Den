@@ -200,3 +200,7 @@
   DEN_air_equipment_spirit_desc:0 "统一飞机设计标准，提高战斗机与近距支援机的性能并降低生产成本。"
   DEN_naval_equipment_spirit:0 "海军建造标准"
   DEN_naval_equipment_spirit_desc:0 "改进建造标准，提高丹尼亚水面舰艇与潜艇的可靠性并降低建造成本。"
+  DEN_cryptology_spirit:0 "丹尼亚密码部门"
+  DEN_cryptology_spirit_desc:0 "专业密码部门研究外国密码，并增强帝国保护自身通信的能力。"
+  DEN_intelligence_sharing_spirit:0 "联合情报与密码合作"
+  DEN_intelligence_sharing_spirit_desc:0 "丹与格雷内克利夫交流情报评估和密码技术，提高双方破译并保护敏感通信的能力。"
