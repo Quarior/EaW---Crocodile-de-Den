@@ -200,3 +200,7 @@
   DEN_air_equipment_spirit_desc:0 "La standardisation des appareils améliore les performances et les coûts de production des chasseurs et des avions d'appui rapproché."
   DEN_naval_equipment_spirit:0 "Les normes de construction navale"
   DEN_naval_equipment_spirit_desc:0 "De meilleures normes de construction rendent les navires de surface et les sous-marins deniens plus fiables et moins coûteux à produire."
+  DEN_cryptology_spirit:0 "Le service cryptologique denien"
+  DEN_cryptology_spirit_desc:0 "Un service spécialisé étudie les codes étrangers et renforce la capacité du Reich à protéger ses propres communications."
+  DEN_intelligence_sharing_spirit:0 "Le renseignement et la cryptologie conjoints"
+  DEN_intelligence_sharing_spirit_desc:0 "Den et Greneclyf échangent leurs analyses du renseignement et leurs méthodes cryptologiques, améliorant leur capacité à déchiffrer et à protéger les communications sensibles."
