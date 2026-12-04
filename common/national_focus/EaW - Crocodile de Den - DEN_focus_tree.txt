@@ -1735,10 +1735,13 @@ focus_tree = {
 			add_political_power = 25
 		}
 		bypass = {
-			NCH = { 
-				exists = yes
-				ideology = ROOT
-				is_in_faction_with = ROOT
+			OR = {
+				NCH = { is_in_faction_with = ROOT }
+				NCH = { exists = no }
+				NCH = { has_war_with = ROOT }
+				NCH = { NOT = { ideology = ROOT } }
+				NCH = { is_subject = yes }
+				NCH = { is_in_faction = yes NOT = { is_in_faction_with = ROOT } }
 			}
 		}
 		bypass_effect = {
@@ -1767,7 +1770,7 @@ focus_tree = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		bypass = {
-			OR = { NCH = { exists = no } NCH = { has_war_with = ROOT } NCH = { NOT = { ideology = ROOT } } NCH = { NOT = { is_in_faction_with = ROOT } } }
+			OR = { NCH = { exists = no } NCH = { has_war_with = ROOT } NCH = { NOT = { ideology = ROOT } } NCH = { is_in_faction = yes NOT = { is_in_faction_with = ROOT } } }
 		}
 		completion_reward = {
 			every_country = {
