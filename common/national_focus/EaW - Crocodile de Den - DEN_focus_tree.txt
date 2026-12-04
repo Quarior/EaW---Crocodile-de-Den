@@ -41,8 +41,18 @@ focus_tree = {
 		scroll_wheel_factor = 0.5
 	}
 	shortcut = {
+		name = DEN_navy_shortcut
+		target = DEN_naval_reform
+		scroll_wheel_factor = 0.5
+	}
+	shortcut = {
 		name = DEN_army_shortcut
 		target = DEN_army_reform
+		scroll_wheel_factor = 0.5
+	}
+	shortcut = {
+		name = DEN_air_shortcut
+		target = DEN_air_force_reform
 		scroll_wheel_factor = 0.5
 	}
 	shortcut = {
@@ -51,23 +61,12 @@ focus_tree = {
 		scroll_wheel_factor = 0.5
 	}
 	
-	shortcut = {
-		name = DEN_air_shortcut
-		target = DEN_air_force_reform
-		scroll_wheel_factor = 0.5
-	}
-	shortcut = {
-		name = DEN_navy_shortcut
-		target = DEN_naval_reform
-		scroll_wheel_factor = 0.5
-	}
-	
 	# FOCUS
 	
 	focus = {
 		id = DEN_national_rebirth
 		icon = GFX_goal_red_eagle
-		x = 12
+		x = 20
 		y = 0
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
@@ -100,6 +99,9 @@ focus_tree = {
 			add_popularity = {
 				ideology = ROOT
 				popularity = 0.15
+			}
+			set_rule = {
+				can_generate_female_country_leaders = yes
 			}
 		}
 	}
@@ -323,7 +325,7 @@ focus_tree = {
 	focus = {
 		id = DEN_economic_reconstruction
 		icon = GFX_goal_improve_industry
-		x = -10
+		x = -12
 		y = 1
 		relative_position_id = DEN_national_rebirth
 		cost = 5
@@ -733,12 +735,12 @@ focus_tree = {
 	focus = {
 		id = DEN_army_reform
 		icon = GFX_goal_generic_army_zeeb
-		x = -5
+		x = -6
 		y = 1
 		relative_position_id = DEN_national_rebirth
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
-		search_filters = { FOCUS_FILTER_ARMY_XP }
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_RESEARCH }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -782,8 +784,11 @@ focus_tree = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_manpower = 10000
+			add_manpower = 500000
 			add_command_power = 10
+			set_rule = {
+				can_generate_female_unit_leaders = yes
+			}
 		}
 	}
 	
@@ -882,30 +887,32 @@ focus_tree = {
 	focus = {
 		id = DEN_joint_arms_exercises
 		icon = GFX_goal_Land_and_Sea
-		x = -1
+		x = 2
 		y = 1
 		relative_position_id = DEN_general_staff
 		cost = 5
 		prerequisite = { focus = DEN_general_staff }
-		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = DEN_fleet_doctrine }
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_NAVY_XP }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
 			army_experience = 25
-			add_command_power = 10
+			navy_experience = 25
 		}
 	}
 	
 	focus = {
 		id = DEN_logistics_command
 		icon = GFX_goal_generic_secret_documents
-		x = 1
+		x = -2
 		y = 1
 		relative_position_id = DEN_general_staff
 		cost = 5
 		prerequisite = { focus = DEN_general_staff }
+		prerequisite = { focus = DEN_air_doctrine }
 		search_filters = {  }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
@@ -919,19 +926,24 @@ focus_tree = {
 	focus = {
 		id = DEN_land_doctrine
 		icon = GFX_goal_doctrine_tank_warfare
-		x = 1
+		x = 2
 		y = 1
-		relative_position_id = DEN_joint_arms_exercises
+		relative_position_id = DEN_logistics_command
 		cost = 5
-		prerequisite = { focus = DEN_joint_arms_exercises }
 		prerequisite = { focus = DEN_logistics_command }
+		prerequisite = { focus = DEN_joint_arms_exercises }
 		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_ARMY_XP }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_tech_bonus = { name = DEN_land_doctrine_bonus bonus = 1.0 uses = 2 category = land_doctrine }
+			add_doctrine_cost_reduction = {
+				name = DEN_land_doctrine_bonus
+				cost_reduction = 1.0
+				uses = 2
+				category = land_doctrine
+			}
 		}
 	}
 	
@@ -959,12 +971,12 @@ focus_tree = {
 	focus = {
 		id = DEN_air_force_reform
 		icon = GFX_goal_generic_air_fighter
-		x = -7
+		x = -9
 		y = 1
 		relative_position_id = DEN_national_rebirth
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
-		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_RESEARCH }
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_WAR_SUPPORT }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -988,26 +1000,84 @@ focus_tree = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_political_power = 25
+			add_ideas = DEN_air_equipment_spirit
 			air_experience = 10
+			random_core_state = {
+				limit = {
+					is_owned_and_controlled_by = ROOT
+					free_building_slots = {
+						building = air_base
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = air_base
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_core_state = {
+				limit = {
+					is_owned_and_controlled_by = ROOT
+					free_building_slots = {
+						building = air_base
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = air_base
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_core_state = {
+				limit = {
+					is_owned_and_controlled_by = ROOT
+					free_building_slots = {
+						building = air_base
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = air_base
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_core_state = {
+				limit = {
+					is_owned_and_controlled_by = ROOT
+					free_building_slots = {
+						building = air_base
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = air_base
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 	focus = {
 		id = DEN_pilot_training
-		icon = GFX_goal_generic_air_doctrine
+		icon = GFX_focus_generic_pilot_training
 		x = 0
 		y = 1
 		relative_position_id = DEN_aircraft_industry
 		cost = 5
 		prerequisite = { focus = DEN_aircraft_industry }
-		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_RESEARCH }
+		search_filters = { FOCUS_FILTER_AIR_XP }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
 			air_experience = 25
-			add_stability = 0.02
+			set_rule = {
+				can_generate_female_aces = yes
+			}
 		}
 	}
 	focus = {
@@ -1024,7 +1094,12 @@ focus_tree = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_ideas = DEN_air_equipment_spirit
+			add_doctrine_cost_reduction = {
+				name = DEN_air_doctrine
+				cost_reduction = 1.0
+				uses = 2
+				category = air_doctrine
+			}
 			air_experience = 25
 		}
 	}
@@ -1038,7 +1113,7 @@ focus_tree = {
 		relative_position_id = DEN_national_rebirth
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
-		search_filters = { FOCUS_FILTER_NAVY_XP FOCUS_FILTER_RESEARCH }
+		search_filters = { FOCUS_FILTER_NAVY_XP FOCUS_FILTER_WAR_SUPPORT }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1050,7 +1125,7 @@ focus_tree = {
 	}
 	focus = {
 		id = DEN_dockyard_programme
-		icon = GFX_goal_generic_navy_battleship
+		icon = GFX_goal_generic_construct_naval_dockyard
 		x = 0
 		y = 1
 		relative_position_id = DEN_naval_reform
@@ -1062,31 +1137,94 @@ focus_tree = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_political_power = 25
+			add_ideas = DEN_naval_equipment_spirit
 			navy_experience = 10
+			random_core_state = {
+				limit = {
+					is_owned_and_controlled_by = ROOT
+					free_building_slots = {
+						building = dockyard
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_core_state = {
+				limit = {
+					is_owned_and_controlled_by = ROOT
+					free_building_slots = {
+						building = dockyard
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_core_state = {
+				limit = {
+					is_owned_and_controlled_by = ROOT
+					free_building_slots = {
+						building = dockyard
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_core_state = {
+				limit = {
+					is_owned_and_controlled_by = ROOT
+					free_building_slots = {
+						building = dockyard
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 	focus = {
 		id = DEN_naval_academy
-		icon = GFX_goal_generic_navy_doctrine
+		icon = GFX_focus_BEL_antwerp_maritime_academy
 		x = 0
 		y = 1
 		relative_position_id = DEN_dockyard_programme
 		cost = 5
 		prerequisite = { focus = DEN_dockyard_programme }
-		search_filters = { FOCUS_FILTER_NAVY_XP FOCUS_FILTER_RESEARCH }
+		search_filters = { FOCUS_FILTER_NAVY_XP }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
 			navy_experience = 25
-			add_stability = 0.02
 		}
 	}
 	focus = {
 		id = DEN_fleet_doctrine
-		icon = GFX_goal_generic_navy_doctrine
+		icon = GFX_goal_generic_navy_doctrines_tactics
 		x = 0
 		y = 1
 		relative_position_id = DEN_naval_academy
@@ -1098,7 +1236,12 @@ focus_tree = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			add_ideas = DEN_naval_equipment_spirit
+			add_doctrine_cost_reduction = {
+				name = DEN_fleet_doctrine
+				cost_reduction = 1.0
+				uses = 2
+				category = land_doctrine
+			}
 			navy_experience = 25
 		}
 	}
@@ -1703,7 +1846,7 @@ focus_tree = {
 	
 	focus = {
 		id = DEN_envoys_to_greneclyf
-		icon = GFX_goal_foreign_diplomacy
+		icon = GFX_goal_generic_propaganda
 		x = -1
 		y = 1
 		relative_position_id = DEN_greneclyf_opening
@@ -2081,6 +2224,9 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		available = {
+			has_completed_focus = DEN_unified_administration
+		}
 		completion_reward = {
 			add_political_power = 50
 			set_rule = {

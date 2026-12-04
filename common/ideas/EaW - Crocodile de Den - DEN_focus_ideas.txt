@@ -81,7 +81,7 @@ ideas = {
 			removal_cost = -1
 			modifier = {
 				supply_consumption_factor = -0.05
-				army_speed_factor = 0.03
+				army_speed_factor = 0.05
 			}
 		}
 		
@@ -196,6 +196,7 @@ ideas = {
 				special_project_speed_factor = 0.10
 			}
 		}
+		
 		DEN_land_equipment_spirit = {
 			picture = generic_war_preparation
 			allowed = { original_tag = DEN }
@@ -224,8 +225,9 @@ ideas = {
 				}
 			}
 		}
+
 		DEN_air_equipment_spirit = {
-			picture = CZE_planning_bonus
+			picture = generic_air_bonus
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			equipment_bonus = {
@@ -242,8 +244,9 @@ ideas = {
 				}
 			}
 		}
+
 		DEN_naval_equipment_spirit = {
-			picture = generic_logistics
+			picture = generic_coastal_defense_ships
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			equipment_bonus = {
