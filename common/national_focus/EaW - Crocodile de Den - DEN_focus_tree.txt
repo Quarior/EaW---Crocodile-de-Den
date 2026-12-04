@@ -1417,6 +1417,7 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = DEN_national_rebirth }
 		available = {
+			is_subject = no
 			NCH = { 
 				exists = yes
 				ideology = ROOT
@@ -1445,6 +1446,7 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = DEN_greneclyf_opening }
 		available = {
+			is_subject = no
 			NCH = { 
 				exists = yes
 				ideology = ROOT
@@ -1474,6 +1476,7 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = DEN_greneclyf_opening }
 		available = {
+			is_subject = no
 			NCH = {
 				exists = yes
 				ideology = ROOT
@@ -1503,6 +1506,7 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = DEN_maritime_understanding }
 		available = {
+			is_subject = no
 			NCH = { 
 				exists = yes
 				ideology = ROOT
@@ -1540,6 +1544,7 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = DEN_envoys_to_greneclyf }
 		available = {
+			is_subject = no
 			NCH = { 
 				exists = yes
 				ideology = ROOT
@@ -1575,6 +1580,7 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = DEN_academic_exchange }
 		available = {
+			is_subject = no
 			NCH = { 
 				exists = yes
 				ideology = ROOT
@@ -1612,6 +1618,7 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = DEN_greneclyf_trade }
 		available = {
+			is_subject = no
 			NCH = { 
 				exists = yes
 				ideology = ROOT
@@ -1650,6 +1657,7 @@ focus_tree = {
 		prerequisite = { focus = DEN_intelligence_sharing }
 		prerequisite = { focus = DEN_common_security }
 		available = {
+			is_subject = no
 			NCH = { 
 				exists = yes
 				ideology = ROOT
@@ -1688,6 +1696,7 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = DEN_greneclyf_defence_treaty }
 		available = {
+			is_subject = no
 			is_faction_leader = yes
 			NCH = { 
 				exists = yes
@@ -1734,6 +1743,7 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = DEN_invite_greneclyf_to_pax }
 		available = {
+			is_subject = no
 			NCH = { 
 				exists = yes
 				ideology = ROOT
