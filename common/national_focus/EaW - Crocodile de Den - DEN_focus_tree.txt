@@ -1131,6 +1131,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = DEN_griffon_claims
 		cost = 5
+		prerequisite = { focus = DEN_northern_claims }
 		prerequisite = { focus = DEN_griffon_claims }
 		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_WAR_SUPPORT }
 		ai_will_do = { factor = 1 }
@@ -1237,7 +1238,6 @@ focus_tree = {
 		relative_position_id = DEN_equus_campaign_plan
 		cost = 5
 		prerequisite = { focus = DEN_equus_campaign_plan }
-		prerequisite = { focus = DEN_northern_claims }
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		ai_will_do = { factor = 1 }
 		cancel_if_invalid = yes
