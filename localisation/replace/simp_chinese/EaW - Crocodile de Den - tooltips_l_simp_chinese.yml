@@ -1,0 +1,6 @@
+﻿l_simp_chinese:
+  all_highlight_states_tt:0 "§Y所有高亮显示的州§!"
+  every_highlight_states_tt:0 "§Y每一个高亮显示的州§!"
+
+  ask_faction_flag:0 "[THIS.GetNameDefCap]目前有一项等待处理的加入阵营请求"
+  ask_faction_flag_NOT:0 "[THIS.GetNameDefCap]目前没有等待处理的加入阵营请求"
