@@ -1018,6 +1018,8 @@ focus_tree = {
 			}
 			add_war_support = 0.03
 		}
+		will_lead_to_war_with = DEN
+		will_lead_to_war_with = CHN
 	}
 	
 	focus = {
@@ -1224,6 +1226,7 @@ focus_tree = {
 				}
 			}
 		}
+		will_lead_to_war_with = OLE
 	}
 	
 	focus = {
@@ -1258,6 +1261,10 @@ focus_tree = {
 				}
 			}
 		}
+		will_lead_to_war_with = PLB
+		will_lead_to_war_with = PNG
+		will_lead_to_war_with = YAK
+		will_lead_to_war_with = JAK
 	}
 	
 	focus = {
@@ -1290,6 +1297,8 @@ focus_tree = {
 				}
 			}
 		}
+		will_lead_to_war_with = GFF
+		will_lead_to_war_with = GRF
 	}
 	
 	focus = {
@@ -1387,6 +1396,10 @@ focus_tree = {
 		}
 		completion_reward = {
 			ROOT = {
+				set_rule = {
+					can_create_collaboration_government = yes
+					can_puppet = yes
+				}
 				every_possible_country = {
 					limit = {
 						OR = {
