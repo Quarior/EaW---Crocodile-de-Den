@@ -1427,6 +1427,9 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		bypass = {
+			OR = { NCH = { exists = no } NCH = { has_war_with = ROOT } NCH = { NOT = { ideology = ROOT } } }
+		}
 		completion_reward = {
 			add_political_power = 50
 			NCH = { add_opinion_modifier = { target = ROOT modifier = small_increase } }
@@ -1455,6 +1458,9 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		bypass = {
+			OR = { NCH = { exists = no } NCH = { has_war_with = ROOT } NCH = { NOT = { ideology = ROOT } } }
+		}
 		completion_reward = {
 			add_opinion_modifier = { target = NCH modifier = DEN_NCH_diplomatic_ties }
 			NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_diplomatic_ties } }
@@ -1484,6 +1490,9 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		bypass = {
+			OR = { NCH = { exists = no } NCH = { has_war_with = ROOT } NCH = { NOT = { ideology = ROOT } } }
+		}
 		completion_reward = {
 			add_opinion_modifier = { target = NCH modifier = DEN_NCH_maritime_cooperation }
 			NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_maritime_cooperation } }
@@ -1513,6 +1522,9 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		bypass = {
+			OR = { NCH = { exists = no } NCH = { has_war_with = ROOT } NCH = { NOT = { ideology = ROOT } } }
+		}
 		completion_reward = {
 			every_country = {
 				limit = {
@@ -1550,6 +1562,9 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		bypass = {
+			OR = { NCH = { exists = no } NCH = { has_war_with = ROOT } NCH = { NOT = { ideology = ROOT } } }
+		}
 		completion_reward = {
 			every_country = {
 				limit = {
@@ -1585,6 +1600,9 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		bypass = {
+			OR = { NCH = { exists = no } NCH = { has_war_with = ROOT } NCH = { NOT = { ideology = ROOT } } }
+		}
 		completion_reward = {
 			add_opinion_modifier = { target = NCH modifier = DEN_NCH_intelligence_sharing }
 			NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_intelligence_sharing } }
@@ -1622,6 +1640,9 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		bypass = {
+			OR = { NCH = { exists = no } NCH = { has_war_with = ROOT } NCH = { NOT = { ideology = ROOT } } }
+		}
 		completion_reward = {
 			every_country = {
 				limit = {
@@ -1660,6 +1681,9 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		bypass = {
+			OR = { NCH = { exists = no } NCH = { has_war_with = ROOT } NCH = { NOT = { ideology = ROOT } } }
+		}
 		completion_reward = {
 			every_country = {
 				limit = {
@@ -1742,6 +1766,9 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		bypass = {
+			OR = { NCH = { exists = no } NCH = { has_war_with = ROOT } NCH = { NOT = { ideology = ROOT } } NCH = { NOT = { is_in_faction_with = ROOT } } }
+		}
 		completion_reward = {
 			every_country = {
 				limit = {
@@ -1793,6 +1820,9 @@ focus_tree = {
 		available = {
 			is_faction_leader = yes
 		}
+		bypass = {
+			is_faction_leader = no
+		}
 		completion_reward = {
 			every_country = {
 				limit = {
@@ -1824,6 +1854,9 @@ focus_tree = {
 			any_other_country = {
 				is_in_faction_with = ROOT
 			}
+		}
+		bypass = {
+			is_in_faction = no
 		}
 		completion_reward = {
 			every_country = {
@@ -1857,6 +1890,9 @@ focus_tree = {
 				is_in_faction_with = ROOT
 			}
 		}
+		bypass = {
+			is_in_faction = no
+		}
 		completion_reward = {
 			every_country = {
 				limit = {
@@ -1889,6 +1925,9 @@ focus_tree = {
 			any_other_country = {
 				is_in_faction_with = ROOT
 			}
+		}
+		bypass = {
+			is_in_faction = no
 		}
 		completion_reward = {
 			every_country = {
@@ -1930,6 +1969,9 @@ focus_tree = {
 				is_in_faction_with = ROOT
 			}
 		}
+		bypass = {
+			is_in_faction = no
+		}
 		completion_reward = {
 			every_country = {
 				limit = {
@@ -1962,6 +2004,9 @@ focus_tree = {
 				is_in_faction_with = ROOT
 			}
 		}
+		bypass = {
+			is_in_faction = no
+		}
 		completion_reward = {
 			every_country = {
 				limit = {
@@ -1991,6 +2036,9 @@ focus_tree = {
 		available = {
 			is_faction_leader = yes
 		}
+		bypass = {
+			is_faction_leader = no
+		}
 		completion_reward = {
 			unlock_decision_category_tooltip = EaW-Crocodile_de_Den-invite_to_faction_category
 			set_country_flag = EaW-Crocodile_de_Den-invite_to_faction_category-available
@@ -2017,6 +2065,9 @@ focus_tree = {
 		available = {
 			is_faction_leader = yes
 		}
+		bypass = {
+			is_faction_leader = no
+		}
 		completion_reward = {
 			add_political_power = 75
 			add_war_support = 0.03
@@ -2038,6 +2089,9 @@ focus_tree = {
 		available_if_capitulated = no
 		available = {
 			is_faction_leader = yes
+		}
+		bypass = {
+			is_faction_leader = no
 		}
 		completion_reward = {
 			add_stability = 0.03
