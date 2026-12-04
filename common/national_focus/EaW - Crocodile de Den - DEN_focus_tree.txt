@@ -1,6 +1,6 @@
 # Den national focus tree — EaW - Crocodile de Den
 # Focus duration: 35 days each (cost = 5)
-# The six branches are unlocked after the national rebirth focus.
+# The eight branches are unlocked after the national rebirth focus.
 
 focus_tree = {
 	id = DEN_focus_tree
