@@ -268,6 +268,37 @@ ideas = {
 			}
 		}
 		
+
+		DEN_cryptology_spirit = {
+			picture = generic_intelligence_exchange
+			allowed = { original_tag = DEN }
+			removal_cost = -1
+			modifier = {
+				# Legacy cipher system (La Resistance disabled)
+				decryption_factor = 0.15
+				# La Resistance cryptology system
+				decryption_power_factor = 0.15
+				encryption_factor = 0.10
+			}
+		}
+		
+		DEN_intelligence_sharing_spirit = {
+			picture = generic_intelligence_exchange
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.05
+				decryption_power_factor = 0.05
+				encryption_factor = 0.05
+			}
+			cancel = {
+				OR = {
+					has_war_with = DEN
+					has_war_with = NCH
+				}
+			}
+		}
+		
 		DEN_pax_denensis_spirit = {
 			picture = HUN_treaty_of_triannon
 			allowed = { always = yes }
