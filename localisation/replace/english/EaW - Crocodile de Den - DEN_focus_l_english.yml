@@ -200,3 +200,7 @@
   DEN_air_equipment_spirit_desc:0 "Standardised aircraft designs improve the performance and production costs of fighters and close air support aircraft."
   DEN_naval_equipment_spirit:0 "Naval Construction Standards"
   DEN_naval_equipment_spirit_desc:0 "Improved construction standards make Den's surface fleet and submarines more reliable and economical to build."
+  DEN_cryptology_spirit:0 "The Denian Cryptology Service"
+  DEN_cryptology_spirit_desc:0 "A specialised cryptology service studies foreign ciphers and strengthens the Reich's ability to conceal its own communications."
+  DEN_intelligence_sharing_spirit:0 "Joint Intelligence and Cryptology"
+  DEN_intelligence_sharing_spirit_desc:0 "Den and Greneclyf exchange intelligence assessments and cryptological methods, improving both countries' ability to read and protect sensitive communications."
