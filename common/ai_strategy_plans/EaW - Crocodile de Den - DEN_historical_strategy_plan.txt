@@ -69,9 +69,6 @@ EaW-Crocodile_de_Den-DEN_historical_plan = {
 		# Complete the remaining air force and navy modernisation
 		DEN_pilot_training
 		DEN_air_doctrine
-		DEN_aircraft_industry
-		DEN_pilot_training
-		DEN_air_doctrine
 		DEN_naval_reform
 		DEN_dockyard_programme
 		DEN_naval_academy
