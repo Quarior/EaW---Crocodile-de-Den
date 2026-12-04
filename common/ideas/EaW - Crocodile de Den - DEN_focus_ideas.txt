@@ -105,7 +105,6 @@ ideas = {
 		}
 		
 		DEN_equus_campaign_plan_spirit = {
-			name = DEN_equus_campaign_plan
 			picture = generic_army
 			allowed = { original_tag = DEN }
 			removal_cost = -1
