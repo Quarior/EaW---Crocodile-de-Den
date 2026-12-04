@@ -1,0 +1,4 @@
+﻿l_simp_chinese:
+  GSPD_PEACE_POPUP_TITLE:0 "[?GSPD_loser_capital.GetCapitalVictoryPointName]条约"
+  GSPD_PEACE_POPUP_MESSAGE:1 "§Y[?GSPD_loser_country.GetFlag] [?GSPD_loser_country.GetNameDef]§!与§Y[?GSPD_winner_country.GetFlag] [?GSPD_winner_country.GetNameDef]§!之间已签署§Y和平条约§!。"
+  GSPD_PEACE_POPUP_CLOSE:0 "关闭"
