@@ -13,6 +13,7 @@ EaW-Crocodile_de_Den-DEN_historical_plan = {
 		DEN_industrial_census
 		DEN_private_investment
 		DEN_transport_infrastructure
+		DEN_industrial_corridors
 		DEN_resource_surveys
 		DEN_expand_extraction
 		DEN_machine_tools
@@ -56,9 +57,6 @@ EaW-Crocodile_de_Den-DEN_historical_plan = {
 		DEN_reich_council
 		DEN_state_discipline
 		DEN_order_of_den
-
-		# Finish the industrial programme
-		DEN_industrial_corridors
 
 		# Complete the army, air force and navy modernisation
 		DEN_jager_corps
