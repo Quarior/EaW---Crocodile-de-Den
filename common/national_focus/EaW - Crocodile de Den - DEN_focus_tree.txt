@@ -51,6 +51,17 @@ focus_tree = {
 		scroll_wheel_factor = 0.5
 	}
 	
+	shortcut = {
+		name = DEN_air_shortcut
+		target = DEN_air_force_reform
+		scroll_wheel_factor = 0.5
+	}
+	shortcut = {
+		name = DEN_navy_shortcut
+		target = DEN_naval_reform
+		scroll_wheel_factor = 0.5
+	}
+	
 	# FOCUS
 	
 	focus = {
@@ -201,6 +212,7 @@ focus_tree = {
 		completion_reward = {
 			add_manpower = 15000
 			add_political_power = 25
+			add_ideas = DEN_research_program_spirit
 		}
 	}
 	
@@ -220,6 +232,7 @@ focus_tree = {
 		completion_reward = {
 			add_stability = 0.03
 			add_command_power = 10
+			add_ideas = DEN_internal_security_spirit
 		}
 	}
 	
@@ -692,6 +705,7 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_tech_bonus = { name = DEN_production_standards_bonus bonus = 1.0 uses = 2 category = industry }
+			add_ideas = DEN_land_equipment_spirit
 		}
 	}
 	
@@ -937,6 +951,155 @@ focus_tree = {
 		completion_reward = {
 			add_ideas = DEN_offensive_spirit
 			army_experience = 20
+		}
+	}
+	
+
+	# AIR FORCE BRANCH — independent of Greneclyf
+	focus = {
+		id = DEN_air_force_reform
+		icon = GFX_goal_generic_air_fighter
+		x = -7
+		y = 1
+		relative_position_id = DEN_national_rebirth
+		cost = 5
+		prerequisite = { focus = DEN_national_rebirth }
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_RESEARCH }
+		ai_will_do = { factor = 1 }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			air_experience = 10
+			add_war_support = 0.02
+		}
+	}
+	focus = {
+		id = DEN_aircraft_industry
+		icon = GFX_goal_generic_air_production
+		x = 0
+		y = 1
+		relative_position_id = DEN_air_force_reform
+		cost = 5
+		prerequisite = { focus = DEN_air_force_reform }
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_AIR_XP }
+		ai_will_do = { factor = 1 }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_political_power = 25
+			air_experience = 10
+		}
+	}
+	focus = {
+		id = DEN_pilot_training
+		icon = GFX_goal_generic_air_doctrine
+		x = 0
+		y = 1
+		relative_position_id = DEN_aircraft_industry
+		cost = 5
+		prerequisite = { focus = DEN_aircraft_industry }
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_RESEARCH }
+		ai_will_do = { factor = 1 }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			air_experience = 25
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = DEN_air_doctrine
+		icon = GFX_goal_generic_air_doctrine
+		x = 0
+		y = 1
+		relative_position_id = DEN_pilot_training
+		cost = 5
+		prerequisite = { focus = DEN_pilot_training }
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_RESEARCH }
+		ai_will_do = { factor = 1 }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = DEN_air_equipment_spirit
+			air_experience = 25
+		}
+	}
+	
+	# NAVAL BRANCH — independent of Greneclyf
+	focus = {
+		id = DEN_naval_reform
+		icon = GFX_goal_expand_dockyard
+		x = -3
+		y = 1
+		relative_position_id = DEN_national_rebirth
+		cost = 5
+		prerequisite = { focus = DEN_national_rebirth }
+		search_filters = { FOCUS_FILTER_NAVY_XP FOCUS_FILTER_RESEARCH }
+		ai_will_do = { factor = 1 }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			navy_experience = 10
+			add_war_support = 0.02
+		}
+	}
+	focus = {
+		id = DEN_dockyard_programme
+		icon = GFX_goal_generic_navy_battleship
+		x = 0
+		y = 1
+		relative_position_id = DEN_naval_reform
+		cost = 5
+		prerequisite = { focus = DEN_naval_reform }
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_NAVY_XP }
+		ai_will_do = { factor = 1 }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_political_power = 25
+			navy_experience = 10
+		}
+	}
+	focus = {
+		id = DEN_naval_academy
+		icon = GFX_goal_generic_navy_doctrine
+		x = 0
+		y = 1
+		relative_position_id = DEN_dockyard_programme
+		cost = 5
+		prerequisite = { focus = DEN_dockyard_programme }
+		search_filters = { FOCUS_FILTER_NAVY_XP FOCUS_FILTER_RESEARCH }
+		ai_will_do = { factor = 1 }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			navy_experience = 25
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = DEN_fleet_doctrine
+		icon = GFX_goal_generic_navy_doctrine
+		x = 0
+		y = 1
+		relative_position_id = DEN_naval_academy
+		cost = 5
+		prerequisite = { focus = DEN_naval_academy }
+		search_filters = { FOCUS_FILTER_NAVY_XP FOCUS_FILTER_RESEARCH }
+		ai_will_do = { factor = 1 }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = DEN_naval_equipment_spirit
+			navy_experience = 25
 		}
 	}
 	
