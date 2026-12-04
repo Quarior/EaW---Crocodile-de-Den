@@ -112,6 +112,9 @@ focus_tree = {
 				ruling_only = yes
 			}
 		}
+		bypass = {
+			NOT = { has_country_leader = { character = DEN_Crocodile_de_Guy ruling_only = yes } }
+		}
 		completion_reward = {
 			add_ideas = DEN_crocodile_mandate_spirit
 			add_political_power = 50
@@ -133,6 +136,9 @@ focus_tree = {
 		available_if_capitulated = no
 		available = {
 			has_government = fascism
+		}
+		bypass = {
+			NOT = { has_government = fascism }
 		}
 		completion_reward = {
 			add_stability = 0.05
@@ -253,6 +259,9 @@ focus_tree = {
 		available_if_capitulated = no
 		available = {
 			has_government = fascism
+		}
+		bypass = {
+			NOT = { has_government = fascism }
 		}
 		completion_reward = {
 			add_ideas = DEN_reich_administration_spirit
@@ -1018,6 +1027,15 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		available = {
+			any_state = { is_core_of = OLE NOT = { is_owned_by = ROOT } }
+		}
+		bypass = {
+			NOT = { any_state = { is_core_of = OLE NOT = { is_owned_by = ROOT } } }
+		}
+		bypass_effect = {
+			add_political_power = 25
+		}
 		completion_reward = {
 			every_state = {
 				limit = { is_core_of = OLE }
@@ -1040,6 +1058,15 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		available = {
+			any_state = { OR = { is_core_of = PLB is_core_of = PNG is_core_of = YAK is_core_of = JAK } NOT = { is_owned_by = ROOT } }
+		}
+		bypass = {
+			NOT = { any_state = { OR = { is_core_of = PLB is_core_of = PNG is_core_of = YAK is_core_of = JAK } NOT = { is_owned_by = ROOT } } }
+		}
+		bypass_effect = {
+			add_political_power = 25
+		}
 		completion_reward = {
 			every_state = {
 				limit = {
@@ -1069,6 +1096,15 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		available = {
+			any_state = { OR = { is_core_of = GFF is_core_of = GRF } NOT = { is_owned_by = ROOT } }
+		}
+		bypass = {
+			NOT = { any_state = { OR = { is_core_of = GFF is_core_of = GRF } NOT = { is_owned_by = ROOT } } }
+		}
+		bypass_effect = {
+			add_political_power = 25
+		}
 		completion_reward = {
 			every_state = {
 				limit = {
@@ -1175,6 +1211,15 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		available = {
+			OLE = { exists = yes has_capitulated = no }
+		}
+		bypass = {
+			OLE = { OR = { exists = no has_capitulated = yes } }
+		}
+		bypass_effect = {
+			add_political_power = 25
+		}
 		completion_reward = {
 			every_other_country = {
 				limit = {
@@ -1203,6 +1248,15 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		available = {
+			OR = { PLB = { exists = yes has_capitulated = no } PNG = { exists = yes has_capitulated = no } YAK = { exists = yes has_capitulated = no } JAK = { exists = yes has_capitulated = no } }
+		}
+		bypass = {
+			NOT = { OR = { PLB = { exists = yes has_capitulated = no } PNG = { exists = yes has_capitulated = no } YAK = { exists = yes has_capitulated = no } JAK = { exists = yes has_capitulated = no } } }
+		}
+		bypass_effect = {
+			add_political_power = 25
+		}
 		completion_reward = {
 			every_other_country = {
 				limit = {
@@ -1234,6 +1288,15 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
+		available = {
+			OR = { GFF = { exists = yes has_capitulated = no } GRF = { exists = yes has_capitulated = no } }
+		}
+		bypass = {
+			NOT = { OR = { GFF = { exists = yes has_capitulated = no } GRF = { exists = yes has_capitulated = no } } }
+		}
+		bypass_effect = {
+			add_political_power = 25
+		}
 		completion_reward = {
 			every_other_country = {
 				limit = {
