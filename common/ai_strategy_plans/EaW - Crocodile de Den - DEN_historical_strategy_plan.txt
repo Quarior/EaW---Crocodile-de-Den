@@ -44,12 +44,8 @@ EaW-Crocodile_de_Den-DEN_historical_plan = {
 		DEN_equus_campaign_plan
 		DEN_olenian_campaign
 
-		# Resume the wider Equus campaign after Olenia
-		DEN_northern_campaign
-		DEN_griffon_campaign
-		DEN_equus_administration
-
-		# Complete the state, intelligence and administrative reforms
+		# Strategic pause after Olenia: consolidate the state and rebuild the army
+		# before opening another major front (14 focuses, roughly 490 days).
 		DEN_reform_the_courts
 		DEN_national_education
 		DEN_internal_security
@@ -57,14 +53,22 @@ EaW-Crocodile_de_Den-DEN_historical_plan = {
 		DEN_reich_council
 		DEN_state_discipline
 		DEN_order_of_den
-
-		# Complete the army, air force and navy modernisation
 		DEN_jager_corps
 		DEN_motorisation
 		DEN_artillery_modernisation
 		DEN_armour_school
 		DEN_general_staff
 		DEN_air_force_reform
+		DEN_aircraft_industry
+
+		# Only after this recovery and modernisation period, resume expansion.
+		DEN_northern_campaign
+		DEN_griffon_campaign
+		DEN_equus_administration
+
+		# Complete the remaining air force and navy modernisation
+		DEN_pilot_training
+		DEN_air_doctrine
 		DEN_aircraft_industry
 		DEN_pilot_training
 		DEN_air_doctrine
