@@ -1,27 +1,18 @@
+# Den AI plan — industrial preparation, Olenian priority, then continental expansion
+
 EaW-Crocodile_de_Den-DEN_historical_plan = {
 	name = "DEN historical plan: The rise of Crocodile"
-	desc = "The Reich of Den consolidates its institutions, industry and armed forces before pursuing its programme in Equus and building Pax Denensis."
+	desc = "The Reich of Den first builds an industrial and administrative foundation, reforms its armed forces enough to secure the Olenian campaign, then resumes its reforms and expansion before organising Pax Denensis."
 	allowed = { original_tag = DEN }
 	enable = { has_country_flag = DEN_AI_FASCIST_CROCODILE }
 	abort = { NOT = { has_character = DEN_Crocodile_de_Guy } }
 	ai_national_focuses = {
+		# Initial industrial base
 		DEN_national_rebirth
-		DEN_restore_central_authority
-		DEN_crocodiles_mandate
-		DEN_denian_identity
-		DEN_unified_administration
-		DEN_reform_the_courts
-		DEN_national_education
-		DEN_internal_security
-		DEN_civil_service
-		DEN_reich_council
-		DEN_state_discipline
-		DEN_order_of_den
 		DEN_economic_reconstruction
 		DEN_industrial_census
 		DEN_private_investment
 		DEN_transport_infrastructure
-		DEN_industrial_corridors
 		DEN_resource_surveys
 		DEN_expand_extraction
 		DEN_machine_tools
@@ -29,18 +20,17 @@ EaW-Crocodile_de_Den-DEN_historical_plan = {
 		DEN_arms_industry
 		DEN_production_standards
 		DEN_war_industry
+
+		# Minimum political consolidation required to unlock the Equus programme
+		DEN_restore_central_authority
+		DEN_crocodiles_mandate
+		DEN_denian_identity
+		DEN_unified_administration
+
+		# Early army reforms, followed by the shortest route to the Olenian war
 		DEN_army_reform
 		DEN_officer_corps
 		DEN_queens_guard
-		DEN_jager_corps
-		DEN_motorisation
-		DEN_artillery_modernisation
-		DEN_armour_school
-		DEN_general_staff
-		DEN_joint_arms_exercises
-		DEN_logistics_command
-		DEN_land_doctrine
-		DEN_offensive_army
 		DEN_equus_programme
 		DEN_equus_intelligence
 		DEN_changeling_inheritance
@@ -52,9 +42,44 @@ EaW-Crocodile_de_Den-DEN_historical_plan = {
 		DEN_equus_staff
 		DEN_equus_campaign_plan
 		DEN_olenian_campaign
+
+		# Resume the wider Equus campaign after Olenia
 		DEN_northern_campaign
 		DEN_griffon_campaign
 		DEN_equus_administration
+
+		# Complete the state, intelligence and administrative reforms
+		DEN_reform_the_courts
+		DEN_national_education
+		DEN_internal_security
+		DEN_civil_service
+		DEN_reich_council
+		DEN_state_discipline
+		DEN_order_of_den
+
+		# Finish the industrial programme
+		DEN_industrial_corridors
+
+		# Complete the army, air force and navy modernisation
+		DEN_jager_corps
+		DEN_motorisation
+		DEN_artillery_modernisation
+		DEN_armour_school
+		DEN_general_staff
+		DEN_air_force_reform
+		DEN_aircraft_industry
+		DEN_pilot_training
+		DEN_air_doctrine
+		DEN_naval_reform
+		DEN_dockyard_programme
+		DEN_naval_academy
+		DEN_fleet_doctrine
+		DEN_joint_arms_exercises
+		DEN_logistics_command
+		DEN_land_doctrine
+		DEN_offensive_army
+
+		# Diplomatic partnership with Greneclyf, after the main conquests
 		DEN_greneclyf_opening
 		DEN_envoys_to_greneclyf
 		DEN_maritime_understanding
@@ -63,16 +88,18 @@ EaW-Crocodile_de_Den-DEN_historical_plan = {
 		DEN_intelligence_sharing
 		DEN_common_security
 		DEN_greneclyf_defence_treaty
-		DEN_invite_greneclyf_to_pax
-		DEN_greneclyf_alliance
+
+		# Establish and expand Pax Denensis at the end of the programme
 		DEN_pax_denensis_vision
 		DEN_charter_of_pax_denensis
 		DEN_members_council
 		DEN_joint_staff
 		DEN_collective_defence
-		DEN_common_armaments
 		DEN_industrial_cooperation
+		DEN_common_armaments
 		DEN_invitation_policy
+		DEN_invite_greneclyf_to_pax
+		DEN_greneclyf_alliance
 		DEN_expand_pax_denensis
 		DEN_pax_denensis_leadership
 	}
