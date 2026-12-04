@@ -1420,7 +1420,6 @@ focus_tree = {
 			is_subject = no
 			NCH = { 
 				exists = yes
-				has_government = ROOT
 				NOT = {
 					has_war_with = ROOT
 				}
@@ -1433,7 +1432,16 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_political_power = 50
-			NCH = { add_opinion_modifier = { target = ROOT modifier = small_increase } }
+			NCH = {
+				add_opinion_modifier = { target = ROOT modifier = small_increase } 
+				set_temp_variable = {
+					influencer = ROOT
+				}
+				set_temp_variable = {
+					nb_days = 365
+				}
+				influence_country = yes
+			}
 		}
 	}
 	

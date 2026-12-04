@@ -1,0 +1,103 @@
+influence_country = {
+	# VARIABLE
+	## influencer: TAG: Influencing country
+    ## nb_days: int: Number of days the country is influenced
+	
+	# EFFECTS
+	if = {
+		limit = {
+			var:influencer = {
+				has_government = communism
+			}
+		}
+		add_timed_idea = {
+			idea = communist_influence
+			days = var:nb_days
+		}
+	}
+	else_if = {
+		limit = {
+			var:influencer = {
+				has_government = democratic
+			}
+		}
+		add_timed_idea = {
+			idea = democratic_influence
+			days = var:nb_days
+		}
+	}
+	else_if = {
+		limit = {
+			var:influencer = {
+				has_government = fascism
+			}
+		}
+		add_timed_idea = {
+			idea = fascist_influence
+			days = var:nb_days
+		}
+	}
+	else_if = {
+		limit = {
+			var:influencer = {
+				has_government = neutrality
+			}
+		}
+		add_timed_idea = {
+			idea = neutrality_influence
+			days = var:nb_days
+		}
+	}
+}
+
+influence_country_weak = {
+	# VARIABLE
+	## influencer: TAG: Influencing country
+    ## nb_days: int: Number of days the country is influenced
+
+	# EFFECTS
+	if = {
+		limit = {
+			var:influencer = {
+				has_government = communism
+			}
+		}
+		add_timed_idea = {
+			idea = communist_influence_weak
+			days = var:nb_days
+		}
+	}
+	else_if = {
+		limit = {
+			var:influencer = {
+				has_government = democratic
+			}
+		}
+		add_timed_idea = {
+			idea = democratic_influence_weak
+			days = var:nb_days
+		}
+	}
+	else_if = {
+		limit = {
+			var:influencer = {
+				has_government = fascism
+			}
+		}
+		add_timed_idea = {
+			idea = fascist_influence_weak
+			days = var:nb_days
+		}
+	}
+	else_if = {
+		limit = {
+			var:influencer = {
+				has_government = neutrality
+			}
+		}
+		add_timed_idea = {
+			idea = neutrality_influence_weak
+			days = var:nb_days
+		}
+	}
+}

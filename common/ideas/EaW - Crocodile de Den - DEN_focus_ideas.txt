@@ -2,7 +2,7 @@
 ideas = {
 	country = {
 		DEN_crocodile_mandate_spirit = {
-			picture = generic_political_reform
+			picture = generic_political_support
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
@@ -20,12 +20,13 @@ ideas = {
 		}
 		
 		DEN_reich_administration_spirit = {
-			picture = generic_political_reform
+			picture = ast_abandon_the_westminster_system_fascism
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
 				stability_factor = 0.03
 				political_power_factor = 0.03
+				fascism_drift = 0.03
 			}
 			cancel = {
 				NOT = {
@@ -35,27 +36,27 @@ ideas = {
 		}
 		
 		DEN_industrial_planning_spirit = {
-			picture = generic_industry
+			picture = man_five_year_plan_industry
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
 				industrial_capacity_factory = 0.05
-				production_speed_buildings_factor = 0.05
+				production_speed_industrial_complex_factor = 0.05
 			}
 		}
 		
 		DEN_war_industry_spirit = {
-			picture = generic_industry
+			picture = generic_war_preparation
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
 				industrial_capacity_factory = 0.05
-				production_speed_buildings_factor = 0.03
+				production_speed_arms_factory_factor = 0.05
 			}
 		}
 		
 		DEN_army_reform_spirit = {
-			picture = generic_army
+			picture = GER_army
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
@@ -65,7 +66,7 @@ ideas = {
 		}
 		
 		DEN_general_staff_spirit = {
-			picture = generic_army
+			picture = general_staff
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
@@ -75,7 +76,7 @@ ideas = {
 		}
 		
 		DEN_logistics_spirit = {
-			picture = generic_army
+			picture = generic_logistics
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
@@ -85,7 +86,7 @@ ideas = {
 		}
 		
 		DEN_offensive_spirit = {
-			picture = generic_army
+			picture = FRA_army_of_aggression_focus
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
@@ -95,7 +96,7 @@ ideas = {
 		}
 		
 		DEN_equus_campaign_spirit = {
-			picture = generic_nationalism
+			picture = generic_guerilla_warfare
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
@@ -105,7 +106,7 @@ ideas = {
 		}
 		
 		DEN_equus_campaign_plan_spirit = {
-			picture = generic_army
+			picture = CZE_planning_bonus
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			targeted_modifier = {
@@ -143,7 +144,7 @@ ideas = {
 		}
 		
 		DEN_greneclyf_trade_spirit = {
-			picture = generic_industry
+			picture = GER_german_trade
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
@@ -159,7 +160,7 @@ ideas = {
 		}
 		
 		DEN_greneclyf_defence_spirit = {
-			picture = generic_diplomatic_treaty
+			picture = YUG_federal_defense_council
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
@@ -175,7 +176,7 @@ ideas = {
 		}
 		
 		DEN_pax_denensis_spirit = {
-			picture = generic_diplomatic_treaty
+			picture = HUN_treaty_of_triannon
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
