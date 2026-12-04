@@ -6,7 +6,7 @@ DEN_building_civilian_factory = {
 	allowed = { original_tag = DEN }
 	enable = {
 		num_of_civilian_factories < 30
-		NOT = { has_completed_focus = DEN_equus_campaign_plan }
+		NOT = { has_completed_focus = DEN_olenian_campaign }
 	}
 	abort_when_not_enabled = yes
 	ai_strategy = { type = building_target id = industrial_complex value = 30 }
@@ -27,6 +27,7 @@ DEN_building_arms_factory = {
 	enable = {
 		num_of_military_factories < 30
 		has_completed_focus = DEN_equus_campaign_plan
+		NOT = { has_completed_focus = DEN_olenian_campaign }
 		OLE = { exists = yes }
 		NOT = { OLE = { is_ally_with = DEN } }
 	}
@@ -39,6 +40,17 @@ DEN_spawn_divisions = {
 	enable = { has_manpower > 10000 }
 	abort_when_not_enabled = yes
 	ai_strategy = { type = ai_wanted_divisions_factor value = 250 }
+}
+
+# After taking Olenia, resume civilian industrial expansion before the next campaigns.
+DEN_post_olenian_industrialisation = {
+	allowed = { original_tag = DEN }
+	enable = {
+		has_completed_focus = DEN_olenian_campaign
+		num_of_civilian_factories < 40
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = { type = building_target id = industrial_complex value = 40 }
 }
 
 DEN_force_build_armies_1 = {
