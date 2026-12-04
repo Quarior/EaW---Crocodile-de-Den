@@ -106,7 +106,7 @@ ideas = {
 		
 		DEN_greneclyf_trade_spirit = {
 			picture = generic_industry
-			allowed = { original_tag = DEN }
+			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
 				industrial_capacity_factory = 0.02
@@ -122,7 +122,7 @@ ideas = {
 		
 		DEN_greneclyf_defence_spirit = {
 			picture = generic_diplomatic_treaty
-			allowed = { original_tag = DEN }
+			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
 				stability_factor = 0.02
@@ -138,7 +138,7 @@ ideas = {
 		
 		DEN_pax_denensis_spirit = {
 			picture = generic_diplomatic_treaty
-			allowed = { original_tag = DEN }
+			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
 				political_power_factor = 0.05
