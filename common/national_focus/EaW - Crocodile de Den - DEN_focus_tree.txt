@@ -1285,6 +1285,7 @@ focus_tree = {
 			add_political_power = 50
 			army_experience = 10
 			add_command_power = 10
+			add_ideas = DEN_cryptology_spirit
 		}
 	}
 	
@@ -2033,6 +2034,7 @@ focus_tree = {
 					}
 				}
 				add_political_power = 25
+				add_ideas = DEN_intelligence_sharing_spirit
 			}
 		}
 	}
