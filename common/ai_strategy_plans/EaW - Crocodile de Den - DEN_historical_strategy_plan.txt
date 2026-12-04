@@ -92,14 +92,14 @@ EaW-Crocodile_de_Den-DEN_historical_plan = {
 		# Establish and expand Pax Denensis at the end of the programme
 		DEN_pax_denensis_vision
 		DEN_charter_of_pax_denensis
+		DEN_invitation_policy
+		DEN_invite_greneclyf_to_pax
+		DEN_greneclyf_alliance
 		DEN_members_council
 		DEN_joint_staff
 		DEN_collective_defence
 		DEN_industrial_cooperation
 		DEN_common_armaments
-		DEN_invitation_policy
-		DEN_invite_greneclyf_to_pax
-		DEN_greneclyf_alliance
 		DEN_expand_pax_denensis
 		DEN_pax_denensis_leadership
 	}
