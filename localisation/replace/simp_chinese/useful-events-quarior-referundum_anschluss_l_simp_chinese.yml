@@ -6,12 +6,12 @@
  useful-events-quarior-referundum_anschluss.1.c: "让我们组织一次公投，但赞成“反对”。" #NT!
  useful-events-quarior-referundum_anschluss.1.d: "我们不要组织公投。" #NT!
  useful-events-quarior-referundum_anschluss.2.t: "[FROM.GetNameDefCap] 与 [FROM.FROM.GetNameDef] 合并" #NT!
- useful-events-quarior-referundum_anschluss.2.d: "[FROM.GetNameDefCap] 投票“赞成”与 [FROM.FROM.GetNameDef] 统一。" #NT!
+ useful-events-quarior-referundum_anschluss.2.d: "[This.GetNewspaperHeader][FROM.GetNameDefCap] 投票“赞成”与 [FROM.FROM.GetNameDef] 统一。" #NT!
  useful-events-quarior-referundum_anschluss.2.a: "欢迎来到国家。" #NT!
  useful-events-quarior-referundum_anschluss.2.b: "有趣的。" #NT!
  useful-events-quarior-referundum_anschluss.2.c: "让我们加入我们的新国家吧。" #NT!
  useful-events-quarior-referundum_anschluss.3.t: "[FROM.GetNameDefCap]反对与[FROM.FROM.GetNameDef]融合" #NT!
- useful-events-quarior-referundum_anschluss.3.d: "[FROM.GetNameDefCap] 投票“反对”与 [FROM.FROM.GetNameDef] 的统一。" #NT!
+ useful-events-quarior-referundum_anschluss.3.d: "[This.GetNewspaperHeader][FROM.GetNameDefCap] 投票“反对”与 [FROM.FROM.GetNameDef] 的统一。" #NT!
  useful-events-quarior-referundum_anschluss.3.a: "他们认为自己在我们面前有多长时间？" #NT!
  useful-events-quarior-referundum_anschluss.3.b: "会发生战争吗？" #NT!
  useful-events-quarior-referundum_anschluss.3.c: "希望我们两国之间的和平能够继续下去。" #NT!
