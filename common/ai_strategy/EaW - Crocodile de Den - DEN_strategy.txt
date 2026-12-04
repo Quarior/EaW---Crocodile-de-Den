@@ -1,5 +1,17 @@
 # Den AI strategy — aligned with DEN_focus_tree
 
+# Build the civilian industrial base first; switch to a stronger arms-industry
+# priority once the Olenian campaign has been unlocked.
+DEN_building_civilian_factory = {
+	allowed = { original_tag = DEN }
+	enable = {
+		num_of_civilian_factories < 30
+		NOT = { has_completed_focus = DEN_equus_campaign_plan }
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = { type = building_target id = industrial_complex value = 30 }
+}
+
 DEN_unit_production = {
 	allowed = { original_tag = DEN }
 	enable = { num_of_military_factories < 30 }
@@ -14,6 +26,7 @@ DEN_building_arms_factory = {
 	allowed = { original_tag = DEN }
 	enable = {
 		num_of_military_factories < 30
+		has_completed_focus = DEN_equus_campaign_plan
 		OLE = { exists = yes }
 		NOT = { OLE = { is_ally_with = DEN } }
 	}
@@ -47,6 +60,20 @@ DEN_force_build_armies_3 = {
 	enable = { has_completed_focus = DEN_equus_campaign_plan num_divisions < 500 }
 	abort_when_not_enabled = yes
 	ai_strategy = { type = force_build_armies value = 500 }
+}
+
+# Give Olenia the highest direct military priority once its campaign focus is complete.
+DEN_olenian_priority = {
+	allowed = { original_tag = DEN }
+	enable = {
+		has_completed_focus = DEN_olenian_campaign
+		OLE = { exists = yes }
+		NOT = { OLE = { is_ally_with = DEN } }
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = { type = antagonize id = OLE value = 100 }
+	ai_strategy = { type = invade id = OLE value = 200 }
+	ai_strategy = { type = conquer id = OLE value = 300 }
 }
 
 DEN_expansion = {
