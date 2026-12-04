@@ -177,7 +177,7 @@ ideas = {
 		
 
 		DEN_internal_security_spirit = {
-			picture = generic_purge
+			picture = generic_spy_coup
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
@@ -196,7 +196,7 @@ ideas = {
 				special_project_speed_factor = 0.10
 			}
 		}
-		
+
 		DEN_land_equipment_spirit = {
 			picture = generic_war_preparation
 			allowed = { original_tag = DEN }
@@ -270,26 +270,28 @@ ideas = {
 		
 
 		DEN_cryptology_spirit = {
-			picture = generic_political_support
+			picture = generic_spy_intel
 			allowed = { original_tag = DEN }
 			removal_cost = -1
 			modifier = {
 				# Legacy cipher system (La Resistance disabled)
 				decryption_factor = 0.15
+				encryption_factor = 0.10
 				# La Resistance cryptology system
 				decryption_power_factor = 0.15
-				encryption_factor = 0.10
 			}
 		}
 		
 		DEN_intelligence_sharing_spirit = {
-			picture = generic_political_support
+			picture = PER_fund_state_intelligence_idea
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
+				# Legacy cipher system (La Resistance disabled)
 				decryption_factor = 0.05
-				decryption_power_factor = 0.05
 				encryption_factor = 0.05
+				# La Resistance cryptology system
+				decryption_power_factor = 0.05
 			}
 			cancel = {
 				OR = {
