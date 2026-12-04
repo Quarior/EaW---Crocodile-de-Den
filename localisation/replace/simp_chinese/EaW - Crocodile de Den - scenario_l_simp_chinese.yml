@@ -1,0 +1,18 @@
+﻿l_simp_chinese:
+  EaW-Crocodile_de_Den-scenario_category:0 "场景设置决议"
+  EaW-Crocodile_de_Den-scenario_category_desc:0 "这些选项用于创建自定义场景。建议同时使用§YToolpack§!模组。"
+
+  EaW-Crocodile_de_Den-ZZZ_annex_all:0 "§Y傀儡国§!吞并全部"
+  EaW-Crocodile_de_Den-ZZZ_annex_all_desc:0 "这将使所有州都被宣称，并归属于§Y傀儡国§!。"
+
+  EaW-Crocodile_de_Den-remove_not_owned_core:0 "移除未拥有的核心州"
+  EaW-Crocodile_de_Den-remove_not_owned_core_desc:0 "移除所有不属于本国所有的国家核心州。"
+
+  EaW-Crocodile_de_Den-remove_not_owned_claim:0 "移除未拥有的领土宣称"
+  EaW-Crocodile_de_Den-remove_not_owned_claim_desc:0 "移除所有不属于本国所有的国家领土宣称。"
+
+  EaW-Crocodile_de_Den-countries_disable:0 "停用所有国家"
+
+  EaW-Crocodile_de_Den-countries_enable:0 "启用所有国家"
+
+  EaW-Crocodile_de_Den-one_country_by_continent:0 "每个大陆统一为一个国家"
