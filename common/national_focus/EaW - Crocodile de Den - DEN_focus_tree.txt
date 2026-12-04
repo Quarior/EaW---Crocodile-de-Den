@@ -1420,7 +1420,7 @@ focus_tree = {
 			is_subject = no
 			NCH = { 
 				exists = yes
-				ideology = ROOT
+				has_government = ROOT
 				NOT = {
 					has_war_with = ROOT
 				}
@@ -1449,7 +1449,7 @@ focus_tree = {
 			is_subject = no
 			NCH = { 
 				exists = yes
-				ideology = ROOT
+				has_government = ROOT
 				NOT = {
 					has_war_with = ROOT
 				}
@@ -1479,7 +1479,7 @@ focus_tree = {
 			is_subject = no
 			NCH = {
 				exists = yes
-				ideology = ROOT
+				has_government = ROOT
 				NOT = {
 					has_war_with = ROOT
 				}
@@ -1509,7 +1509,7 @@ focus_tree = {
 			is_subject = no
 			NCH = { 
 				exists = yes
-				ideology = ROOT
+				has_government = ROOT
 				NOT = {
 					has_war_with = ROOT
 				}
@@ -1547,7 +1547,7 @@ focus_tree = {
 			is_subject = no
 			NCH = { 
 				exists = yes
-				ideology = ROOT
+				has_government = ROOT
 				NOT = {
 					has_war_with = ROOT
 				}
@@ -1583,7 +1583,7 @@ focus_tree = {
 			is_subject = no
 			NCH = { 
 				exists = yes
-				ideology = ROOT
+				has_government = ROOT
 				NOT = {
 					has_war_with = ROOT
 				}
@@ -1621,7 +1621,7 @@ focus_tree = {
 			is_subject = no
 			NCH = { 
 				exists = yes
-				ideology = ROOT
+				has_government = ROOT
 				NOT = {
 					has_war_with = ROOT
 				}
@@ -1660,7 +1660,7 @@ focus_tree = {
 			is_subject = no
 			NCH = { 
 				exists = yes
-				ideology = ROOT
+				has_government = ROOT
 				NOT = {
 					has_war_with = ROOT
 				}
@@ -1700,7 +1700,7 @@ focus_tree = {
 			is_faction_leader = yes
 			NCH = { 
 				exists = yes
-				ideology = ROOT
+				has_government = ROOT
 				is_subject = no
 				is_in_faction = no
 				NOT = {
@@ -1725,7 +1725,7 @@ focus_tree = {
 		bypass = {
 			NCH = { 
 				exists = yes
-				ideology = ROOT
+				has_government = ROOT
 				is_in_faction_with = ROOT
 			}
 		}
@@ -1746,7 +1746,7 @@ focus_tree = {
 			is_subject = no
 			NCH = { 
 				exists = yes
-				ideology = ROOT
+				has_government = ROOT
 				is_in_faction_with = ROOT
 			}
 		}
