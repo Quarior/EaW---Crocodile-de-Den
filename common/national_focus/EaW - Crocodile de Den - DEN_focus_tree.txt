@@ -1565,8 +1565,21 @@ focus_tree = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
+			# Reciprocal docking rights between Den and Greneclyf
+			diplomatic_relation = {
+				country = NCH
+				relation = docking_rights
+				active = yes
+			}
+			NCH = {
+				diplomatic_relation = {
+					country = ROOT
+					relation = docking_rights
+					active = yes
+				}
+				add_opinion_modifier = { target = ROOT modifier = DEN_NCH_maritime_cooperation }
+			}
 			add_opinion_modifier = { target = NCH modifier = DEN_NCH_maritime_cooperation }
-			NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_maritime_cooperation } }
 			add_stability = 0.02
 		}
 	}
@@ -1755,9 +1768,22 @@ focus_tree = {
 				}
 				add_ideas = DEN_greneclyf_defence_spirit
 			}
+			# Reciprocal military access between Den and Greneclyf
+			diplomatic_relation = {
+				country = NCH
+				relation = military_access
+				active = yes
+			}
+			NCH = {
+				diplomatic_relation = {
+					country = ROOT
+					relation = military_access
+					active = yes
+				}
+				add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_convention }
+			}
 			add_opinion_modifier = { target = NCH modifier = DEN_NCH_defence_convention }
 			give_guarantee = NCH
-			NCH = { add_opinion_modifier = { target = ROOT modifier = DEN_NCH_defence_convention } }
 		}
 	}
 	
