@@ -450,6 +450,113 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
+			set_temp_variable = {
+				ROOT_capital = ROOT.capital
+			}
+			random_core_state = {
+				limit = {
+					is_owned_and_controlled_by = ROOT
+					NOT = {
+						state = var:ROOT_capital
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+					ROOT = {
+						can_build_railway = {
+							start_state = var:ROOT_capital
+							target_state = PREV
+						}
+					}
+				}
+				ROOT = {
+					build_railway = {
+						start_state = var:ROOT_capital
+						target_state = PREV
+						level = 1
+					}
+				}
+			}
+			random_core_state = {
+				limit = {
+					is_owned_and_controlled_by = ROOT
+					NOT = {
+						state = var:ROOT_capital
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+					ROOT = {
+						can_build_railway = {
+							start_state = var:ROOT_capital
+							target_state = PREV
+						}
+					}
+				}
+				ROOT = {
+					build_railway = {
+						start_state = var:ROOT_capital
+						target_state = PREV
+						level = 1
+					}
+				}
+			}
+			random_core_state = {
+				limit = {
+					is_owned_and_controlled_by = ROOT
+					NOT = {
+						state = var:ROOT_capital
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+					ROOT = {
+						can_build_railway = {
+							start_state = var:ROOT_capital
+							target_state = PREV
+						}
+					}
+				}
+				ROOT = {
+					build_railway = {
+						start_state = var:ROOT_capital
+						target_state = PREV
+						level = 1
+					}
+				}
+			}
+			random_core_state = {
+				limit = {
+					is_owned_and_controlled_by = ROOT
+					NOT = {
+						state = var:ROOT_capital
+					}
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+					ROOT = {
+						can_build_railway = {
+							start_state = var:ROOT_capital
+							target_state = PREV
+						}
+					}
+				}
+				ROOT = {
+					build_railway = {
+						start_state = var:ROOT_capital
+						target_state = PREV
+						level = 1
+					}
+				}
+			}
 		}
 	}
 	
@@ -966,7 +1073,7 @@ focus_tree = {
 		}
 	}
 	
-
+	
 	# AIR FORCE BRANCH — independent of Greneclyf
 	focus = {
 		id = DEN_air_force_reform
@@ -1442,6 +1549,25 @@ focus_tree = {
 			add_tech_bonus = { name = DEN_frontier_supply_bonus bonus = 1.0 uses = 1 category = industry }
 			army_experience = 10
 			add_command_power = 10
+			every_owned_state = {
+				limit = {
+					is_controlled_by = ROOT
+					any_neighbor_state = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+					}
+					NOT = {
+						any_province_building_level = {
+							building = supply_node
+							level > 0
+						}
+					}
+				}
+				construct_building_in_random_province = {
+					supply_node = 1
+				}
+			}
 		}
 	}
 	
@@ -1546,6 +1672,11 @@ focus_tree = {
 				}
 			}
 		}
+		bypass = {
+			OLE = {
+				exists = no
+			}
+		}
 		completion_reward = {
 			every_other_country = {
 				limit = {
@@ -1601,6 +1732,20 @@ focus_tree = {
 				}
 			}
 		}
+		bypass = {
+			PLB = {
+				exists = no
+			}
+			PNG = {
+				exists = no
+			}
+			YAK = {
+				exists = no
+			}
+			JAK = {
+				exists = no
+			}
+		}
 		completion_reward = {
 			every_other_country = {
 				limit = {
@@ -1653,6 +1798,14 @@ focus_tree = {
 						}
 					}
 				}
+			}
+		}
+		bypass = {
+			GFF = {
+				exists = no
+			}
+			GRF = {
+				exists = no
 			}
 		}
 		completion_reward = {
@@ -1786,6 +1939,63 @@ focus_tree = {
 					}
 					PREV = {
 						PREV = { add_to_ROOT_potential_original_cores = yes }
+					}
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				every_controlled_state = {
+					limit = {
+						NOT = {
+							is_owned_by = ROOT
+						}
+						OR = {
+							is_core_of = DEN
+							is_core_of = OLE
+							is_core_of = CHN
+							is_core_of = PLB
+							is_core_of = PNG
+							is_core_of = YAK
+							is_core_of = JAK
+							is_core_of = GFF
+							is_core_of = GRF
+						}
+					}
+					hidden_effect = {
+						OWNER = {
+							if = {
+								limit = {
+									all_owned_state = {
+										state = PREV.PREV
+									}
+								}
+								set_temp_variable = {
+									GSPD_loser_country = THIS
+								}
+								set_temp_variable = {
+									GSPD_winner_country = ROOT
+								}
+								GSPD_force_peace_effect = yes
+								ROOT = {
+									annex_country = {
+										target = PREV
+										transfer_troops = no
+									}
+								}
+							}
+						}
+					}
+					effect_tooltip = {
+						transfer_state_to = ROOT
+					}
+					hidden_effect = {
+						if = {
+							limit = {
+								is_fully_controlled_by = ROOT
+							}
+							transfer_state_to = ROOT
+						}
+						else = {
+							set_state_owner_to = ROOT
+						}
 					}
 				}
 			}
